@@ -335,6 +335,28 @@
       "filename": "2026-07-15_bundibugyo_sitrep.pdf",
       "downloaded": true,
       "downloaded_at": "2026-07-18T04:37:22.884712+00:00"
+    },
+    "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-july-16-2026": {
+      "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-july-16-2026",
+      "report_date": "2026-07-16",
+      "title": "Bundibugyo Virus Disease Outbreak Situational Report July 16, 2026 — Africa Health Knowledge Hub",
+      "sitrep_no": null,
+      "found": true,
+      "pdf_url": "https://khub.africacdc.org/storage/uploads/publications/nhoYP9RBP9YIWXGsIuix0JK0JAJoV75IXYNaOBKj.pdf",
+      "filename": "2026-07-16_bundibugyo_sitrep.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-07-21T04:57:16.798540+00:00"
+    },
+    "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-july-17-2026": {
+      "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-july-17-2026",
+      "report_date": "2026-07-17",
+      "title": "Bundibugyo Virus Disease Outbreak Situational Report July 17, 2026 — Africa Health Knowledge Hub",
+      "sitrep_no": null,
+      "found": true,
+      "pdf_url": "https://khub.africacdc.org/storage/uploads/publications/Y604MVSTkbBqRtPUkjRrvsgnTh3hNaIozmHVorcm.pdf",
+      "filename": "2026-07-17_bundibugyo_sitrep.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-07-21T04:57:19.678012+00:00"
     }
   }
 }
