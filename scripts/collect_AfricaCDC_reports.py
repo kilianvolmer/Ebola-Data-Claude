@@ -15,8 +15,10 @@ So for each date we try {situational|situation} x {day-year | dayyear}.
 
 IMPORTANT about this hub's behaviour:
   * A slug that does NOT exist returns HTTP 500 (not 404). We therefore treat
-    ANY non-200 response as "this URL isn't a report" and quietly move on --
-    only genuine network/gateway errors are retried. Nothing aborts the run.
+    ANY non-200 response as "this URL isn't a report" and quietly move on.
+    Each URL is fetched once (NET_RETRIES = 1, i.e. no retries); a transient
+    gateway hiccup simply means that date is skipped and re-probed on the next
+    daily run. Nothing aborts the run.
 
 Getting the PDF: some record pages inject the PDF link with JavaScript, so we
 scan the whole raw HTML (including inline JSON / scripts, un-escaping \\/),
@@ -53,8 +55,8 @@ USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/125.0 Safari/537.36")
 REQUEST_TIMEOUT = 60
 POLITE_DELAY = 0.8
-NET_RETRIES = 1                      # retries for transient network/gateway errors only
-TRANSIENT_STATUS = {502, 503, 504}   # gateway/unavailable -> worth retrying
+NET_RETRIES = 1                      # attempts per URL; 1 = no retries (raise to retry transient errors)
+TRANSIENT_STATUS = {502, 503, 504}   # gateway/unavailable -> retried only when NET_RETRIES > 1
 
 MONTHS = ["january", "february", "march", "april", "may", "june", "july",
           "august", "september", "october", "november", "december"]
@@ -79,9 +81,10 @@ def make_session():
 
 
 def request(session, url):
-    """GET that never raises on HTTP status. Retries only transient network or
-    gateway (502/503/504) errors. Returns a Response, or None if the network
-    genuinely could not be reached after retries."""
+    """GET that never raises on HTTP status. Makes NET_RETRIES attempts per URL
+    (default 1, i.e. no retries); transient network or gateway (502/503/504)
+    errors are retried only when NET_RETRIES > 1. Returns a Response, or None if
+    the network genuinely could not be reached."""
     for attempt in range(1, NET_RETRIES + 1):
         try:
             resp = session.get(url, timeout=REQUEST_TIMEOUT, allow_redirects=True)

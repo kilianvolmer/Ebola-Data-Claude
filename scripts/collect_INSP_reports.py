@@ -39,6 +39,7 @@ Only dependency: requests  ->  pip install requests
 
 import argparse
 import base64
+import csv
 import json
 import re
 import sys
@@ -62,8 +63,10 @@ POST_LINK_RE = re.compile(r'href="(https://insp\.cd/sitrep-[^"#?]+?/)"', re.IGNO
 PDFEMB_RE = re.compile(r'pdfemb-data=([A-Za-z0-9_\-+/%=]+)')
 # Matches any direct .pdf link (fallback)
 DIRECT_PDF_RE = re.compile(r'href="(https://insp\.cd/[^"]+?\.pdf)"', re.IGNORECASE)
-# A DD-MM-YYYY date as it appears in the post slug / PDF filename.
-DATE_RE = re.compile(r'(\d{1,2})-(\d{1,2})-(\d{4})')
+# DD-MM-YYYY (and variants with _ or . as separator) as in post slugs / PDF filenames.
+DATE_RE = re.compile(r'(\d{1,2})[-_.](\d{1,2})[-_.](20\d{2})')
+# 8-digit DDMMYYYY with no separator (e.g. 26052026 in PDF filenames).
+DATE_RE_8 = re.compile(r'(?<!\d)(\d{2})(\d{2})(20\d{2})(?!\d)')
 # The SitRep number in the post slug, e.g. .../sitrep-n058-...
 REPORT_NO_RE = re.compile(r'/sitrep-n[°o]?0*(\d+)', re.IGNORECASE)
 
@@ -133,19 +136,30 @@ def find_pdf_url(html):
 
 
 def parse_report_date(*sources):
-    """Return the report date as 'YYYY-MM-DD' from the first source that has a
-    DD-MM-YYYY match (e.g. the post URL, then the PDF URL). None if not found."""
+    """Return the report date as 'YYYY-MM-DD' from the first source that contains
+    a recognisable date. Tries (in order):
+      - DD-MM-YYYY, DD_MM_YYYY, DD.MM.YYYY  (separator can be -, _, or .)
+      - 8-digit DDMMYYYY with no separator  (e.g. 26052026)
+    Sources are typically the post URL and then the PDF URL / filename.
+    """
     for src in sources:
         if not src:
             continue
-        m = DATE_RE.search(urllib.parse.unquote(src))
-        if not m:
-            continue
-        day, month, year = m.group(1), m.group(2), m.group(3)
-        try:
-            return datetime(int(year), int(month), int(day)).strftime("%Y-%m-%d")
-        except ValueError:
-            continue
+        text = urllib.parse.unquote(src)
+        m = DATE_RE.search(text)
+        if m:
+            day, month, year = m.group(1), m.group(2), m.group(3)
+            try:
+                return datetime(int(year), int(month), int(day)).strftime("%Y-%m-%d")
+            except ValueError:
+                pass
+        m = DATE_RE_8.search(text)
+        if m:
+            day, month, year = m.group(1), m.group(2), m.group(3)
+            try:
+                return datetime(int(year), int(month), int(day)).strftime("%Y-%m-%d")
+            except ValueError:
+                pass
     return None
 
 
@@ -165,13 +179,14 @@ def safe_filename(pdf_url):
     return name
 
 
-def build_filename(post_url, pdf_url, used_names):
+def build_filename(date, post_url, pdf_url, used_names):
     """Compose '<date>_INSP_report.pdf', disambiguating collisions.
 
+    `date` is the authoritative YYYY-MM-DD string (from PDF text or URL parsing),
+    or None to fall back to the raw PDF filename.
     `used_names` is a set of names already taken (from the manifest and disk);
     the chosen name is added to it before returning.
     """
-    date = parse_report_date(post_url, pdf_url)
     if not date:
         # No date available: fall back to the original PDF file name.
         candidate = safe_filename(pdf_url)
@@ -191,6 +206,257 @@ def build_filename(post_url, pdf_url, used_names):
 
     used_names.add(candidate)
     return candidate
+
+
+MONTHS_FR = {
+    "janvier": 1, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5,
+    "juin": 6, "juillet": 7, "aout": 8, "septembre": 9,
+    "octobre": 10, "novembre": 11, "decembre": 12,
+}
+
+
+def _date_from_pdf_text(pdf_path):
+    """Extract 'date de rapportage' from a PDF using pypdf. Returns YYYY-MM-DD or None."""
+    import unicodedata
+    try:
+        from pypdf import PdfReader
+        reader = PdfReader(str(pdf_path))
+        text = "\n".join(page.extract_text() or "" for page in reader.pages[:3])
+    except Exception:
+        return None
+    if not text.strip():
+        return None
+    normal = "".join(
+        c for c in unicodedata.normalize("NFKD", text)
+        if not unicodedata.combining(c)
+    ).lower()
+    for pattern in [
+        r"date\s+de\s+rapportage\s*:?\s*(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
+        r"cumul\s+au\s*:?\s*(\d{1,2})\s+([a-z]+)\s+(20\s*\d{2})",
+    ]:
+        m = re.search(pattern, normal)
+        if not m:
+            continue
+        day = int(m.group(1))
+        month = MONTHS_FR.get(m.group(2))
+        year = int(m.group(3).replace(" ", ""))
+        if month:
+            try:
+                return datetime(year, month, day).strftime("%Y-%m-%d")
+            except ValueError:
+                continue
+    return None
+
+
+def fix_names(out_dir, manifest_path, dry_run, processed_dir=None):
+    """Rename PDFs stored under non-standard filenames to YYYY-MM-DD_INSP_report.pdf.
+
+    For entries that have report_date in the manifest, that date is used directly.
+    For entries missing report_date, the date is extracted from the PDF text via
+    pypdf and written back to the manifest so future runs are fast.
+    Entries for which no date can be determined at all are skipped.
+    """
+    manifest = load_manifest(manifest_path)
+    known_posts = manifest["posts"]
+
+    # Collect all names currently claimed so we can avoid collisions.
+    used_names = {info["filename"] for info in known_posts.values() if info.get("filename")}
+
+    renamed = 0
+    skipped_no_date = 0
+    manifest_updated = False
+    for post_url, info in known_posts.items():
+        report_date = info.get("report_date")
+        old_filename = info.get("filename")
+        if not old_filename:
+            continue
+
+        # Try to derive a date for entries that are still undated.
+        if not report_date:
+            old_path = out_dir / old_filename
+            if old_path.exists():
+                report_date = _date_from_pdf_text(old_path)
+            if not report_date:
+                skipped_no_date += 1
+                continue
+            print(f"  extracted date from PDF: {old_filename}  →  {report_date}")
+            if not dry_run:
+                info["report_date"] = report_date
+                manifest_updated = True
+
+        # Already follows the convention: starts with YYYY-MM-DD.
+        # Still cross-check the prefix date against the PDF's own 'date de rapportage'
+        # — filenames derived from post URLs can encode the publication date instead.
+        if re.match(r'\d{4}-\d{2}-\d{2}', old_filename):
+            old_path = out_dir / old_filename
+            if old_path.exists():
+                pdf_date = _date_from_pdf_text(old_path)
+                if pdf_date and pdf_date != report_date:
+                    print(f"  date mismatch: {old_filename}  "
+                          f"(manifest={report_date}, pdf={pdf_date})  → correcting")
+                    report_date = pdf_date
+                    if not dry_run:
+                        info["report_date"] = report_date
+                        manifest_updated = True
+                    # Fall through to rename with the correct date.
+                else:
+                    continue  # Date is correct; nothing to do.
+            else:
+                continue  # File not on disk; leave it alone.
+
+        # Build a new canonical name from the date.
+        used_names.discard(old_filename)
+        candidate = f"{report_date}_INSP_report.pdf"
+        if candidate in used_names:
+            report_number = info.get("report_number")
+            candidate = (
+                f"{report_date}_n{report_number}_INSP_report.pdf"
+                if report_number
+                else f"{report_date}_INSP_report.pdf"
+            )
+        base = candidate[:-4]
+        i = 2
+        while candidate in used_names:
+            candidate = f"{base}_{i}.pdf"
+            i += 1
+        used_names.add(candidate)
+
+        old_path = out_dir / old_filename
+        print(f"  {'would rename' if dry_run else 'renaming'}: {old_filename}  →  {candidate}")
+        if not dry_run:
+            if old_path.exists():
+                old_path.rename(out_dir / candidate)
+            else:
+                print(f"    ! file not on disk; manifest updated anyway")
+            info["filename"] = candidate
+            manifest_updated = True
+        renamed += 1
+
+    if not dry_run and manifest_updated:
+        save_manifest(manifest_path, manifest)
+
+    print(f"\n{'Would rename' if dry_run else 'Renamed'} {renamed} file(s).", end="")
+    if skipped_no_date:
+        print(
+            f"  {skipped_no_date} entry/entries skipped (date could not be determined).",
+            end="",
+        )
+    print()
+    print("\nChecking for duplicate report dates...")
+    dedup_reports(out_dir, manifest_path, dry_run, processed_dir=processed_dir)
+
+
+def _report_sort_key(post_url, info):
+    """Comparison key for ranking reports for the same date — higher = keep.
+
+    Prefers the highest report number. Falls back to a sequence number extracted
+    from the post URL slug (handles both sitrep-n058 and sitrep-mve-n-005 styles),
+    then to the download timestamp as a last resort.
+    """
+    num = info.get("report_number")
+    if num:
+        try:
+            return (2, int(num), "")
+        except (TypeError, ValueError):
+            pass
+    m = re.search(r"/sitrep(?:-\w+)*-n[°o]?-?0*(\d+)", post_url, re.IGNORECASE)
+    if m:
+        return (1, int(m.group(1)), "")
+    return (0, 0, info.get("downloaded_at", ""))
+
+
+_OUTDATED_LOG_FIELDS = [
+    "moved_at", "filename", "report_date", "report_number",
+    "post_url", "superseded_by_filename",
+]
+
+
+def _append_outdated_log(processed_dir, filename, post_url, info, keep_info):
+    """Append one row to data/processed/outdated_INSP_reports.csv."""
+    processed_dir.mkdir(parents=True, exist_ok=True)
+    log_path = processed_dir / "outdated_INSP_reports.csv"
+    write_header = not log_path.exists() or log_path.stat().st_size == 0
+    with log_path.open("a", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=_OUTDATED_LOG_FIELDS)
+        if write_header:
+            writer.writeheader()
+        writer.writerow({
+            "moved_at": datetime.now(timezone.utc).isoformat(),
+            "filename": filename,
+            "report_date": info.get("report_date", ""),
+            "report_number": info.get("report_number", ""),
+            "post_url": post_url,
+            "superseded_by_filename": keep_info.get("filename", ""),
+        })
+
+
+def dedup_reports(out_dir, manifest_path, dry_run, processed_dir=None):
+    """Move superseded reports for the same date to outdated_reports/.
+
+    When the manifest holds multiple entries with the same report_date, the one
+    with the highest report number is kept in 'posts'; the rest are moved to
+    <out_dir>/outdated_reports/ and recorded under 'outdated_posts' in the
+    manifest so history is preserved but the gap-filling pipeline ignores them.
+    If processed_dir is given, appends each moved report to
+    processed_dir/outdated_INSP_reports.csv.
+    """
+    from collections import defaultdict
+
+    manifest = load_manifest(manifest_path)
+    known_posts = manifest["posts"]
+
+    by_date = defaultdict(list)
+    for url, info in known_posts.items():
+        if info.get("report_date"):
+            by_date[info["report_date"]].append((url, info))
+
+    duplicates = {d: e for d, e in by_date.items() if len(e) > 1}
+    if not duplicates:
+        print("  No duplicate report dates found.")
+        return
+
+    outdated_dir = out_dir / "outdated_reports"
+    to_remove = []
+    manifest_changed = False
+
+    for date in sorted(duplicates):
+        entries = sorted(duplicates[date], key=lambda e: _report_sort_key(*e), reverse=True)
+        keep_url, keep_info = entries[0]
+        keep_num = keep_info.get("report_number") or "?"
+        print(f"\n  {date}: keeping N{keep_num} ({keep_info.get('filename', '?')})")
+
+        for url, info in entries[1:]:
+            filename = info.get("filename", "")
+            dest_name = Path(filename).name if filename else ""
+            print(f"    {'would move' if dry_run else 'moving'}: {filename}  →  outdated_reports/{dest_name}")
+            if not dry_run:
+                if not outdated_dir.exists():
+                    outdated_dir.mkdir(parents=True)
+                if filename:
+                    src = out_dir / filename
+                    dst = outdated_dir / dest_name
+                    if src.exists():
+                        src.rename(dst)
+                info["filename"] = str(Path("outdated_reports") / dest_name) if dest_name else filename
+                manifest.setdefault("outdated_posts", {})[url] = info
+                to_remove.append(url)
+                manifest_changed = True
+                if processed_dir is not None:
+                    _append_outdated_log(processed_dir, dest_name, url, info, keep_info)
+
+    for url in to_remove:
+        del known_posts[url]
+
+    if not dry_run and manifest_changed:
+        save_manifest(manifest_path, manifest)
+
+    would_move = sum(len(e) - 1 for e in duplicates.values())
+    moved = len(to_remove)
+    count = would_move if dry_run else moved
+    print(
+        f"\n{'Would move' if dry_run else 'Moved'} {count} outdated report(s)"
+        + (f" to {outdated_dir}." if not dry_run else ".")
+    )
 
 
 def listing_pages(all_pages):
@@ -233,6 +499,10 @@ def main():
                     help="Crawl every listing page instead of stopping at the first fully-seen page.")
     ap.add_argument("--dry-run", action="store_true",
                     help="Report what is new but download nothing.")
+    ap.add_argument("--fix-names", action="store_true",
+                    help="Rename PDFs stored under non-standard filenames to "
+                         "YYYY-MM-DD_INSP_report.pdf using dates from the manifest, "
+                         "then exit (does not download anything).")
     ap.add_argument("--start", default=None,
                     help="Ignore posts dated before this date (YYYY-MM-DD). "
                          "Stops crawling once an older post is reached.")
@@ -249,9 +519,15 @@ def main():
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = Path(args.manifest) if args.manifest else out_dir / "manifest.json"
+    processed_dir = out_dir.parent.parent / "processed"
+
+    if args.fix_names:
+        fix_names(out_dir, manifest_path, args.dry_run, processed_dir=processed_dir)
+        return 0
 
     manifest = load_manifest(manifest_path)
     known_posts = manifest["posts"]
+    outdated_posts = manifest.get("outdated_posts", {})
 
     # Names already in use, so date-based names never clobber each other.
     used_names = {p.name for p in out_dir.glob("*.pdf")}
@@ -260,6 +536,7 @@ def main():
     session = make_session()
     new_count = 0
     checked_posts = 0
+    undated_new = []  # (post_url, filename) for any new download with no parseable date
 
     print(f"Scanning {CATEGORY_URL}")
     for page_url in listing_pages(args.all):
@@ -289,8 +566,8 @@ def main():
                         print(f"  (reached post dated {post_date_str}, before --start {cutoff}; stopping)")
                         past_cutoff = True
                         break
-            if post_url in known_posts:
-                continue  # already downloaded in a previous run
+            if post_url in known_posts or post_url in outdated_posts:
+                continue  # already downloaded in a previous run (possibly superseded)
             page_had_new = True
             checked_posts += 1
 
@@ -306,27 +583,46 @@ def main():
                 print(f"    ? no PDF found on {post_url}")
                 continue
 
-            report_date = parse_report_date(post_url, pdf_url)
             report_number = parse_report_number(post_url)
-            filename = build_filename(post_url, pdf_url, used_names)
-            dest = out_dir / filename
 
             if args.dry_run:
-                print(f"    + NEW  {filename}  <-  {pdf_url}")
+                # Can't read the PDF without downloading; best-effort from URL/filename.
+                dry_date = parse_report_date(post_url, pdf_url)
+                dry_filename = build_filename(dry_date, post_url, pdf_url, used_names)
+                print(f"    + NEW  {dry_filename}  <-  {pdf_url}")
                 new_count += 1
                 continue
+
+            # Download to the raw PDF name first; we'll rename once we know the date.
+            raw_name = safe_filename(pdf_url)
+            tmp_dest = out_dir / raw_name
+            # Avoid clobbering a file that belongs to a different manifest entry.
+            if raw_name in used_names:
+                tmp_dest = out_dir / f"_tmp_{raw_name}"
 
             try:
                 pdf_resp = get(session, pdf_url)
             except requests.RequestException as e:
                 print(f"    ! failed to download {pdf_url}: {e}")
-                # This name won't be used after all; free it for reuse.
-                used_names.discard(filename)
                 continue
             time.sleep(POLITE_DELAY)
 
-            dest.write_bytes(pdf_resp.content)
+            tmp_dest.write_bytes(pdf_resp.content)
+
+            # Authoritative date: PDF text first, URL/filename as fallback.
+            report_date = _date_from_pdf_text(tmp_dest) or parse_report_date(post_url, pdf_url)
+
+            filename = build_filename(report_date, post_url, pdf_url, used_names)
+            dest = out_dir / filename
+            if tmp_dest != dest:
+                tmp_dest.rename(dest)
+
             print(f"    + downloaded {filename} ({len(pdf_resp.content):,} bytes)")
+
+            if not report_date:
+                print(f"    ! WARNING: no date found for {post_url} — stored as {filename}",
+                      file=sys.stderr)
+                undated_new.append((post_url, filename))
 
             known_posts[post_url] = {
                 "pdf_url": pdf_url,
@@ -352,6 +648,18 @@ def main():
     else:
         print(f"Done. {new_count} new report(s) downloaded. "
               f"Archive now holds {len(known_posts)} report(s) in {out_dir}/")
+
+    print("\nChecking for duplicate report dates...")
+    dedup_reports(out_dir, manifest_path, args.dry_run, processed_dir=processed_dir)
+
+    if undated_new:
+        print("\nERROR: the following newly-downloaded report(s) have no parseable date.",
+              file=sys.stderr)
+        print("Run `python scripts/collect_INSP_reports.py --fix-names` to repair them.",
+              file=sys.stderr)
+        for url, fname in undated_new:
+            print(f"  {fname}  ({url})", file=sys.stderr)
+        return 1
 
     return 0
 

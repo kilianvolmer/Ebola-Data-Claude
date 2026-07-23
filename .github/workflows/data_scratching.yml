@@ -3,13 +3,16 @@
 
 name: Run scripts
 on:
-  push:
-    branches: [ "main" ]
-  schedule: 
-    - cron: "0 2 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+  pull-requests: write
+
+env:
+  SUMMARY_TOKEN: ${{secrets.SUMMARY_TOKEN}}
+  SUMMARY_URL: ${{secrets.SUMMARY_URL}}
+
 
 jobs:
   fetch_new_data:
@@ -33,6 +36,13 @@ jobs:
       run: python scripts/collect_AfricanWHO_reports.py
     - name: Fetch INSP
       run: python scripts/collect_INSP_reports.py
+    - name: Extract numerical data DRC
+      run: python scripts/collect_numerical_data_DRC.py
+    - name: Extract numerical data Uganda
+      run: python scripts/collect_numerical_data_uganda.py
+    - name: Get current date
+      id: date
+      run: echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
     - name: Commit new files
       run: |
           set -euo pipefail
@@ -45,3 +55,10 @@ jobs:
           fi
           git commit -m "new files: cached $(date -u +%Y-%m-%d)"
           git push
+    - run: |
+        curl -X POST "$SUMMARY_URL" \
+          -H "Authorization: Bearer $SUMMARY_TOKEN" \
+          -H "anthropic-version: 2023-06-01" \
+          -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+          -H "Content-Type: application/json" \
+          -d '{"text": "Run analyze scripts"}'
