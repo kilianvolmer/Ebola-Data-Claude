@@ -84,13 +84,6 @@
       "report_number": "50",
       "downloaded_at": "2026-07-16T13:47:12.413668+00:00"
     },
-    "https://insp.cd/sitrep-n049-mvb_02-07-2026/": {
-      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°049_02_07_2026-3.pdf",
-      "filename": "2026-07-02_n49_INSP_report.pdf",
-      "report_date": "2026-07-02",
-      "report_number": "49",
-      "downloaded_at": "2026-07-16T13:47:19.292415+00:00"
-    },
     "https://insp.cd/sitrep-n48-mvb_01-07-2026/": {
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_20260701_OK.pdf",
       "filename": "2026-07-01_INSP_report.pdf",
@@ -280,13 +273,6 @@
       "report_number": "19",
       "downloaded_at": "2026-07-16T13:51:00.450147+00:00"
     },
-    "https://insp.cd/sitrep-n018-mvb_01-06-2026/": {
-      "pdf_url": "https://insp.cd/wp-content/uploads/2026/06/Daft-SitRep_MVE_RDC_N18_01_06_2026_JO_PA-Final-1.pdf",
-      "filename": "2026-06-01_n18_INSP_report.pdf",
-      "report_date": "2026-06-01",
-      "report_number": "18",
-      "downloaded_at": "2026-07-16T13:51:11.724751+00:00"
-    },
     "https://insp.cd/sitrep-n017-mvb_31-2026/": {
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/06/SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf",
       "filename": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf",
@@ -440,6 +426,22 @@
       "report_date": "2026-07-20",
       "report_number": "67",
       "downloaded_at": "2026-07-23T05:03:46.723097+00:00"
+    }
+  },
+  "outdated_posts": {
+    "https://insp.cd/sitrep-n018-mvb_01-06-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/06/Daft-SitRep_MVE_RDC_N18_01_06_2026_JO_PA-Final-1.pdf",
+      "filename": "outdated_reports/2026-06-01_n18_INSP_report.pdf",
+      "report_date": "2026-06-01",
+      "report_number": "18",
+      "downloaded_at": "2026-07-16T13:51:11.724751+00:00"
+    },
+    "https://insp.cd/sitrep-n049-mvb_02-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°049_02_07_2026-3.pdf",
+      "filename": "outdated_reports/2026-07-02_n49_INSP_report.pdf",
+      "report_date": "2026-07-02",
+      "report_number": "49",
+      "downloaded_at": "2026-07-16T13:47:19.292415+00:00"
     }
   }
 }
