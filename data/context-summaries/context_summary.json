@@ -1,0 +1,1037 @@
+[
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-19",
+        "file_name": "2026-06-19_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Chronic insecurity and armed-group activity (notably CODECO and ADF) restrict humanitarian access to high-risk and hard-to-reach areas, requiring security coordination and repeatedly disrupting contact tracing, surveillance, patient referral and safe/dignified burials; movement restrictions further hamper the response in the outbreak epicentre."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Ituri and South Kivu (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Direct attacks on response teams and facilities: Ebola treatment centres in Mongbwalu and Rwampara were set on fire by communities (patients fled); a safe-and-dignified-burial team was attacked in Katana (South Kivu) on 4 June 2026, forcing responders to abandon a body; four response personnel were injured in a Bunia attack linked to tensions over control measures; and an attack at the Muchanga bridge paralysed activities in Nyankunde, delaying confirmation and disrupting key response activities."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri and North Kivu (DRC); DRC-Uganda-South Sudan borders",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Intense cross-border population mobility across long, porous borders with Uganda and South Sudan, with Bunia functioning as a commercial and transport hub and commercial trucking routes along the DRC-Uganda corridor; cited as a major driver of continued transmission and regional/urban/riverine spread, including toward Haut-Uele and Tshopo."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Artisanal and industrial mining-linked mobility corridors identified as transmission drivers and likely sites of early silent spillover, with Mongbwalu the highest-priority transmission node and Kibali and Muchacha flagged as potential amplification zones; the predominance of cases among economically active adults is consistent with mining-associated mobility."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri (DRC)",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "context_description": "Large-scale, recurrent population displacement in the affected area: Ituri (population over 8 million) hosts more than one million internally displaced persons amid two decades of conflict, with massive internal displacement and cross-border flows across the wider (~15 million population) eastern DRC region complicating surveillance and response."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "North Kivu (DRC)",
+    "starting_date": "2026-06-14",
+    "end_date": null,
+    "context_description": "Spread into densely populated, highly connected urban and commercial centres in North Kivu (Katwa, Butembo, Beni) with substantial population mobility and regional connectivity, suggesting increasingly established transmission chains in urban settings."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Community fear, mistrust and resistance to response activities, driven by rumours and misinformation (including self-medication and traditional remedies), manifested as refusals of household decontamination, refusal of post-mortem swabs on deceased bodies, resistance to safe and dignified burials and reduced attendance at health facilities; persistent trust gaps undermine outbreak control."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Patients refusing isolation or absconding from treatment/isolation centres and, in some cases, being released under community pressure (e.g. 18 suspected cases fled Mongbwalu after a security incident; repeated abscondments in Ituri), undermining continuity of care and increasing the risk of community transmission; refusals partly linked to inadequate standards at treatment facilities."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-06-14",
+    "end_date": null,
+    "context_description": "Delayed care-seeking and late presentation: patients travel while already severely ill and a very high proportion of deaths (about 92% as of early July) occur in the community or before admission, contributing to elevated case fatality (highest in North Kivu) and indicating care-seeking, referral and access delays."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "national (DRC)",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Case data are provisional and subject to frequent revision through ongoing reclassification and data harmonization: suspected cases pending reclassification (e.g. 116 as of 31 May), delayed laboratory confirmation, and retrospective reallocation of previously unallocated cases and deaths (e.g. 77 cases and 10 deaths reassigned in late June) mean the epidemiological picture should be interpreted with caution."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Contact follow-up remained suboptimal and volatile, with major hotspots at times reporting no contacts followed (only about 19% seen within 24h in late May, rising toward 70-81% but with renewed degradation in Ituri, e.g. 61.5% on 16 July); low follow-up leaves many contacts unreached and hampers interruption of transmission chains."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Ituri, North Kivu and South Kivu (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Diagnostic constraints affecting the epidemiological picture: recurrent reagent stockouts and sample backlogs, limited early lab throughput (about 6 samples/hour), power outages disrupting molecular testing, long turnaround times, delayed result reporting and weak data integration; decentralized proximity laboratories (e.g. Butembo, Mambasa, Logo) still being deployed leave confirmation delays and undetected transmission."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "context_description": "Detection gaps and underreporting: low alert reporting from health zones, a high proportion of community deaths, many new infections occurring outside known contact lists, delayed case detection, incomplete case-investigation forms (no line list early on) and detection of previously undetected transmission in newly reporting health zones, all indicating an incomplete understanding of transmission dynamics."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "regional",
+    "starting_date": "2026-06-07",
+    "end_date": null,
+    "context_description": "Large funding gap for the continental/regional response: the joint WHO-Africa CDC preparedness and response plan (June-November 2026) sought about US$518 million and the interagency requirement was around US$517 million, with WHO facing a 71-72% funding shortfall; approximately US$900 million in pledges was announced in late June 2026 but required urgent operationalization, and the gap constrained decentralized operations and surge capacity in hotspot and insecure areas."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-19",
+        "file_name": "2026-06-19_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "national (DRC)",
+    "starting_date": "2026-05-25",
+    "end_date": null,
+    "context_description": "Insufficient financial resources to support all national response pillars in the DRC, slowing operations: a national Ebola response plan budgeted at about US$240 million and a reported national funding gap of around US$20-21.5 million, with calls for direct financing of health zones and dedicated funding to sustain frontline activities."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Bunia, Ituri (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": "2026-06-02",
+    "context_description": "Supply-pipeline and logistics constraints disrupted response scale-up, notably the closure of Bunia airport (late May) which limited cargo throughput and field delivery, alongside delays in the release of medical supplies; the airport was reopened on 2 June 2026, significantly improving cargo throughput and delivery timelines."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri, North Kivu and South Kivu (DRC)",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Critically weak infection prevention and control (IPC) readiness in health facilities: overall IPC performance averaged around 44% (many facilities below 50%, North Kivu about 38.8%), with major gaps in screening, triage, isolation capacity (only about 15% of triage units functional) and post-exposure management, and inadequate decontamination, driving a high risk of healthcare-associated (nosocomial) transmission."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Healthcare-worker infections and deaths signal ongoing nosocomial transmission and workforce depletion: from four health-worker deaths at the outset in Mongbwalu, infections rose to 96 with 19 deaths (CFR about 19.7%) among health workers by early July (INSP reporting 119 personnel cases including 36 deaths), reflecting occupational exposure and inadequate IPC implementation."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-06-14",
+    "end_date": null,
+    "context_description": "Treatment and isolation bed capacity approaching or exceeding saturation as a strain signal: national bed occupancy rose from about 84% (mid-June) to about 94-96% by early July, with North Kivu exceeding capacity (over 100%, reaching 126-138%) and Ituri around 78-92%, causing admission delays and heightening nosocomial-transmission risk."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Insufficient standardized treatment capacity: early absence of standardized isolation, transit and Ebola treatment centres in Ituri and, despite expansion, treatment capacity remaining insufficient for the caseload, with confirmed and suspected cases sharing facilities in some hotspots (e.g. Nizi) lacking dedicated ETCs or transit centres, delaying safe isolation."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-14",
+        "file_name": "2026-06-14_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-25",
+        "file_name": "2026-05-25_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-28",
+        "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Persistent shortages of critical supplies and equipment as response constraints: PPE and IPC materials (including in North Kivu), essential medicines, ambulances, oxygen, intensive-care support, generators, blood, dignity kits, base/household kits and fuel, compounded by supply-chain and logistics challenges, undermining case management and IPC."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-05-27",
+        "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-06",
+        "file_name": "2026-07-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Bunia and Rwampara, Ituri (DRC)",
+    "starting_date": "2026-05-27",
+    "end_date": null,
+    "context_description": "Health-worker industrial action over unpaid allowances/salaries: providers in Ituri first threatened to strike in late May (demanding allowances and protection), and by early July a strike of providers in the Bunia and Rwampara health zones suspended response activities including safe and dignified burials; a resumption was announced following the intervention of the military governor of Ituri, with calls to regularize payments and secure dedicated funding."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      }
+    ],
+    "category": "environment_other",
+    "location": "eastern DRC (Ituri, North Kivu, South Kivu)",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "context_description": "The outbreak is occurring within a complex, chronic humanitarian crisis in eastern DRC (over two decades of armed conflict), characterized by large-scale displacement, acute food insecurity, gender-based violence, limited access to health services and underfunded humanitarian operations, all of which complicate surveillance and response."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-17",
+        "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_INSP_report.pdf"
+      }
+    ],
+    "category": "environment_other",
+    "location": "Ituri and North Kivu (DRC)",
+    "starting_date": "2026-07-17",
+    "end_date": null,
+    "context_description": "Continuity of essential (non-Ebola) health services is compromised by the outbreak and response, raising the risk of increased indirect (non-Ebola) mortality; free-of-charge care and strengthened continuity of essential health services are flagged as needed mitigations."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-11",
+        "file_name": "2026-07-11_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "DRC; Uganda; region",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "WHO assesses the risk as Very High nationally in the DRC, High in Uganda and for countries sharing land borders, and Low at the broader regional and global levels (a PHEIC was declared on 16 May 2026); drivers cited include sustained community transmission that outpaces response capacity, undetected transmission chains, cross-border and mining-linked mobility, insecurity, surveillance and contact-tracing gaps, and demonstrated international exportation (an imported case in France). Africa CDC similarly rates the risk very high in affected provinces and high for cross-border spread."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-31",
+        "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-28",
+        "file_name": "2026-06-28_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-07-05",
+        "file_name": "2026-07-05_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "South Sudan, Kenya, Tanzania, Rwanda, Burundi, Central African Republic and other at-risk countries",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Regional readiness of neighbouring/at-risk countries assessed as insufficient: an average readiness score of about 57-58% among Priority 1 and 2 countries, with countries tiered by risk (DRC and Uganda Priority 1A; South Sudan, Burundi and Rwanda Priority 1B; Angola, CAR, Republic of Congo, Ethiopia, Kenya, Tanzania and Zambia Priority 2). By late June all ten Priority 1 and 2 countries had completed contingency plans, and regional readiness deployments were ongoing to South Sudan, Kenya and the DRC."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-21",
+        "file_name": "2026-06-21_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "Uganda",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Uganda's readiness for the cross-border threat: a national risk assessment classified 26 districts as very high risk and 18 as high risk; national and regional Emergency Operations Centres were activated and a national response plan finalized; IPC readiness improved to about 66.6% though 311 facilities remained below the minimum IPC threshold."
+  }
+]
