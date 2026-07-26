@@ -40,7 +40,7 @@ jobs:
     - name: Extract numerical data Uganda
       run: python scripts/collect_numerical_data_uganda.py
     - name: Extract mobility data
-      run: python scripts/collect_mobility_data.py
+      run: python scripts/collect_mobility_data.py check
     - name: Get current date
       id: date
       run: echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
