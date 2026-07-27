@@ -3,43 +3,48 @@
 Download the WHO "Ebola Bundibugyo Virus Disease Outbreak" Weekly External
 Situation Report PDFs.
 
-There are two sources:
-  1. A fixed set of seed links on WHO IRIS (the reports published so far).
-     These are opaque bitstream UUIDs with no date in the URL.
-  2. The WHO AFRO publication page, which shows the *latest* report and is
-     refreshed roughly weekly:
-       https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-1
+Discovery is done by scraping the WHO AFRO publications listing filtered to the
+Ebola-Bundibugyo bulletin topic:
+    https://www.afro.who.int/publications?doc_type=Bulletin&topic=534
+The listing is server-rendered, newest first, and paginated with ?page=N
+(0-indexed). Each entry's title carries the report number and the "Data as of"
+date, e.g. "... Weekly External Situation Report 10, Data as of 19 July 2026".
 
-What this script does (per the requirements):
-  1. Stores all known report links in a metadata file (metadata.json).
-  2. Downloads each report's PDF if it hasn't been downloaded already.
-  3. Checks the AFRO page for a newly-published report and adds/downloads it.
+For every report of the current Bundibugyo series that we do not already have,
+the script opens the report's detail page and reads the linked WHO IRIS
+bitstream. The link shown on the page (iris.who.int/bitstreams/<uuid>/download)
+is a DSpace single-page-app shell, NOT the PDF; the actual bytes come from the
+DSpace REST API, so the UUID is rewritten to:
+    https://iris.who.int/server/api/core/bitstreams/<uuid>/content
 
 Files are saved as:
-     <date>_afro_who_reports.pdf     e.g.  2026-07-05_afro_who_reports.pdf
-where <date> is the report's "Data as of" date. That date is the only
-per-report identifier available for every report (the seed URLs carry no
-date), and using it also means the same report served under two different
-IRIS bitstream URLs is stored only once.
+     <date>_afro_who_reports.pdf     e.g.  2026-07-19_afro_who_reports.pdf
+where <date> is the report's "Data as of" date. Using the date as the file
+identifier means the same report served under two different IRIS bitstream URLs
+is stored only once.
 
 The publication date is resolved, in order, from:
-  a) the AFRO page title ("... Data as of 05 July 2026"), when discovered there,
-  b) the download's Content-Disposition filename (e.g. ...05072026.pdf),
+  a) the listing/detail title ("... Data as of 19 July 2026"),
+  b) the download's Content-Disposition filename (e.g. ...19072026.pdf),
   c) the first page of the PDF itself (needs the optional `pypdf` package).
+
+Only the 2026 Bundibugyo series is downloaded; unrelated older Ebola sitreps
+that share the same listing topic are ignored.
 
 Dependencies:  requests   (required)
                pypdf      (optional but recommended: enables date detection
-                           from the PDF text for the seed links)
+                           from the PDF text as a fallback)
     pip install requests pypdf
 
 Usage:
     python collect_AfricanWHO_reports.py                 # normal run
     python collect_AfricanWHO_reports.py --out ./who     # choose output folder
     python collect_AfricanWHO_reports.py --dry-run       # show actions, download nothing
-    python collect_AfricanWHO_reports.py --no-afro-check # only handle the seed links
+    python collect_AfricanWHO_reports.py --all           # re-check every listing entry
 """
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -51,21 +56,20 @@ from pathlib import Path
 import requests
 
 # ---------------------------------------------------------------------------
-# Seed links supplied for reports published so far (stored into metadata).
+# Report discovery: the WHO AFRO publications listing, filtered to the
+# Ebola-Bundibugyo bulletin topic. Server-rendered, newest first, paginated
+# with ?page=N (0-indexed). doc_type/topic are broken out so they are easy to
+# update if WHO changes them.
 # ---------------------------------------------------------------------------
-SEED_BITSTREAMS = [
-    "https://iris.who.int/server/api/core/bitstreams/b6e1e783-91c3-43c8-ab90-16ceaa9948f0/content",
-    "https://iris.who.int/server/api/core/bitstreams/13af547b-f757-48d8-bd73-ed3060774eff/content",
-    "https://iris.who.int/server/api/core/bitstreams/2f969fbf-de50-4154-880b-ccf471b21356/content",
-    "https://iris.who.int/server/api/core/bitstreams/a296c3f1-0338-4a05-9ee8-6cf93ad7c292/content",
-    "https://iris.who.int/server/api/core/bitstreams/360b6ad5-1fff-4054-a41d-f6744919a2d9/content",
-    "https://iris.who.int/server/api/core/bitstreams/9f709b11-f8ab-4d3b-aba9-9fe7fa743395/content",
-    "https://iris.who.int/server/api/core/bitstreams/6eda0efa-73d3-42dd-900b-b75f92b6b301/content",
-    "https://iris.who.int/server/api/core/bitstreams/1a349e89-23a3-49ed-adc8-bec235dd3f56/content",
-]
+AFRO_BASE = "https://www.afro.who.int"
+LISTING_DOC_TYPE = "Bulletin"
+LISTING_TOPIC = "534"
+LISTING_URL = f"{AFRO_BASE}/publications?doc_type={LISTING_DOC_TYPE}&topic={LISTING_TOPIC}"
+MAX_LISTING_PAGES = 25  # safety cap for the pagination loop
 
-AFRO_PAGE = ("https://www.afro.who.int/countries/democratic-republic-of-congo/"
-             "publication/ebola-bundibugyo-virus-disease-outbreak-1")
+# The DSpace REST endpoint that actually serves PDF bytes (the on-page
+# /bitstreams/<uuid>/download link only returns a single-page-app HTML shell).
+IRIS_CONTENT_URL = "https://iris.who.int/server/api/core/bitstreams/{uuid}/content"
 
 # A browser-like UA: WHO IRIS rejects obvious bots.
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -90,6 +94,21 @@ DATA_AS_OF_RE = re.compile(
     r"data\s+as\s+of\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", re.IGNORECASE)
 REPORT_NO_RE = re.compile(
     r"situation\s+report\s*#?\s*0*(\d+)", re.IGNORECASE)
+
+# Listing-page parsing (regex-on-HTML, matching the sibling collectors).
+ARTICLE_RE = re.compile(
+    r'<article class="pub-list-item">(.*?)</article>', re.IGNORECASE | re.DOTALL)
+TITLE_LINK_RE = re.compile(
+    r'<h3 class="pub-list-title">\s*<a\s+href="([^"]+)"[^>]*>(.*?)</a>',
+    re.IGNORECASE | re.DOTALL)
+PUB_DATE_RE = re.compile(
+    r'<small class="pub-card-date">\s*(.*?)\s*</small>', re.IGNORECASE | re.DOTALL)
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def clean_text(s):
+    """Strip HTML tags and unescape entities from a snippet of markup."""
+    return html.unescape(TAG_RE.sub("", s)).strip()
 
 
 def make_session():
@@ -303,26 +322,77 @@ def process_report(session, meta, out_dir, url, source, dry_run, hint_date=None,
     return True
 
 
-def check_afro_page(session, meta):
-    """Return list of (url, date_iso, report_no) for report links on the AFRO page."""
-    try:
-        resp = get(session, AFRO_PAGE)
-    except requests.RequestException as e:
-        print(f"! could not fetch AFRO page: {e}")
-        return []
-    html = resp.text
-    page_date = date_from_text(html)
-    page_no = report_no_from_text(html)
-    links = []
-    seen = set()
-    for m in IRIS_LINK_RE.finditer(html):
-        url = m.group(0)
-        u = uuid_of(url)
-        if u in seen:
+def parse_listing_page(html_text):
+    """Parse one AFRO listing page into a list of entry dicts (newest first)."""
+    entries = []
+    for block in ARTICLE_RE.findall(html_text):
+        m = TITLE_LINK_RE.search(block)
+        if not m:
             continue
-        seen.add(u)
-        links.append((url, page_date, page_no))
-    return links
+        href = html.unescape(m.group(1).strip())
+        title = clean_text(m.group(2))
+        dm = PUB_DATE_RE.search(block)
+        entries.append({
+            "detail_url": href if href.startswith("http") else AFRO_BASE + href,
+            "title": title,
+            "pub_card_date": clean_text(dm.group(1)) if dm else None,
+            "report_date": date_from_text(title),
+            "report_number": report_no_from_text(title),
+        })
+    return entries
+
+
+def is_current_series(entry):
+    """True for the 2026 Bundibugyo Weekly External Situation Report series.
+
+    Older Ebola sitreps that share the listing topic lack the "BUNDIBUGYO"
+    marker and/or a parseable "Data as of" date + report number, so they are
+    excluded.
+    """
+    return ("bundibugyo" in entry["title"].lower()
+            and entry["report_date"] is not None
+            and entry["report_number"] is not None)
+
+
+def iter_listing(session):
+    """Scrape every page of the AFRO listing; return de-duplicated entries."""
+    all_entries = []
+    seen = set()
+    for page in range(MAX_LISTING_PAGES):
+        url = f"{LISTING_URL}&page={page}"
+        try:
+            resp = get(session, url)
+        except requests.RequestException as e:
+            print(f"! could not fetch listing page {page}: {e}", file=sys.stderr)
+            break
+        # A page beyond the last one repeats the final page, so stop once a
+        # page contributes no new detail URLs (also covers an empty page).
+        new = [e for e in parse_listing_page(resp.text)
+               if e["detail_url"] not in seen]
+        if not new:
+            break
+        seen.update(e["detail_url"] for e in new)
+        all_entries.extend(new)
+        time.sleep(POLITE_DELAY)
+    return all_entries
+
+
+def detail_pdf_url(session, detail_url):
+    """Open a report's detail page and return its IRIS REST content URL."""
+    try:
+        resp = get(session, detail_url)
+    except requests.RequestException as e:
+        print(f"  ! could not fetch detail page {detail_url}: {e}", file=sys.stderr)
+        return None
+    time.sleep(POLITE_DELAY)
+    m = IRIS_LINK_RE.search(resp.text)
+    if not m:
+        print(f"  ! no IRIS bitstream link found on {detail_url}", file=sys.stderr)
+        return None
+    uuid = uuid_of(m.group(0))
+    if not uuid:
+        return None
+    return IRIS_CONTENT_URL.format(uuid=uuid)
 
 
 def main():
@@ -330,8 +400,9 @@ def main():
     ap.add_argument("--out", default="data/raw/who_reports", help="Output folder (default: data/raw/who_reports)")
     ap.add_argument("--metadata", default=None, help="Metadata JSON path (default: <out>/metadata.json)")
     ap.add_argument("--dry-run", action="store_true", help="Show actions, download nothing.")
-    ap.add_argument("--no-afro-check", action="store_true",
-                    help="Do not check the AFRO page for a new report.")
+    ap.add_argument("--all", action="store_true",
+                    help="Re-check every listing entry (open detail pages even for "
+                         "reports already stored).")
     args = ap.parse_args()
 
     out_dir = Path(args.out)
@@ -342,28 +413,38 @@ def main():
     session = make_session()
     downloaded = 0
 
-    # ---- 1 & 2: record seed links + download any not yet downloaded --------
-    print(f"Processing {len(SEED_BITSTREAMS)} seed report link(s)")
-    for url in SEED_BITSTREAMS:
-        if process_report(session, meta, out_dir, url, source="seed", dry_run=args.dry_run):
+    # ---- Discover reports from the AFRO listing ----------------------------
+    print(f"Scraping listing: {LISTING_URL}")
+    entries = [e for e in iter_listing(session) if is_current_series(e)]
+    if not entries:
+        print("! no Bundibugyo situation reports found on the AFRO listing — the "
+              "site layout or topic filter may have changed.", file=sys.stderr)
+        return 0
+    newest = entries[0]
+    print(f"Found {len(entries)} Bundibugyo report(s) listed "
+          f"(newest: {newest['report_date']}, report {newest['report_number']}).")
+
+    # ---- Download any we do not already have -------------------------------
+    for e in entries:
+        date_iso = e["report_date"]
+        report_no = e["report_number"]
+        have = ((date_iso and (out_dir / filename_for(date_iso, "")).exists())
+                or already_have_date(meta, date_iso))
+        if have and not args.all:
+            print(f"  = report {report_no or '?'} ({date_iso}) already archived; skipping")
+            continue
+
+        tag = "recheck" if have else "NEW"
+        print(f"  - report {report_no or '?'} ({date_iso}) [{tag}] {e['detail_url']}")
+
+        pdf_url = detail_pdf_url(session, e["detail_url"])
+        if not pdf_url:
+            continue
+        if process_report(session, meta, out_dir, pdf_url, source="afro-listing",
+                          dry_run=args.dry_run, hint_date=date_iso, hint_no=report_no):
             downloaded += 1
         if not args.dry_run:
             save_metadata(meta_path, meta)
-
-    # ---- 3: check the AFRO page for a newly published report ---------------
-    if not args.no_afro_check:
-        print(f"\nChecking AFRO page for a new report:\n  {AFRO_PAGE}")
-        for url, date_iso, report_no in check_afro_page(session, meta):
-            u = uuid_of(url)
-            known = u in meta["reports"] and meta["reports"][u].get("downloaded")
-            tag = "known" if known else "NEW"
-            print(f"  - AFRO links report {report_no or '?'} "
-                  f"({date_iso or 'date?'}) [{tag}] {u[:8]}…")
-            if process_report(session, meta, out_dir, url, source="afro-page",
-                              dry_run=args.dry_run, hint_date=date_iso, hint_no=report_no):
-                downloaded += 1
-            if not args.dry_run:
-                save_metadata(meta_path, meta)
 
     if not args.dry_run:
         save_metadata(meta_path, meta)
