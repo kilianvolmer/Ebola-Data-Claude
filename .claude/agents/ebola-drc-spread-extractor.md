@@ -12,7 +12,7 @@ description: >
   structured English JSON to data/spread-summaries/ (spread_summary.json + 
   screened_reports.json). Does NOT fetch anything from the web and does NOT forecast.
 tools: Read, Write, Glob, Bash
-model: claude-opus-4-8
+model: claude-opus-5
 effort: xhigh
 ---
 

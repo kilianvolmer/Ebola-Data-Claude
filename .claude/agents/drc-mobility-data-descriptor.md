@@ -3,7 +3,7 @@ name: drc-mobility-data-descriptor
 description: >
   Inspects the mobility data and produces a summary to help forecasting models decide whether they want to use this data.
 tools: Read, Write
-model: claude-opus-4-8
+model: claude-opus-5
 effort: xhigh
 ---
 
