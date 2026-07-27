@@ -123,13 +123,18 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
       }
     ],
     "category": "population_mobility",
     "location": "Ituri and North Kivu (DRC); DRC-Uganda-South Sudan borders",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Intense cross-border population mobility across long, porous borders with Uganda and South Sudan, with Bunia functioning as a commercial and transport hub and commercial trucking routes along the DRC-Uganda corridor; cited as a major driver of continued transmission and regional/urban/riverine spread, including toward Haut-Uele and Tshopo."
+    "context_description": "Intense cross-border population mobility across long, porous borders with Uganda and South Sudan, with Bunia functioning as a commercial and transport hub and commercial trucking routes along the DRC-Uganda corridor; cited as a major driver of continued transmission and regional/urban/riverine spread, including toward Haut-Uele and Tshopo. Border-adjacent health zones near the Uganda border (Mahagi, Aru, Ariwara) continue to sustain cross-border spread risk (Africa CDC, 21 July 2026)."
   },
   {
     "source": [
@@ -353,13 +358,23 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-22",
+        "file_name": "2026-07-22_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "national (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Case data are provisional and subject to frequent revision through ongoing reclassification and data harmonization: suspected cases pending reclassification (e.g. 116 as of 31 May), delayed laboratory confirmation, and retrospective reallocation of previously unallocated cases and deaths (e.g. 77 cases and 10 deaths reassigned in late June) mean the epidemiological picture should be interpreted with caution."
+    "context_description": "Case data are provisional and subject to frequent revision through ongoing reclassification and data harmonization: suspected cases pending reclassification, delayed laboratory confirmation, and retrospective reallocation of previously unallocated cases and deaths mean the epidemiological picture should be interpreted with caution. A major harmonization of the Ituri and North Kivu provincial databases with the national level on 22 July 2026 produced large increases in cumulative totals that reflect integration of harmonized provincial databases rather than only the last 24 hours' notifications, with further cases added after database harmonization (e.g. Wamba, Haut-Uele)."
   },
   {
     "source": [
@@ -407,13 +422,23 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Ituri and North Kivu (DRC)",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "Contact follow-up remained suboptimal and volatile, with major hotspots at times reporting no contacts followed (only about 19% seen within 24h in late May, rising toward 70-81% but with renewed degradation in Ituri, e.g. 61.5% on 16 July); low follow-up leaves many contacts unreached and hampers interruption of transmission chains."
+    "context_description": "Contact follow-up remained suboptimal and below the 95% operational target: after earlier volatility (only about 19% seen within 24h in late May, later rising toward 70-81%), national follow-up plateaued around 74-78% in late July 2026, lowest in Ituri (about 72-76%) and Haut-Uele (about 65%), with several health zones lacking available follow-up data at consolidation; low follow-up leaves many contacts unreached and hampers interruption of transmission chains."
   },
   {
     "source": [
@@ -456,13 +481,23 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
       }
     ],
     "category": "surveillance_data_quality",
     "location": "Ituri, North Kivu and South Kivu (DRC)",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "context_description": "Diagnostic constraints affecting the epidemiological picture: recurrent reagent stockouts and sample backlogs, limited early lab throughput (about 6 samples/hour), power outages disrupting molecular testing, long turnaround times, delayed result reporting and weak data integration; decentralized proximity laboratories (e.g. Butembo, Mambasa, Logo) still being deployed leave confirmation delays and undetected transmission."
+    "context_description": "Diagnostic constraints affecting the epidemiological picture: recurrent reagent stockouts and sample backlogs, limited early lab throughput, power outages disrupting molecular testing, long turnaround times, delayed result reporting and weak data integration. Decentralized proximity laboratories are being progressively deployed (Logo installed in Ituri and a Kasenyi/Tchomia laboratory inaugurated around 24 July 2026, diagnostics starting in Haut-Uele) while Butembo and Mambasa laboratories remain pending, so long confirmation delays and undetected transmission persist until decentralized capacity is fully in place."
   },
   {
     "source": [
@@ -680,18 +715,29 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Ituri and North Kivu (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "context_description": "Healthcare-worker infections and deaths signal ongoing nosocomial transmission and workforce depletion: from four health-worker deaths at the outset in Mongbwalu, infections rose to 96 with 19 deaths (CFR about 19.7%) among health workers by early July (INSP reporting 119 personnel cases including 36 deaths), reflecting occupational exposure and inadequate IPC implementation."
+    "context_description": "Healthcare/frontline-worker infections and deaths signal ongoing nosocomial transmission and workforce depletion: from four health-worker deaths at the outset in Mongbwalu, cumulative frontline-personnel (PPL) infections in Ituri rose to about 123 cases with 37 deaths (CFR around 30%) by 21-25 July 2026, reflecting occupational exposure and inadequate IPC implementation."
   },
   {
     "source": [
       "AfroWHO",
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -723,13 +769,23 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "category": "health_system",
     "location": "Ituri and North Kivu (DRC)",
     "starting_date": "2026-06-14",
     "end_date": null,
-    "context_description": "Treatment and isolation bed capacity approaching or exceeding saturation as a strain signal: national bed occupancy rose from about 84% (mid-June) to about 94-96% by early July, with North Kivu exceeding capacity (over 100%, reaching 126-138%) and Ituri around 78-92%, causing admission delays and heightening nosocomial-transmission risk."
+    "context_description": "Treatment and isolation bed capacity approaching or exceeding saturation as a strain signal: through late July 2026 national bed occupancy fluctuated around 82-96% while North Kivu persistently exceeded capacity (about 119-138%) and Ituri ran around 75-92%, causing admission delays and heightening nosocomial-transmission risk."
   },
   {
     "source": [
