@@ -205,11 +205,16 @@
         "source": "INSP",
         "date_report": "2026-07-18",
         "file_name": "2026-07-18_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Mangobo (Tshopo)",
     "starting_date": null,
     "end_date": null,
-    "pharma_description": "Compassionate treatment (traitement compassionnel) was administered to 2 contacts at the CS FEDI health centre in Mangobo health zone, Tshopo province (DRC), with the support of the INRB team."
+    "pharma_description": "Compassionate/experimental treatment (traitement compassionnel / traitement experimental) was administered to 2 contacts at the CS FEDI health centre in Mangobo health zone, Tshopo province (DRC), with the support of the INRB team; as of 25 July 2026 the treatment was still ongoing (reported at day 8)."
   }
 ]
