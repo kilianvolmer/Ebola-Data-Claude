@@ -25,12 +25,17 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": null,
     "end_date": null,
-    "npi_description": "DRC: Contact tracing and daily follow-up of contacts of confirmed BVD cases, ongoing across affected provinces (Ituri, North Kivu, South Kivu, later Haut-Uele and Tshopo). Follow-up remained below the 95% operational target (national follow-up rate 77.2% on 21 July 2026); monitoring in South Kivu was completed/closed after the 21-day period."
+    "npi_description": "DRC: Contact tracing and daily follow-up of contacts of confirmed BVD cases, ongoing across affected provinces (Ituri, North Kivu, later Haut-Uele and Tshopo). Follow-up remained below the 95% operational target (national follow-up rate 77.8% on 25 July 2026, 12,010/15,440 contacts seen; Ituri 75.6%, North Kivu 83.7%, Haut-Uele 64.8%, Tshopo 90.9%); monitoring in South Kivu was completed/closed after the 21-day period."
   },
   {
     "source": [
@@ -58,12 +63,17 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": null,
     "end_date": null,
-    "npi_description": "DRC: Screening of travellers for BVD symptoms at points of entry and points of control (PoE/PoC), combined with handwashing and awareness/sensitization; interception and referral of live alerts and swabbing of dead bodies. Scaled up to 75/75 planned PoE/PoC sites operational by 21 July 2026 (Ituri and North Kivu), with ~95% of travellers screened; activation of Haut-Uele PoE/PoC planned."
+    "npi_description": "DRC: Screening of travellers for BVD symptoms at points of entry and points of control (PoE/PoC), combined with handwashing and awareness/sensitization; interception and referral of live alerts and swabbing of dead bodies. By 25 July 2026, 80 of 95 planned PoE/PoC sites were operational (Ituri 60/60, North Kivu 16/16, Tshopo 4/19), with ~96% of travellers screened; Haut-Uele PoE/PoC also activated."
   },
   {
     "source": [
@@ -91,12 +101,17 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": null,
     "end_date": null,
-    "npi_description": "DRC: Isolation of suspected and confirmed BVD cases in Ebola treatment centres/transit and isolation facilities (CTE/CT/CI) across affected provinces; treatment/isolation bed capacity expanded to ~849 beds by 21 July 2026 with occupancy near or above capacity in hotspots."
+    "npi_description": "DRC: Isolation of suspected and confirmed BVD cases in Ebola treatment centres/transit and isolation facilities (CTE/CT/CI) across affected provinces; treatment/isolation bed capacity expanded to ~941 beds by 25 July 2026 with 773 patients in isolation (overall occupancy ~82%, but North Kivu over capacity at ~121%)."
   },
   {
     "source": [
@@ -124,12 +139,17 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "national",
     "starting_date": null,
     "end_date": null,
-    "npi_description": "DRC: Safe and dignified burials (EDS) of alert/community deaths, including swabbing and securing of bodies, deployment of EDS teams, EDS kits and dedicated vehicles, and decontamination bases; ongoing in Ituri and North Kivu, with recurrent community resistance to post-mortem sampling and burials in several health zones."
+    "npi_description": "DRC: Safe and dignified burials (EDS) of alert/community deaths, including swabbing and securing of bodies, deployment and training of additional EDS teams (e.g. in Tchomia, Kasenyi, Nia-Nia and PK51), EDS kits and dedicated vehicles, and decontamination bases; ongoing in Ituri and North Kivu, with recurrent community resistance to post-mortem sampling and burials in several health zones (Bambu, Rwampara, Nyankunde, Nizi) and insecurity/attacks affecting EDS teams."
   },
   {
     "source": [
