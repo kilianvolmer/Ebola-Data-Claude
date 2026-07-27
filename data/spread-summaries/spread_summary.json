@@ -148,6 +148,16 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Ituri",
@@ -155,10 +165,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Epicentre and origin province. Outbreak first detected in Mongbwalu HZ; declared 15 May 2026. By 21 July 2026 accounted for the large majority of cases and deaths, with 28 of 36 health zones affected; transmission concentrated in the Bunia-Rwampara-Mongbwalu corridor."
+    "spread_description": "Epicentre and origin province. Outbreak first detected in Mongbwalu HZ; declared 15 May 2026. By 21 July 2026 accounted for the large majority of cases and deaths, with 28 of 36 health zones affected; transmission concentrated in the Bunia-Rwampara-Mongbwalu corridor. As of INSP SitRep 72 (25 Jul 2026): 2,848 confirmed cases, 1,184 deaths, 28/36 health zones affected; remains the epicentre with active transmission (last confirmed case 25 Jul 2026)."
   },
   {
     "source": [
@@ -181,6 +191,16 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "North Kivu",
@@ -188,10 +208,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Geographic spread from Ituri (population movement, healthcare-seeking, commercial links)",
-    "spread_description": "Second most affected province. First confirmed cases reported by 18 May 2026 (Butembo, Katwa, Goma). By 21 July 2026, 11 of 34 health zones affected with the highest provincial CFR (>56%); ongoing transmission in Katwa, Butembo, Beni."
+    "spread_description": "Second most affected province. First confirmed cases reported by 18 May 2026 (Butembo, Katwa, Goma). By 21 July 2026, 11 of 34 health zones affected with the highest provincial CFR (>56%); ongoing transmission in Katwa, Butembo, Beni. As of INSP SitRep 72 (25 Jul 2026): 306 confirmed cases, 196 deaths, 11/34 health zones affected; active transmission (last confirmed case 25 Jul 2026)."
   },
   {
     "source": [
@@ -246,6 +266,16 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Haut-Uele",
@@ -253,10 +283,10 @@
     "country": "DRC",
     "province": "Haut-Uele",
     "first_case_date": "2026-07-10",
-    "last_confirmed_case_date": null,
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Cases essentially imported from Nia-Nia Health Zone, Ituri (cross-provincial movement)",
-    "spread_description": "Newly affected province, classified as an epidemic province on 10 July 2026 (first confirmed case in Wamba HZ). Cases essentially imported from Nia-Nia (Ituri). By 21 July 2026, 4 of 13 health zones affected (Wamba, Boma Mangbetu, Pawa, Isiro), 21 confirmed cases, 12 deaths; in active expansion."
+    "spread_description": "Newly affected province, classified as an epidemic province on 10 July 2026 (first confirmed case in Wamba HZ). Cases essentially imported from Nia-Nia (Ituri). By 21 July 2026, 4 of 13 health zones affected (Wamba, Boma Mangbetu, Pawa, Isiro), 21 confirmed cases, 12 deaths; in active expansion. By INSP SitRep 72 (25 Jul 2026): now 5/13 health zones affected (Wamba, Boma Mangbetu, Pawa, Isiro and newly Rungu), 38 confirmed cases, 20 deaths; active transmission (last confirmed case 25 Jul 2026)."
   },
   {
     "source": [
@@ -311,6 +341,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Mongbwalu",
@@ -318,10 +353,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Initial affected health zone where the outbreak was first detected (alert 5 May 2026; named at declaration 15 May 2026). Persistent high-mortality node linked to artisanal mining; among the most affected cumulatively. Last explicitly reported confirmed case 19 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Initial affected health zone where the outbreak was first detected (alert 5 May 2026; named at declaration 15 May 2026). Persistent high-mortality node linked to artisanal mining; among the most affected cumulatively. Last explicitly reported confirmed case 19 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 498 confirmed cases."
   },
   {
     "source": [
@@ -344,6 +379,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Rwampara",
@@ -351,10 +391,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Among the initial affected health zones named at outbreak declaration (15 May 2026); one of the highest-burden zones. Active transmission through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Among the initial affected health zones named at outbreak declaration (15 May 2026); one of the highest-burden zones. Active transmission through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 550 confirmed cases."
   },
   {
     "source": [
@@ -377,6 +417,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Bunia",
@@ -384,10 +429,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Among the initial affected health zones (SR01, 18 May 2026). Commercial/transport hub facilitating mobility and cross-border movement. Highest cumulative caseload; active through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Among the initial affected health zones (SR01, 18 May 2026). Commercial/transport hub facilitating mobility and cross-border movement. Highest cumulative caseload; active through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 762 confirmed cases."
   },
   {
     "source": [
@@ -443,6 +488,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Nizi",
@@ -450,10 +500,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone reported among confirmed zones by 24 May 2026 (Mongbwalu-Bunia-Nizi-Fataki corridor). Active through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone reported among confirmed zones by 24 May 2026 (Mongbwalu-Bunia-Nizi-Fataki corridor). Active through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 350 confirmed cases."
   },
   {
     "source": [
@@ -509,6 +559,11 @@
         "source": "INSP",
         "date_report": "2026-07-15",
         "file_name": "2026-07-15_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Damas",
@@ -516,10 +571,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-15",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Confirmed cases continued into mid-July 2026 (last reported 15 July). First-case onset date not explicitly stated."
+    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Confirmed cases continued into mid-July 2026 (last reported 15 July). First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 16 confirmed cases."
   },
   {
     "source": [
@@ -570,6 +625,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Komanda",
@@ -577,10 +637,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-01",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Cumulative cases continued into July 2026; last explicitly dated case 1 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Cumulative cases continued into July 2026; last explicitly dated case 1 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 35 confirmed cases."
   },
   {
     "source": [
@@ -603,6 +663,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Lita",
@@ -610,10 +675,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Active transmission through 21 July 2026; notable CFR increase. First-case onset date not explicitly stated."
+    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Active transmission through 21 July 2026; notable CFR increase. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 117 confirmed cases."
   },
   {
     "source": [
@@ -636,6 +701,11 @@
         "source": "INSP",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-23",
+        "file_name": "2026-07-23_INSP_report.pdf"
       }
     ],
     "location": "Logo",
@@ -643,10 +713,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-23",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Confirmed cases continued into late July 2026 (last reported 19 July). First-case onset date not explicitly stated."
+    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. Confirmed cases continued into late July 2026 (last reported 19 July). First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-23; cumulative 9 confirmed cases."
   },
   {
     "source": [
@@ -669,6 +739,11 @@
         "source": "INSP",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Mangala",
@@ -676,10 +751,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. High mortality; confirmed cases through 19 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Newly affected health zone reported in the 31 May 2026 WHO report. High mortality; confirmed cases through 19 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 100 confirmed cases."
   },
   {
     "source": [
@@ -730,6 +805,11 @@
         "source": "INSP",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
       }
     ],
     "location": "Bambu",
@@ -737,10 +817,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-24",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri (reported by end May 2026). Active transmission through 19 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Ituri (reported by end May 2026). Active transmission through 19 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-24; cumulative 54 confirmed cases."
   },
   {
     "source": [
@@ -796,6 +876,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-22",
+        "file_name": "2026-07-22_INSP_report.pdf"
       }
     ],
     "location": "Fataki",
@@ -803,10 +888,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-22",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri (part of the Mongbwalu-Bunia-Nizi-Fataki corridor identified early). Active transmission through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Ituri (part of the Mongbwalu-Bunia-Nizi-Fataki corridor identified early). Active transmission through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-22; cumulative 17 confirmed cases."
   },
   {
     "source": [
@@ -829,6 +914,11 @@
         "source": "INSP",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Mambasa",
@@ -836,10 +926,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-17",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri, described as newly affected around early June 2026. Transmission paused (last case 2 June 2026 per WHO SR08) then resumed in July 2026 with new confirmed cases through 17 July. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Ituri, described as newly affected around early June 2026. Transmission paused (last case 2 June 2026 per WHO SR08) then resumed in July 2026 with new confirmed cases through 17 July. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 9 confirmed cases."
   },
   {
     "source": [
@@ -918,6 +1008,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-23",
+        "file_name": "2026-07-23_INSP_report.pdf"
       }
     ],
     "location": "Rimba",
@@ -925,10 +1020,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-05",
+    "last_confirmed_case_date": "2026-07-23",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri. Had gone about 25 days without a case then reported a new confirmed case around 5 July 2026 (episode resumed, not a new introduction). First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Ituri. Had gone about 25 days without a case then reported a new confirmed case around 5 July 2026 (episode resumed, not a new introduction). First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-23; cumulative 8 confirmed cases."
   },
   {
     "source": [
@@ -946,6 +1041,11 @@
         "source": "AfroWHO",
         "date_report": "2026-07-05",
         "file_name": "2026-07-05_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-23",
+        "file_name": "2026-07-23_INSP_report.pdf"
       }
     ],
     "location": "Tchomia",
@@ -953,10 +1053,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-02",
+    "last_confirmed_case_date": "2026-07-23",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri. Cumulative cases rose through July 2026; last explicitly dated case 2 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Ituri. Cumulative cases rose through July 2026; last explicitly dated case 2 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-23; cumulative 40 confirmed cases."
   },
   {
     "source": [
@@ -979,6 +1079,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Nia-Nia",
@@ -986,10 +1091,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in Ituri; WHO (14 June 2026) noted recent symptom onset suggesting relatively recent introduction. Active through 21 July 2026. Identified as the source of exported cases into Haut-Uele and Tshopo provinces via cross-provincial movement."
+    "spread_description": "Affected health zone in Ituri; WHO (14 June 2026) noted recent symptom onset suggesting relatively recent introduction. Active through 21 July 2026. Identified as the source of exported cases into Haut-Uele and Tshopo provinces via cross-provincial movement. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 89 confirmed cases."
   },
   {
     "source": [
@@ -1125,6 +1230,11 @@
         "source": "AfricaCDC",
         "date_report": "2026-07-17",
         "file_name": "2026-07-17_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Mahagi",
@@ -1132,10 +1242,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-07-15",
-    "last_confirmed_case_date": "2026-07-15",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Cross-zone transmission within Ituri; located on the Uganda border",
-    "spread_description": "Newly affected health zone; INSP (15 July 2026) reported the appearance of a first confirmed case in Mahagi, a zone on the Uganda border, raising Ituri to 27 affected zones. Flagged as increasing cross-border spread risk into Uganda. First confirmed case 15 July 2026."
+    "spread_description": "Newly affected health zone; INSP (15 July 2026) reported the appearance of a first confirmed case in Mahagi, a zone on the Uganda border, raising Ituri to 27 affected zones. Flagged as increasing cross-border spread risk into Uganda. First confirmed case 15 July 2026. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 3 confirmed cases."
   },
   {
     "source": [
@@ -1151,6 +1261,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Adja",
@@ -1158,10 +1273,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-07-19",
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Newly affected health zone; INSP reported Adja as newly affected on 19 July 2026 (raising DRC to 47 affected zones), with 10 new confirmed cases that day. First confirmed case around 19 July 2026."
+    "spread_description": "Newly affected health zone; INSP reported Adja as newly affected on 19 July 2026 (raising DRC to 47 affected zones), with 10 new confirmed cases that day. First confirmed case around 19 July 2026. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 11 confirmed cases."
   },
   {
     "source": [
@@ -1184,6 +1299,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Butembo",
@@ -1191,10 +1311,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Among the initial affected North Kivu health zones (SR01, 18 May 2026). Active through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Among the initial affected North Kivu health zones (SR01, 18 May 2026). Active through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 70 confirmed cases."
   },
   {
     "source": [
@@ -1217,6 +1337,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Katwa",
@@ -1224,10 +1349,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Among the initial affected North Kivu health zones (SR01, 18 May 2026). Main transmission focus in North Kivu with very high CFR; active through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Among the initial affected North Kivu health zones (SR01, 18 May 2026). Main transmission focus in North Kivu with very high CFR; active through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 138 confirmed cases."
   },
   {
     "source": [
@@ -1278,6 +1403,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Beni",
@@ -1285,10 +1415,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in North Kivu. Active transmission through 21 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in North Kivu. Active transmission through 21 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 43 confirmed cases."
   },
   {
     "source": [
@@ -1339,6 +1469,11 @@
         "source": "INSP",
         "date_report": "2026-07-18",
         "file_name": "2026-07-18_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
       }
     ],
     "location": "Kyondo",
@@ -1346,10 +1481,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-18",
+    "last_confirmed_case_date": "2026-07-24",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in North Kivu. Confirmed cases continued into mid-July 2026 (last reported 18 July). First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in North Kivu. Confirmed cases continued into mid-July 2026 (last reported 18 July). First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-24; cumulative 11 confirmed cases."
   },
   {
     "source": [
@@ -1428,6 +1563,11 @@
         "source": "INSP",
         "date_report": "2026-07-19",
         "file_name": "2026-07-19_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-24",
+        "file_name": "2026-07-24_INSP_report.pdf"
       }
     ],
     "location": "Musienene",
@@ -1435,10 +1575,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-19",
+    "last_confirmed_case_date": "2026-07-24",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Affected health zone in North Kivu. Active transmission through 19 July 2026. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in North Kivu. Active transmission through 19 July 2026. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-24; cumulative 29 confirmed cases."
   },
   {
     "source": [
@@ -1554,6 +1694,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Wamba",
@@ -1561,10 +1706,10 @@
     "country": "DRC",
     "province": "Haut-Uele",
     "first_case_date": "2026-07-10",
-    "last_confirmed_case_date": "2026-07-17",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Imported from Nia-Nia Health Zone, Ituri (cross-provincial movement)",
-    "spread_description": "First affected health zone in the newly affected Haut-Uele province; first confirmed case reported 10 July 2026 (1 case, 1 death). Cases essentially imported from Nia-Nia (Ituri). Further cases reported through mid-July. First confirmed case around 10 July 2026."
+    "spread_description": "First affected health zone in the newly affected Haut-Uele province; first confirmed case reported 10 July 2026 (1 case, 1 death). Cases essentially imported from Nia-Nia (Ituri). Further cases reported through mid-July. First confirmed case around 10 July 2026. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 11 confirmed cases."
   },
   {
     "source": [
@@ -1580,6 +1725,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-22",
+        "file_name": "2026-07-22_INSP_report.pdf"
       }
     ],
     "location": "Pawa",
@@ -1587,10 +1737,10 @@
     "country": "DRC",
     "province": "Haut-Uele",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-13",
+    "last_confirmed_case_date": "2026-07-22",
     "status": "active",
     "spread_pathway": "Imported from Nia-Nia Health Zone, Ituri (cross-provincial movement)",
-    "spread_description": "Affected health zone in Haut-Uele province, appearing by 13 July 2026. Cases linked to importation from Nia-Nia (Ituri). Cumulative 3 cases, 3 deaths by 21 July. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Haut-Uele province, appearing by 13 July 2026. Cases linked to importation from Nia-Nia (Ituri). Cumulative 3 cases, 3 deaths by 21 July. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-22; cumulative 7 confirmed cases."
   },
   {
     "source": [
@@ -1606,6 +1756,11 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
       }
     ],
     "location": "Boma Mangbetu",
@@ -1613,14 +1768,15 @@
     "country": "DRC",
     "province": "Haut-Uele",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-13",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Imported from Nia-Nia Health Zone, Ituri (cross-provincial movement)",
-    "spread_description": "Affected health zone in Haut-Uele province, appearing by 13 July 2026. Cases linked to importation from Nia-Nia (Ituri). Cumulative 4 cases, 2 deaths by 21 July. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Haut-Uele province, appearing by 13 July 2026. Cases linked to importation from Nia-Nia (Ituri). Cumulative 4 cases, 2 deaths by 21 July. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 7 confirmed cases."
   },
   {
     "source": [
-      "INSP"
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1632,6 +1788,16 @@
         "source": "INSP",
         "date_report": "2026-07-21",
         "file_name": "2026-07-21_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-07-21",
+        "file_name": "2026-07-21_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Isiro",
@@ -1639,10 +1805,10 @@
     "country": "DRC",
     "province": "Haut-Uele",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-07-21",
+    "last_confirmed_case_date": "2026-07-25",
     "status": "active",
     "spread_pathway": "Imported from Nia-Nia Health Zone, Ituri (cross-provincial movement)",
-    "spread_description": "Affected health zone in Haut-Uele province. Active transmission with 5 new confirmed cases and 2 deaths reported on 21 July 2026; cumulative 8 cases. First-case onset date not explicitly stated."
+    "spread_description": "Affected health zone in Haut-Uele province. Active transmission with 5 new confirmed cases and 2 deaths reported on 21 July 2026; cumulative 8 cases. First-case onset date not explicitly stated. Per INSP SitRep 72 (25 Jul 2026): last confirmed case 2026-07-25; cumulative 12 confirmed cases."
   },
   {
     "source": [
@@ -1759,5 +1925,31 @@
     "status": "silent",
     "spread_pathway": "Cross-border importation from DRC followed by local secondary transmission",
     "spread_description": "All confirmed Uganda cases occurred in Kampala district. First two imported cases confirmed 15-16 May 2026 (index a Congolese health-worker liaison; a 59-year-old male from DRC and a 51-year-old female from Bunia). Secondary transmission to a Ugandan driver and two Ugandan health workers. Cumulative 21 cases (20 confirmed, 1 probable), 3 deaths. Latest confirmed case (truck driver on the DRC-Uganda route) reported 21 June 2026; no new case since."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-07-23",
+        "file_name": "2026-07-23_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-07-25",
+        "file_name": "2026-07-25_INSP_report.pdf"
+      }
+    ],
+    "location": "Rungu",
+    "location_level": "health_zone",
+    "country": "DRC",
+    "province": "Haut-Uele",
+    "first_case_date": "2026-07-23",
+    "last_confirmed_case_date": "2026-07-23",
+    "status": "active",
+    "spread_pathway": null,
+    "spread_description": "Newly affected health zone in Haut-Uele province; INSP SitRep 70 (23 Jul 2026) reported Rungu as a newly affected health zone (raising Haut-Uele to 5/13 zones) with its first confirmed case on 23 Jul 2026 (1 case). No new confirmed case since; cumulative 1 confirmed case, 0 deaths through 25 Jul 2026. Provincial cases have been described as essentially imported from Nia-Nia (Ituri), though no importation pathway is stated specifically for Rungu."
   }
 ]
