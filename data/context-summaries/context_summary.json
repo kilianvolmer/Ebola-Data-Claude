@@ -1,0 +1,1453 @@
+[
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-05-05",
+    "end_date": null,
+    "context_description": "Detection of the outbreak was delayed. A health signal raised by Mongbwalu Health Zone health staff on 5 May 2026 was only officially notified on 8 May 2026, after reports of around 50 unexplained clustered deaths circulated on social media; the health-zone chief medical officer shared a preliminary investigation report on 9 May and provincial authorities deployed rapid response teams only on 11 May. The cluster of suspected cases and deaths dates back to 1 April 2026, and first-line testing in Bunia was negative for Ebola Zaire, dengue, rotavirus, cholera, malaria, Yersinia pestis, mpox and COVID-19, so laboratory confirmation of Bundibugyo virus in Kinshasa came only on 14-15 May 2026 - about six weeks of transmission and ten days after the first alert."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-05-05",
+    "end_date": null,
+    "context_description": "Health-care workers are heavily affected, signalling health-care-associated transmission and depletion of an already thin workforce: four health workers in Mongbwalu Health Zone died within four days before the 5 May 2026 alert. WHO notes that these deaths, combined with inconsistent implementation of safe and dignified burial measures, underscore a significant risk of health-care-associated transmission. On 18 May, 8 of 18 suspected patients found without isolation at the Nyankunde Evangelical Medical Centre (Rwampara Health Zone) were health-care providers, and by 24 May eight health-care workers were among the patients in isolation centres in the Democratic Republic of the Congo."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Risky funerary practices - manipulation of bodies and funeral rituals - together with large collective prayer gatherings are cited as likely amplifiers of the early cluster. Fifteen deaths occurred in a single family of Mongbwalu health area over a two-week period (five of them in Bunia) after a family reunion, all with the same clinical picture of headache, fever and vomiting."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Rumours, mistrust and mystical interpretations of the deaths hamper the response. Early deaths were attributed by the community to a 'mystical illness' and to a story called 'Tumu', involving fetishes reportedly burned by a pastor and believed locally to have caused his and his wife's deaths. The first INSP report describes a crisis of confidence between the health zone and the population that must be resolved through transparent information on laboratory confirmations. By 20-21 May the spread of rumours and the proliferation of traditional treatment remedies were listed among the main response challenges (with advocacy required towards the provincial committee of traditional practitioners), and WHO reports persistent mistrust, misinformation, disinformation and community fear and anxiety, with a multi-country infodemic analysis produced to guide targeted engagement."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Infection prevention and control capacity in affected health facilities is extremely weak. Assessment scores were 7% at Abelkozo health centre and 34% at Mongbwalu general referral hospital, with no compliant isolation area and no triage at Mongbwalu general referral hospital or its health centres; the Dieu Gueri clinic scored 28% and SOFEPADI in Bunia 38.8% at initial assessment, while Matanda hospital in Katwa (North Kivu) scored 70.6%. WHO's preliminary rapid IPC assessments found major gaps in screening, triage and patient isolation and limited IPC training among health-care workers, with extremely low scores across assessed facilities and an urgent need for human-resource surge capacity and IPC reinforcement."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Health and response personnel are untrained for the outbreak: staff lack training in infection prevention and control, specimen collection, transport and conservation of samples, epidemiological surveillance and clinical management of epidemic-prone diseases. On 19 May the reports also flag a shortage of cleaning staff at Mongbwalu general referral hospital and untrained sub-commission members."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "There are no standard-compliant treatment or transit centres. INSP reports an urgent need for standardised Ebola treatment centres in the affected health zones, and the absence of compliant transit centres and ETCs remains a recurring challenge through 23 May, with delays in fitting out isolation sites and the transit and treatment centres of Beni, Butembo and Goma in North Kivu still requiring rehabilitation and revision of patient circuits before becoming operational. WHO similarly reports an absence of standardised isolation and treatment facilities and weak screening and referral pathways, and notes that gaps remain despite accelerated efforts to operationalise ETCs in hotspot areas."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Persistent shortages of infection prevention and control consumables, personal protective equipment and specimen-collection kits constrain the response. Gaps reported include IPC inputs and sampling kits (15-18 May), insufficient sampling kits, protection kits and surveillance tools (18 May), lack of PPE to carry out safe and dignified burials in Mongbwalu (19 May) and still-insufficient protection kits for field teams on 23 May. WHO reports ongoing shortages of laboratory materials and protective equipment and delays in the release of medical supplies."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Financial resources are insufficient. The first situation report launches an appeal for the mobilisation of technical and financial partners behind the government's 'one coordination team, one plan, one budget' approach, and by 20-21 May insufficient financial resources to support all pillars of the response is listed among the main challenges, with resource mobilisation a standing recommendation."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "The response is being conducted in a worrying security context requiring daily security monitoring. Mongbwalu Health Zone, considered the starting point of the outbreak, lies in Djugu territory where several armed groups operate, and Ituri has faced a chronic humanitarian crisis linked to armed conflict for more than two decades."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "High population density and mobility, and large-scale displacement, create conditions favouring transmission and complicate community engagement: Ituri has an estimated population of more than 8 million, of whom more than 1 million are internally displaced, with recurrent displacement driven by armed conflict; WHO likewise describes forced displacement in the outbreak area."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Intense cross-border movement with Uganda and South Sudan is a major transmission and export risk. Ituri shares a long border with both countries and Mongbwalu Health Zone has frequent population movements towards Uganda; INSP calls for immediate cross-border coordination with Uganda and South Sudan to monitor population movements at the borders. WHO adds that porous borders, informal crossings, major transit routes and pilgrimage corridors, and the movement of symptomatic individuals across health zones and international borders, amplify the risk of sustained transmission and wider regional spread."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-15",
+    "end_date": null,
+    "context_description": "Bed-occupancy rates among suspected and confirmed cases are reported as unknown or 'not available' in every INSP situation report from 15 to 24 May 2026, so saturation of isolation and treatment beds cannot be monitored as a strain indicator."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-04-01",
+    "end_date": null,
+    "context_description": "A large share of deaths occurred in the community and was captured only retrospectively. A retrospective review of 256 patient records at Mongbwalu general referral hospital for 1 April-14 May 2026 identified 57 hospital deaths, while a meeting with the five health-area nurses of CECA 20, Notre Dame, Abelkozo, Ituri and Mongbwalu surfaced a further 45 community deaths (26 at CECA 20 and 19 at Mongbwalu) that had not previously been notified, indicating substantial under-ascertainment of community deaths."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Insecurity and movement restrictions are major operational obstacles: contact tracing remains challenging in some areas of the Democratic Republic of the Congo and major operational challenges persist for the surveillance pillar because of insecurity. WHO continues to list insecurity and movement restrictions among the constraints limiting contact follow-up as of 24 May 2026."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Mining-related mobility is a principal transmission driver. Mongbwalu has several mining sites that attract workers from other territories of the province and from neighbouring provinces, and WHO cites mining activities as amplifying transmission risk. Early geospatial analysis identifies mining-linked mobility corridors in Ituri as likely hotspots for early spillover and silent transmission, with Mongbwalu Health Zone the highest-priority transmission node (strong overlap between mining activity, population movement, settlements and case distribution) and Kibali and Muchacha as additional high-risk mining zones; artisanal and industrial mining movements may have facilitated transmission before formal detection, prompting prioritisation of the Mongbwalu-Bunia-Nizi-Fataki corridor."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Bunia",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Bunia functions as a commercial and transport hub, facilitating substantial population mobility and cross-border movement. WHO notes that continued spread into major transport and commercial hubs - Bunia, Goma and Kampala - combined with intense mining-related mobility increases the likelihood of sustained transmission and wider regional spread."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "The epidemiological picture is provisional. WHO states that data on suspected cases and deaths remain provisional and subject to revision following ongoing epidemiological and laboratory investigations, and that all suspected cases in Uganda were reclassified after investigation so that only confirmed cases are reported. INSP situation reports carry a standing footnote that figures are liable to change after harmonisation of data across the levels of the health pyramid with the incident management system."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Contact tracing and follow-up are weak, leaving large numbers of contacts unmonitored. WHO describes weak contact follow-up as an amplifier of transmission risk. The daily follow-up rate in Ituri was about 7% on 20 May (1 178 of 1 261 listed contacts not seen, with Bunia, Nyankunde, Mongbwalu and Bambu at 0%), 21.3% on 21 May and about 20% on 22 May (with 99 contacts lost to follow-up for 72 hours or more in Nyankunde), and 17.6% in Bunia on 23 May, INSP describing follow-up as still sub-optimal and requiring cascade briefings. WHO reports only 19.3% of contacts seen within the previous 24 hours as of 23 May 2026, attributing this to insecurity, movement restrictions, highly mobile populations linked to mining communities, dispersed and cross-border populations and a limited number of trained contact tracers."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Informal border crossings and weak alert management at points of entry remain significant detection gaps, despite IOM support to points-of-entry surveillance."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": null,
+    "starting_date": "2026-05-16",
+    "end_date": null,
+    "context_description": "The outbreak has been designated a Public Health Emergency of International Concern: WHO reports that the Director-General made this determination under the International Health Regulations (2005) on 16 May 2026, while INSP situation reports date the declaration to 17 May 2026 and record the accompanying assessment that the risk is low at global level but high at regional level."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "Uganda",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Uganda has completed a national risk assessment classifying 26 districts as very high risk and 18 districts as high risk, guiding targeted preparedness and readiness measures; the national response plan and rapid risk assessment have been finalised and the national Public Health Emergency Operations Centre and regional EOCs in Fort Portal, Arua, Yumbe, Kampala Capital City Authority, Kabale and Hoima are activated."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": null,
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "A regional preparedness and prioritisation framework has been activated, with countries categorised by risk and readiness need on the basis of epidemiological risk, cross-border exposure and health-system readiness. As of 24 May 2026 the latest assessments show a readiness score of around 57% among priority one and two countries, indicating that readiness activities must be scaled up. The Democratic Republic of the Congo and Uganda are Tier I (Critical) because of active transmission; South Sudan, Kenya and Tanzania are Tier II (High Priority); and Rwanda, Burundi and the Central African Republic are Tier III (Moderate Priority). Within the Democratic Republic of the Congo, the Ituri-North Kivu corridor, particularly Mongbwalu-Bunia and mining-linked mobility routes, is the highest-priority transmission zone."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "A broad set of operational partners is present and supporting the response, mitigating capacity constraints: WHO, Africa CDC, UNICEF, MSF, International Medical Corps, ALIMA, IOM and the International Federation of the Red Cross in the Democratic Republic of the Congo and Uganda, with MSF installing the Mongbwalu ETC, ALIMA and WHO erecting isolation tents at Bunia general referral hospital and providing IPC inputs and nutritional care, ACF supplying WASH kits, Save the Children chlorine, MUSACA handwashing devices, MEMISA-Belgium fuel, WFP burial materials and UNICEF vehicles and Starlink connectivity kits. In Uganda a national logistics platform involves WFP, UNICEF and about 10 international NGOs sharing stock information through a common dashboard."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ntoroko District, Uganda",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Cross-border exposure in Ntoroko District, Uganda: WHO reports four active cross-border exposure clusters under investigation there. On 20 May the counterpart point of entry at Ntoroko issued an alert warning of the risk of contamination from Congolese nationals residing in Uganda who return from mourning ceremonies for relatives who died in the Democratic Republic of the Congo on the shores of Lake Albert, identifying cross-border funeral travel as a transmission pathway."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Uganda",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Cross-border health-care seeking is a recurrent importation pathway into Uganda: the first Kampala case was a 59-year-old man from the Democratic Republic of the Congo who first sought care in Hoima District before admission in Kampala, and the second was a 51-year-old woman from Bunia who travelled to Uganda for further care. Subsequent confirmed cases include another Congolese woman who travelled from the Democratic Republic of the Congo to Uganda for medical care and a Congolese health worker acting as liaison for Congolese nationals seeking health care in Uganda."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Uganda",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Non-specific early presentation delays recognition: the second confirmed case in Uganda developed fever, weakness and chills and was treated for suspected malaria before her condition worsened and she travelled for further care, illustrating how initial misdiagnosis postpones isolation and testing."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      }
+    ],
+    "category": "environment_other",
+    "location": "Rwampara Health Zone",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "Possible animal exposure: five pigs died of an unidentified disease at the TSERE farm in Rwampara Health Zone, two of them showing haemorrhagic signs. Livestock keepers were sensitised not to consume the meat and the five carcasses were denatured and buried."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "Alert detection and investigation are incomplete and unevenly reported across health zones. On 18 May, 9 of 11 alerts in Mongbwalu were not investigated and no data at all were available for Bambu and Fataki; weak reporting of alerts by the health zones is listed among the standing challenges from 20 May onwards, and on 23 May 18 of 71 alerts province-wide remained uninvestigated (including 10 of 18 in Kilo). Most peripheral health zones report 'not available' for alert and contact indicators, leaving much of the province unmonitored."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "A laboratory backlog and sample-transport difficulties degrade the timeliness and reliability of the epidemiological picture. On 18 May, 40 samples awaited analysis at the Ituri laboratory and 54 samples from Mongbwalu awaited shipment to Bunia; shipping samples from Mongbwalu to the Bunia provincial laboratory, and from North Kivu to Goma and Kinshasa, is repeatedly reported as difficult (nine samples held at INRB Beni for want of transport on 20 May). Cumulatively only about half of the samples received at the Bunia laboratory had been analysed (171 of 290 on 21 May, 189 of 342 on 22 May and 211 of 418 on 23 May, with 257 samples forwarded to INRB Kinshasa). INSP also flags weak diagnostic capacity, insufficient reagents and consumables and delays in specimen collection. WHO reports 295 of 431 samples analysed at the Bunia provincial laboratory, stockouts of diagnostic supplies there, and warns that case numbers must be interpreted with caution because of delayed laboratory testing and confirmation."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "Response teams lack means of transport. Difficulty moving investigation teams at provincial health division and health-zone level is reported from 18 May, with an insufficient number of vehicles for field teams on 20 May and, on 23 May, still only one vehicle per health zone and no motorcycles; providing mobility to field teams is a standing recommendation."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "Isolation capacity does not cover all identified suspected cases: 2 of 71 suspected cases were not isolated on 18 May, 11 of 68 on 22 May and 7 of 47 on 23 May, and an assessment of the Nyankunde Evangelical Medical Centre found 18 suspected patients present with no isolation arrangements at all."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Bunia",
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "The security situation in Bunia city (Bunia and Rwampara health zones) is reported as relatively calm in every INSP situation report from 18 to 23 May 2026, with security briefings given to deployed teams; access constraints therefore lie outside the provincial capital."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Draft_SitRep_MVE_RDC_20260520_vf1.pdf"
+      }
+    ],
+    "category": "population_mobility",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-19",
+    "end_date": null,
+    "context_description": "Points of entry detected long-distance and cross-border movements of concern on 19 May 2026: at Ofoo (Aru Health Zone) a traveller coming from Bukavu via Kigali and Uganda en route to Durba, and at Kasenyi (Tchomia Health Zone) a corpse being transported from Kampala, Uganda, to the city of Bunia - illustrating long-distance transit and cross-border repatriation of bodies as transmission pathways."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": null,
+    "starting_date": "2026-05-18",
+    "end_date": null,
+    "context_description": "On 18 May 2026 the Director-General of Africa CDC declared a Public Health Emergency of Continental Security under Article 3 of its statute, following an emergency meeting of the Africa CDC Advisory Group which judged that the worsening outbreak constituted an acute risk to continental health security; the continental Incident Management Support Team was activated to support affected and at-risk member states in response and preparedness."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "North Kivu Province",
+    "starting_date": "2026-05-21",
+    "end_date": null,
+    "context_description": "North Kivu lacks IPC materials - personal protective equipment, disinfectants and chlorine - which is listed among the response challenges from 20 May 2026 onwards while the province records confirmed cases in Goma, Katwa and Butembo."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-21",
+    "end_date": null,
+    "context_description": "Communication and administrative resources are lacking: an absence of risk-communication supports and tools and a lack of office supplies and IT equipment are listed among the response challenges on 20-21 May 2026, with supplying communication materials a standing recommendation."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "Patients abscond from isolation, refuse care or are removed under community pressure, sustaining undetected transmission. Four escapes were recorded on 20 May (Bunia general referral hospital, CME and Nyankunde), 10 on 21 May (nine at Bunia general referral hospital), four on 22 May and 23 on 23 May (18 from Mongbwalu after the security incident and five in Bunia). On 23 May a woman who escaped from Rwampara refused to return despite counselling, a confirmed escapee from Nyankunde was readmitted in critical condition, five patients discharged from CH CME on clinical improvement later tested positive, patients wandered into other wards in what was described as a revolt, and a confirmed patient at Hoho health centre was released under community pressure after unsuccessful counselling."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Bunia",
+    "starting_date": "2026-05-20",
+    "end_date": null,
+    "context_description": "Mortuary wakes (veillees mortuaires) are held in Bunia city and are considered a gathering practice posing a transmission risk, prompting advocacy to the Mayor of Bunia to prohibit them for the duration of the Ebola response."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "security_access",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-21",
+    "end_date": null,
+    "context_description": "Health facilities and isolation structures are being attacked. The Rwampara isolation centre was set on fire (reported 21 May 2026) and one of three treatment tents at Mongbwalu was burned (reported 23 May), after which 18 suspected patients left the centre. WHO records three recent security incidents against health facilities in Mongbwalu and Rwampara health zones, describing them as reflecting community fear and anxiety, persistent mistrust, misinformation and resistance to safe burial practices, and as creating additional risks of undetected transmission while disrupting outbreak control."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Bunia",
+    "starting_date": "2026-05-21",
+    "end_date": null,
+    "context_description": "Faith institutions in Bunia accept the response: nine leaders of the Church of Christ in Congo, two leaders of the Islamic community (covering five mosques), a Kimbanguist leader and the CHRISCO church accepted or invited risk-communication teams to deliver prevention messages during their services, and the Bishop of Bunia's diocese (through the Vicar General) and the mayors of the Shari, Nyakasanza and Mbunya communes committed their support."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "context_description": "Travellers began refusing screening and handwashing at points of entry and control on 22 May 2026, after no refusals had been recorded on 20 or 21 May: 104 of 2 028 travellers at Mudzibala, 61 of 1 800 at Pont Shari, 52 at Dele, 43 of 243 at Chai (about 18%) and between 14 and 34 refusals at each of six sites in Aru Health Zone. The same refusal levels were reported again for 23 May."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "context_description": "Transport operators accept response measures on a major cross-border route: the Lake Albert transporters' association (ATLA) and travel agencies agreed to the disinfection of fast canoes and vehicles."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "community_behavior",
+    "location": "Rwampara Health Zone",
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "context_description": "Families obstruct safe burial and decontamination in Rwampara Health Zone: on 22 May one of four bodies planned for safe and dignified burial was recovered by the family, and on 23 May communities resisted the decontamination of their households."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "surveillance_data_quality",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "context_description": "Epidemic curves rest on a partial DHIS2 Tracker extract: as of 22 May 2026 only 232 of 311 suspected cases and 28 of 48 confirmed and probable cases in Ituri had a recorded date of symptom onset, limiting interpretation of transmission trends."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-05-22",
+    "end_date": null,
+    "context_description": "Psychosocial interventions are absent in Mongbwalu Health Zone, listed among the response challenges on 22 May 2026."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-22",
+    "end_date": "2026-05-23",
+    "context_description": "Nutritional support for patients in isolation was absent, listed as a response challenge on 22 May 2026; nutritional management began with ALIMA on 23 May 2026, together with the supply of oxygen concentrators and multiparameter monitors to strengthen supportive care."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Mongbwalu Health Zone",
+    "starting_date": "2026-05-23",
+    "end_date": null,
+    "context_description": "The response capacity in Mongbwalu is overwhelmed: more than 10 death alerts are reported per day, the services of the response team are insufficient relative to need and teams have no means of transport. Coffins are lacking in some families, which further delays safe and dignified burials."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-23",
+    "end_date": null,
+    "context_description": "The multidisciplinary rapid intervention team (EIR) has not been deployed to Mongbwalu Health Zone, Aru Health Zone or the other high-risk health zones; rapid deployment to Mongbwalu, Aru and Kilo is a standing recommendation."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "risk_assessment",
+    "location": "Democratic Republic of the Congo",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "WHO assesses the national risk in the Democratic Republic of the Congo as very high and the risk at regional level, including Uganda, as high, citing continued community transmission, a heightened risk of undetected transmission chains, increasing numbers of linked and imported cases and expanding contact networks; countries directly bordering the affected countries are considered at particularly high risk."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "funding_resources",
+    "location": "Bunia",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Operational constraints, notably the closure of Bunia airport, continue to affect scale-up of the response; humanitarian flight coordination and rescheduling of cargo operations are ongoing, while delays in the release of medical supplies persist."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "environment_other",
+    "location": "Ituri Province",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "The outbreak is occurring in an area affected by a severe humanitarian crisis, with populations facing forced displacement, acute food insecurity and gender-based violence, which compounds vulnerability and the difficulty of the response."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Kampala",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Dedicated treatment capacity in Uganda is concentrated at the Mulago Ebola Treatment Unit in Kampala, an 80-bed facility with five intensive-care beds and 10 high-dependency beds, where IPC measures are being reinforced to reduce health-care-associated transmission."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "category": "health_system",
+    "location": "Uganda",
+    "starting_date": "2026-05-24",
+    "end_date": null,
+    "context_description": "Health-care workers in Uganda have been infected, indicating nosocomial transmission in the private sector: two Ugandan health workers who provided care for an earlier confirmed case at a private health facility in Kampala were confirmed, as was a Congolese health worker serving as a liaison for Congolese nationals seeking health care in Uganda."
+  }
+]
