@@ -55,12 +55,57 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Investigation and validation of community alerts with collection of samples from suspected cases in the affected health zones; three validated alerts were investigated and sampled at outbreak onset. Alert investigation was scaled up: six additional investigation teams were deployed to Bunia and Rwampara health zones (18 May 2026); by 19 May 2026 alert investigations were being conducted in Bunia, Mongbwalu, Rwampara, Nyankunde, Komanda, Mangala, Bambu and Aru health zones; on 23 May 2026 staff of the Ituri Provincial Health Division, including two civil protection officers, were briefed on alert tracking. Alert management continued to be reinforced: IPC actors were trained on Bundibugyo virus disease case definitions, surveillance activities and case mapping (27-30 May 2026); health zone teams received data harmonization and coaching on alert management in Bunia health zone and supervision of surveillance activities in Rwampara health zone (28-29 May 2026); and 100 health-care workers were briefed on Bundibugyo virus disease surveillance, including case definitions and alert management, with 20 000 surveillance forms distributed to affected health zones (31 May 2026). Daily alert investigation and sampling continued (for example, of 149 alerts reported on 30 May 2026, 84 were investigated, 73 validated and 33 sampled), and validated alerts were triaged and referred, with 51 individuals evacuated to designated transit centres and 23 kept in isolation pending further assessment on 26 May 2026."
+    "npi_description": "Investigation and validation of community alerts with collection of samples from suspected cases in the affected health zones; three validated alerts were investigated and sampled at outbreak onset. Alert investigation was scaled up: six additional investigation teams were deployed to Bunia and Rwampara health zones (18 May 2026); by 19 May 2026 alert investigations were being conducted in Bunia, Mongbwalu, Rwampara, Nyankunde, Komanda, Mangala, Bambu and Aru health zones; on 23 May 2026 staff of the Ituri Provincial Health Division, including two civil protection officers, were briefed on alert tracking. Alert management continued to be reinforced: IPC actors were trained on Bundibugyo virus disease case definitions, surveillance activities and case mapping (27-30 May 2026); health zone teams received data harmonization and coaching on alert management in Bunia health zone and supervision of surveillance activities in Rwampara health zone (28-29 May 2026); and 100 health-care workers were briefed on Bundibugyo virus disease surveillance, including case definitions and alert management, with 20 000 surveillance forms distributed to affected health zones (31 May 2026). Daily alert investigation and sampling continued (for example, of 149 alerts reported on 30 May 2026, 84 were investigated, 73 validated and 33 sampled), and validated alerts were triaged and referred, with 51 individuals evacuated to designated transit centres and 23 kept in isolation pending further assessment on 26 May 2026. Daily alert investigation, validation and sampling continued across the three affected provinces between 31 May and 7 June 2026, with 316 to 450 alerts reported daily and investigation rates ranging from 75.8% to 99.1%, the lowest performance consistently in Ituri province; in-depth investigations were carried out around confirmed cases in the affected health zones, including Bunia, Nyankunde and Rwampara. Community resistance hampered alert verification: 12 alerts could not be verified because of community resistance and nine community death alerts concerning frontline health workers remained under verification in Bunia health zone (31 May 2026)."
   },
   {
     "source": [
@@ -103,12 +148,32 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Active case finding: active search for suspected viral haemorrhagic fever cases at Mongbwalu General Referral Hospital and active search for community and in-hospital deaths in the affected health areas. By 19 May 2026 active case finding had been extended to Bunia, Bambu, Rwampara and Nyankunde health zones, and from 23 May 2026 it was complemented by retrospective record review of cases and deaths. Active case finding continued and included active search for and sampling of patients who had been discharged without laboratory results available (29 May 2026), and continued to scale up across affected and at-risk areas (31 May 2026)."
+    "npi_description": "Active case finding: active search for suspected viral haemorrhagic fever cases at Mongbwalu General Referral Hospital and active search for community and in-hospital deaths in the affected health areas. By 19 May 2026 active case finding had been extended to Bunia, Bambu, Rwampara and Nyankunde health zones, and from 23 May 2026 it was complemented by retrospective record review of cases and deaths. Active case finding continued and included active search for and sampling of patients who had been discharged without laboratory results available (29 May 2026), and continued to scale up across affected and at-risk areas (31 May 2026). Active case finding continued as part of routine field surveillance in the affected health zones, together with retrospective documentary review of cases and deaths (31 May to 7 June 2026), and surveillance activities including active case finding, mortality surveillance and cross-border surveillance continued to scale up across affected and at-risk countries (7 June 2026)."
   },
   {
     "source": [
@@ -187,12 +252,52 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Identification, listing and daily follow-up of contacts in the affected health zones. Contact pre-listing began with 63 contacts at outbreak onset; 541 contacts had been listed by 18 May 2026 and listing continued to expand (2 231 contacts identified in DRC by 24 May 2026). Daily contact follow-up was activated in Ituri health zones from 20 May 2026, supported by thermoflash thermometers supplied for contact follow-up to Bunia (12) and Rwampara (11) on 21 May and Nizi (4) on 22 May 2026. Follow-up remained incomplete (only 19.3% of contacts seen in the previous 24 hours as of 23 May 2026), hampered by insecurity, movement restrictions and highly mobile mining populations. Contact tracing was progressively expanded: the number of Ituri health zones conducting contact tracing rose from four to seven of the eight affected health zones (29 May 2026) and 12 of the 16 affected health zones in DRC were conducting contact tracing and follow-up; 15 epidemiologists were deployed across Ituri, North Kivu and South Kivu provinces to support contact tracing, and community health workers were briefed on community-based surveillance and contact follow-up in Aru and Bunia health zones (30 May 2026). Follow-up nevertheless remained weak: of 3 200 contacts listed as of 29-30 May 2026 only 967 (30.2%) were seen within the previous 24 hours (Ituri 18%, North Kivu 90.7%), with Bunia, Mongbwalu and Rwampara reporting no contacts followed up, while a follow-up rate of 45.2% was reported for 30 May 2026; insecurity, population mobility, inadequate training of contact-tracing personnel and limited availability of vehicles continued to hamper follow-up."
+    "npi_description": "Identification, listing and daily follow-up of contacts in the affected health zones. Contact pre-listing began with 63 contacts at outbreak onset; 541 contacts had been listed by 18 May 2026 and listing continued to expand (2 231 contacts identified in DRC by 24 May 2026). Daily contact follow-up was activated in Ituri health zones from 20 May 2026, supported by thermoflash thermometers supplied for contact follow-up to Bunia (12) and Rwampara (11) on 21 May and Nizi (4) on 22 May 2026. Follow-up remained incomplete (only 19.3% of contacts seen in the previous 24 hours as of 23 May 2026), hampered by insecurity, movement restrictions and highly mobile mining populations. Contact tracing was progressively expanded: the number of Ituri health zones conducting contact tracing rose from four to seven of the eight affected health zones (29 May 2026) and 12 of the 16 affected health zones in DRC were conducting contact tracing and follow-up; 15 epidemiologists were deployed across Ituri, North Kivu and South Kivu provinces to support contact tracing, and community health workers were briefed on community-based surveillance and contact follow-up in Aru and Bunia health zones (30 May 2026). Follow-up nevertheless remained weak: of 3 200 contacts listed as of 29-30 May 2026 only 967 (30.2%) were seen within the previous 24 hours (Ituri 18%, North Kivu 90.7%), with Bunia, Mongbwalu and Rwampara reporting no contacts followed up, while a follow-up rate of 45.2% was reported for 30 May 2026; insecurity, population mobility, inadequate training of contact-tracing personnel and limited availability of vehicles continued to hamper follow-up. Contact listing and daily follow-up continued to expand across the three affected provinces: 4 293 contacts under follow-up on 2 June 2026 (45.5% seen in the previous 24 hours; Ituri 41.2%, North Kivu 62.8%, South Kivu 95.6%), 4 551 on 3 June (55.5%), 4 766 on 4 June (57.8%), 5 040 on 6 June (50.3%) and 5 418 on 7 June 2026 (64.4%; Ituri 60.1%, North Kivu 79.5%, South Kivu 99.1%), with 1 141 new contacts listed on 1 June, 232 on 3 June in five health zones (Rwampara 93, Bunia 55, Nyankunde 45, Komanda 28 and Aungba 11) and 212 in Rwampara health zone on 7 June 2026. Follow-up remained suboptimal and uneven: no contacts were seen in Mongbwalu, Kilo and Bambu health zones on 7 June 2026, and North Kivu showed marked disparities (Goma, Nyiragongo and Oicha at 100%, Kalunguta at 0%). Community resistance to contact listing and follow-up around confirmed cases persisted in Nizi and Bunia health zones, while insecurity, population movement, refusal and loss to follow-up continued to hamper contact tracing. Twenty-three head nurses in Bunia health zone were briefed on the importance of contact listing and follow-up using the DHIS2 tool (7 June 2026)."
   },
   {
     "source": [
@@ -280,12 +385,57 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Safe handling of bodies and safe and dignified burials (SDB/EDS). Bodies were secured in the outbreak epicentre at outbreak onset; SDB teams received hands-on IPC training and SDB implementation was initially inconsistent (18 May 2026). SDBs with decontamination were then carried out routinely: 3 in Bunia health zone on 19 May (Bunia GRH, CEM Nyankunde, CS Les Merites); 2 completed and 1 ongoing in Bunia and 3 completed and 1 ongoing in Rwampara on 20 May; 3 in Bunia and 3 of 4 alert bodies in Rwampara on 22 May (one body taken back by the family), with three SDB teams from Bunia and Rwampara briefed on SDB and supplies delivered to Lita health zone for SDB; 5 of 7 alerts in Bunia, 2 community alerts in Rwampara and 8 alerts in Mongbwalu on 23 May, when a shortage of coffins was delaying burials; 15 SDB and decontamination interventions were reported for 23 May 2026. Community resistance to safe burial practices was reported. Safe and dignified burials with decontamination continued daily across the affected health zones, with reported figures including 5 burials at HGR Bunia, Bunia cité, Ngezi and HGR Rwampara (26 May), 3 burials on 3 alerts in Bunia, 2 on 2 alerts in Nyankunde, 1 in Aru and 7 of 9 alerts in Mongbwalu (27-28 May), 4 of 6 alerts in Bunia and 4 of 5 alerts in Rwampara (29 May), and 2 in Bunia, 3 in Rwampara and 13 of 15 alerts in Mongbwalu (30 May 2026); a cumulative 102 SDB and associated decontamination activities had been conducted by 31 May 2026. SDB supplies were delivered to the Bunia and Rwampara health zone offices (28 May), psychological support was provided to families of the deceased at the time of burial, and SDB teams were supported in obtaining consent for post-mortem swab sampling in Bunia and Rwampara (29 May 2026). Community resistance persisted and at times escalated: resistance by a bereaved family at Centre Hospitalier UNIBU (Lumumba quarter, Bunia health zone) was overcome through sensitization (24 May); some families refused three burials in Mongbwalu health zone (25 May); demonstrations took place at the Centre Médical Évangélique in Bunia against the safe burial of a deceased doctor and an SDB volunteer was stoned by the community in Rwampara health zone (26 May); a rumour that SDB teams removed organs from bodies was publicly refuted in Mongbwalu health zone (29 May); and one planned burial in Mongbwalu was refused by the family (30 May). Capacity for safe and dignified burials was reported as inadequate."
+    "npi_description": "Safe handling of bodies and safe and dignified burials (SDB/EDS). Bodies were secured in the outbreak epicentre at outbreak onset; SDB teams received hands-on IPC training and SDB implementation was initially inconsistent (18 May 2026). SDBs with decontamination were then carried out routinely: 3 in Bunia health zone on 19 May (Bunia GRH, CEM Nyankunde, CS Les Merites); 2 completed and 1 ongoing in Bunia and 3 completed and 1 ongoing in Rwampara on 20 May; 3 in Bunia and 3 of 4 alert bodies in Rwampara on 22 May (one body taken back by the family), with three SDB teams from Bunia and Rwampara briefed on SDB and supplies delivered to Lita health zone for SDB; 5 of 7 alerts in Bunia, 2 community alerts in Rwampara and 8 alerts in Mongbwalu on 23 May, when a shortage of coffins was delaying burials; 15 SDB and decontamination interventions were reported for 23 May 2026. Community resistance to safe burial practices was reported. Safe and dignified burials with decontamination continued daily across the affected health zones, with reported figures including 5 burials at HGR Bunia, Bunia cité, Ngezi and HGR Rwampara (26 May), 3 burials on 3 alerts in Bunia, 2 on 2 alerts in Nyankunde, 1 in Aru and 7 of 9 alerts in Mongbwalu (27-28 May), 4 of 6 alerts in Bunia and 4 of 5 alerts in Rwampara (29 May), and 2 in Bunia, 3 in Rwampara and 13 of 15 alerts in Mongbwalu (30 May 2026); a cumulative 102 SDB and associated decontamination activities had been conducted by 31 May 2026. SDB supplies were delivered to the Bunia and Rwampara health zone offices (28 May), psychological support was provided to families of the deceased at the time of burial, and SDB teams were supported in obtaining consent for post-mortem swab sampling in Bunia and Rwampara (29 May 2026). Community resistance persisted and at times escalated: resistance by a bereaved family at Centre Hospitalier UNIBU (Lumumba quarter, Bunia health zone) was overcome through sensitization (24 May); some families refused three burials in Mongbwalu health zone (25 May); demonstrations took place at the Centre Médical Évangélique in Bunia against the safe burial of a deceased doctor and an SDB volunteer was stoned by the community in Rwampara health zone (26 May); a rumour that SDB teams removed organs from bodies was publicly refuted in Mongbwalu health zone (29 May); and one planned burial in Mongbwalu was refused by the family (30 May). Capacity for safe and dignified burials was reported as inadequate. Safe and dignified burials with decontamination continued daily in the affected health zones of Ituri, with reported figures including 5 of 6 alerts in Bunia, 3 in Rwampara and 8 in Nyankunde and Rwampara (31 May 2026), 5 safe and dignified burials in response to five alerts in Nyankunde (1 June), 4 in Bunia, 5 in Nyankunde and 6 in Rwampara (2 June), 4 of 10 alerts in Sayo health area (3 June), 4 of 4 alerts at HGR Bunia (4 June), 6 of 15 alerts including 3 of 5 alerts in Aru and 8 of 9 alerts in Mongbwalu (6 June) and 6 of 8 alerts in Mongbwalu (7 June 2026); more than 120 safe and dignified burials and decontamination interventions had been conducted in DRC by 7 June 2026. Burial teams continued to be trained, including 16 health workers comprising safe burial teams and supervisors in Nyankunde (1 June), a first training session for 35 burial agents in Bunia and Rwampara health zones (3 June) and training of two local burial teams (24 providers) in Nizi health zone (6-7 June 2026). Violence and resistance against burial teams intensified: a popular uprising against the burial team at the Cliniques Universitaires prevented one burial, with a similar incident in Logo health zone (31 May); Red Cross burial team members were attacked and physically assaulted at a Bunia cemetery on 1 June 2026, leaving five response staff injured; a youth uprising in Mongbwalu damaged the windscreens of two response vehicles belonging to MSF and the Red Cross (3 June); two burials were postponed in Aru and two in Mongbwalu because of family and community resistance (6-7 June); and a burial team was attacked by unidentified people at Nyamurongo cemetery, seriously injuring two people and damaging two vehicles (7 June 2026). Two bodies awaiting safe burial were found in the Salongo quarter of Bunia (3 June 2026), and risk communication teams prepared community acceptance of the safe burial of a community death in Mudzimaria health area of Bunia health zone, after which the burial was carried out (7 June 2026)."
   },
   {
     "source": [
@@ -348,12 +498,57 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Collection and laboratory testing of samples from suspected cases: rapid diagnostic tests at INRB/Bunia and shipment of samples to INRB Kinshasa for confirmatory analysis. Testing capacity was decentralized and expanded: INRB teams deployed to Bunia, mobile laboratories deployed to Mongbwalu and Mahagi (Ituri-Uganda border), and point-of-care machines, reagents, cold-chain modules and Ebola PCR kits deployed (18 May 2026); testing performed at the Bunia provincial laboratory and at the Goma, Butembo and Beni laboratories, with samples forwarded to Kinshasa for sequencing; additional RT-PCR capacity deployed and more than 4 000 test kits supported by WHO and Africa CDC to address diagnostic stockouts (24 May 2026). Diagnostic capacity fluctuated and was then reinforced: no samples were analysed in Ituri on 24-25 May 2026 and 203 unanalysed samples were taken back to Kinshasa (of which 95 had been analysed with 24 positive by 27 May); cartridges arrived in Bunia and analyses resumed there on 26 May; 48 RADIONE kits arrived in Ituri (26 May); a 4-module GeneXpert/RadiOne machine with 2 000 cartridges, 2 016 RadiOne test kits, 14 Altona screening PCR kits, extraction kits and other supplies were delivered to the Bunia provincial laboratory with WHO support and cold-chain arrangements for reagent storage were established (27-31 May); Africa CDC delivered reagents for 4 800 tests, of which 2 000-3 000 arrived in Bunia, and the United States CDC pledged more than 2 000 tests; and INRB deployed additional PCR equipment, supplies and personnel to Bunia. Testing continued at the Bunia provincial laboratory and INRB Kinshasa (52 samples analysed on 30 May 2026), laboratory stockouts were resolved and the sample testing backlog was fully cleared by 31 May 2026. Families formally refused post-mortem diagnostic swabs on bodies in morgues, and response teams were supported in obtaining consent for swab sampling in Bunia and Rwampara."
+    "npi_description": "Collection and laboratory testing of samples from suspected cases: rapid diagnostic tests at INRB/Bunia and shipment of samples to INRB Kinshasa for confirmatory analysis. Testing capacity was decentralized and expanded: INRB teams deployed to Bunia, mobile laboratories deployed to Mongbwalu and Mahagi (Ituri-Uganda border), and point-of-care machines, reagents, cold-chain modules and Ebola PCR kits deployed (18 May 2026); testing performed at the Bunia provincial laboratory and at the Goma, Butembo and Beni laboratories, with samples forwarded to Kinshasa for sequencing; additional RT-PCR capacity deployed and more than 4 000 test kits supported by WHO and Africa CDC to address diagnostic stockouts (24 May 2026). Diagnostic capacity fluctuated and was then reinforced: no samples were analysed in Ituri on 24-25 May 2026 and 203 unanalysed samples were taken back to Kinshasa (of which 95 had been analysed with 24 positive by 27 May); cartridges arrived in Bunia and analyses resumed there on 26 May; 48 RADIONE kits arrived in Ituri (26 May); a 4-module GeneXpert/RadiOne machine with 2 000 cartridges, 2 016 RadiOne test kits, 14 Altona screening PCR kits, extraction kits and other supplies were delivered to the Bunia provincial laboratory with WHO support and cold-chain arrangements for reagent storage were established (27-31 May); Africa CDC delivered reagents for 4 800 tests, of which 2 000-3 000 arrived in Bunia, and the United States CDC pledged more than 2 000 tests; and INRB deployed additional PCR equipment, supplies and personnel to Bunia. Testing continued at the Bunia provincial laboratory and INRB Kinshasa (52 samples analysed on 30 May 2026), laboratory stockouts were resolved and the sample testing backlog was fully cleared by 31 May 2026. Families formally refused post-mortem diagnostic swabs on bodies in morgues, and response teams were supported in obtaining consent for swab sampling in Bunia and Rwampara. Sample collection and testing continued and diagnostic capacity was further decentralized: 65 samples were collected on 31 May 2026 of which only 18 were analysed, leaving a backlog of 47 samples, after which the Ituri backlog was cleared (70 samples collected and analysed on 2 June, 82 on 3 June, 199 on 4 June, 94 on 6 June and 63 on 7 June 2026), while North Kivu accumulated backlogs of 42 (2 June), 147 (3 June), 118 (4 June), 193 (6 June) and 183 (7 June) pending results because of turnaround times exceeding five days and reagent shortages. A four-module RadiOne PCR machine and a glove box were deployed to Mongbwalu health zone, where equipment was installed, staff trained and sample analysis effectively started on 4 June 2026; an INRB mobile laboratory was installed at Miti-Murhesa in South Kivu (2-3 June); 100 sampling (swab) kits were received in Beni (3 June); and laboratory materials including 24 thermoflash devices for the national haemorrhagic fever programme and 4 for HGR Katwa were delivered to INRB/Beni (6 June 2026). By 7 June 2026 testing had been decentralized to Mongbwalu, Lwiro and Bukavu in addition to Bunia, Kinshasa and Goma, with mobile laboratories set up in Lwiro and Bukavu and INRB deploying additional PCR and sequencing equipment, supplies and personnel to Bunia, while the laboratories in Goma, Bukavu and Lwiro were experiencing stockouts and awaiting reagents to resume testing of backlogged samples. Twenty-two samples were not collected on 1 June 2026 because of community resistance."
   },
   {
     "source": [
@@ -431,12 +626,52 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Briefings and practical training of health-care workers, hygienists, cleaning staff, mortuary staff and IPC supervisors on IPC practices - hand hygiene, biomedical waste management, patient isolation, triage, standard precautions and PPE donning and doffing - in the affected health zones. Examples: initial IPC briefing on hand hygiene, waste management and patient isolation; 68 providers in Rwampara and 5 at Mongbwalu GRH (19 May); 52 people (25 IPC supervisors, 27 cleaners) on PPE and decontamination, 3 Mongbwalu ETC staff on standard precautions, and hand-hygiene coaching at CS Shari, CS Dele and Poste de Sante la Victoire (19 May); 4 Balidja morgue staff on wearing PPE before handling any body, 63 providers at CME Nyakunde on biomedical waste, 10 cleaners and 15 IPC supervisors on PPE, and formative supervision in 4 Mongbwalu facilities (20 May); 20 providers in Rwampara, 36 hygienists in Mongbwalu and 9 providers briefed on triage, isolation, waste management, active case finding and injection safety (22 May); waste-management and PPE briefings at CSR Lembabo and CH Unibu and hand-washing technique training at SOFEPADI (23 May); 14 providers and 2 supervisors in Rwampara plus staff in Bunia facilities (24 May). Training continued and expanded: 20 technicians were briefed on waste management with STRIDES support and providers of several Bunia facilities (Clinique Karibuni, Citadelle, CH-UNIBU, CS Adventiste, Polyclinique Limbi Angaika, Jésus est Sauveur CBCA) on waste management, bio-cleaning, hand hygiene and PPE use (24 May); a training of trainers and support partners on the full IPC package started on 26 May and continued to day 4 (29 May); two providers were briefed on bed spacing in the maternity ward at CS Rwampara (27 May); 40 providers were briefed on introduction to IPC and standard and additional precautions (AS Rwambuzi and CH Rwankole), four providers and one hygienist on hand hygiene, preparation of 0.05% chlorinated water and installation of a provisional triage, and 14 hygienists in Bambu health zone (29 May); 13 providers at CH Aru on PPE use and waste management, providers at CS Tchunga and CM Divine on hand hygiene, injection safety and waste management, and 20 providers including a decontamination team covering five health areas of Mongbwalu (30 May); and an IPC/WASH training for 280 health-care providers from public, private and traditional health sectors was officially launched in Mongbwalu health zone (30 May 2026). By 31 May 2026, 42 district supervisors, 50 MONUSCO personnel and 220 frontline health workers had received IPC training and technical briefings."
+    "npi_description": "Briefings and practical training of health-care workers, hygienists, cleaning staff, mortuary staff and IPC supervisors on IPC practices - hand hygiene, biomedical waste management, patient isolation, triage, standard precautions and PPE donning and doffing - in the affected health zones. Examples: initial IPC briefing on hand hygiene, waste management and patient isolation; 68 providers in Rwampara and 5 at Mongbwalu GRH (19 May); 52 people (25 IPC supervisors, 27 cleaners) on PPE and decontamination, 3 Mongbwalu ETC staff on standard precautions, and hand-hygiene coaching at CS Shari, CS Dele and Poste de Sante la Victoire (19 May); 4 Balidja morgue staff on wearing PPE before handling any body, 63 providers at CME Nyakunde on biomedical waste, 10 cleaners and 15 IPC supervisors on PPE, and formative supervision in 4 Mongbwalu facilities (20 May); 20 providers in Rwampara, 36 hygienists in Mongbwalu and 9 providers briefed on triage, isolation, waste management, active case finding and injection safety (22 May); waste-management and PPE briefings at CSR Lembabo and CH Unibu and hand-washing technique training at SOFEPADI (23 May); 14 providers and 2 supervisors in Rwampara plus staff in Bunia facilities (24 May). Training continued and expanded: 20 technicians were briefed on waste management with STRIDES support and providers of several Bunia facilities (Clinique Karibuni, Citadelle, CH-UNIBU, CS Adventiste, Polyclinique Limbi Angaika, Jésus est Sauveur CBCA) on waste management, bio-cleaning, hand hygiene and PPE use (24 May); a training of trainers and support partners on the full IPC package started on 26 May and continued to day 4 (29 May); two providers were briefed on bed spacing in the maternity ward at CS Rwampara (27 May); 40 providers were briefed on introduction to IPC and standard and additional precautions (AS Rwambuzi and CH Rwankole), four providers and one hygienist on hand hygiene, preparation of 0.05% chlorinated water and installation of a provisional triage, and 14 hygienists in Bambu health zone (29 May); 13 providers at CH Aru on PPE use and waste management, providers at CS Tchunga and CM Divine on hand hygiene, injection safety and waste management, and 20 providers including a decontamination team covering five health areas of Mongbwalu (30 May); and an IPC/WASH training for 280 health-care providers from public, private and traditional health sectors was officially launched in Mongbwalu health zone (30 May 2026). By 31 May 2026, 42 district supervisors, 50 MONUSCO personnel and 220 frontline health workers had received IPC training and technical briefings. IPC briefings and practical training continued in Ituri: three providers at CM Félicité on injection safety and equipment sterilization and a safe-injection briefing at CS Ngona (31 May 2026); the authorities of Groupe Scolaire Gabriel on hand hygiene, six health workers at CS Lembabo on triage and surveillance ring activities, 16 health workers including burial teams and supervisors in Nyankunde on standard precautions and PPE use, and 21 health workers at Aru General Referral Hospital on PPE use and removal and standard precautions with supportive supervision (1 June); 20 providers at HGR Nyankunde on PPE donning and doffing (3 June); 16 surface technicians at CM la Divinité and nine providers at CME Nyankunde on hand washing, PPE donning and removal, bio-cleaning and waste management, plus five providers at PS Umoja and six further providers on bio-cleaning, PPE and waste management (4 June); 23 providers from six health facilities on Bundibugyo virus disease, bio-cleaning and standard precautions, 10 providers in Aru on standard precautions, PPE and waste management and 33 providers in Mongbwalu on hand washing and waste management (6 June); and eight surface technicians on bio-cleaning, 20 supervisors on the IPC scorecard assessment tool, five people deprived of liberty in Aru on standard precautions, PPE and waste management, and 12 people in Rwampara (7 June 2026). By 7 June 2026, more than 220 frontline health workers had been trained and IPC kits distributed in DRC."
   },
   {
     "source": [
@@ -509,12 +744,47 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Establishment and operationalization of isolation and treatment facilities in the affected health zones. An isolation unit was being prepared at Mongbwalu General Referral Hospital at outbreak onset; WHO with ALIMA, MSF, IOM and IFRC supported the establishment and operationalization of isolation and treatment facilities (18 May 2026); an isolation site was identified in Rwampara health zone (19 May); two isolation tents were being erected and a ward refurbished at Bunia GRH (20 May); one Bunia GRH tent was ready and MSF was installing an Ebola treatment centre at Mongbwalu (22 May); ETC construction and rehabilitation quantification was finalized and earthworks for ETC expansion in Bunia were initiated, with 17 treatment and isolation facilities operating in DRC by 24 May 2026. Works continued: two care tents with eight rooms and eight toilets were completed at Bunia General Referral Hospital, isolation tent installation continued at Rwampara General Referral Hospital and IMC began construction of an Ebola treatment centre at Bunia General Referral Hospital (24-25 May); fitting-out of the CME Bunia treatment centre and installation of three tents there continued (26-28 May); construction was monitored at the Bunia, CME Bunia and Rwampara sites (29-30 May); and rehabilitation of the Centre Médical Évangélique Ebola treatment centre in Bunia was completed, providing 100 beds, while ALIMA operationalized treatment centres in Bunia and Rwampara and MSF supported a 65-bed Ebola treatment centre in Ituri alongside isolation units in multiple health facilities (31 May 2026). Progress was constrained by delays in ETC construction at all sites (Nyankunde, CME, HGR Rwampara and HGR Bunia), the absence of standard-compliant transit centres and Ebola treatment centres in Ituri, and fires that destroyed the isolation unit at Mongbwalu General Referral Hospital and the Rwampara transit centre - an Ebola treatment centre in Mongbwalu health zone was set on fire by local communities, bringing to two the number of treatment centres destroyed during the outbreak. Available capacity remained insufficient for the number of suspected and hospitalized confirmed cases."
+    "npi_description": "Establishment and operationalization of isolation and treatment facilities in the affected health zones. An isolation unit was being prepared at Mongbwalu General Referral Hospital at outbreak onset; WHO with ALIMA, MSF, IOM and IFRC supported the establishment and operationalization of isolation and treatment facilities (18 May 2026); an isolation site was identified in Rwampara health zone (19 May); two isolation tents were being erected and a ward refurbished at Bunia GRH (20 May); one Bunia GRH tent was ready and MSF was installing an Ebola treatment centre at Mongbwalu (22 May); ETC construction and rehabilitation quantification was finalized and earthworks for ETC expansion in Bunia were initiated, with 17 treatment and isolation facilities operating in DRC by 24 May 2026. Works continued: two care tents with eight rooms and eight toilets were completed at Bunia General Referral Hospital, isolation tent installation continued at Rwampara General Referral Hospital and IMC began construction of an Ebola treatment centre at Bunia General Referral Hospital (24-25 May); fitting-out of the CME Bunia treatment centre and installation of three tents there continued (26-28 May); construction was monitored at the Bunia, CME Bunia and Rwampara sites (29-30 May); and rehabilitation of the Centre Médical Évangélique Ebola treatment centre in Bunia was completed, providing 100 beds, while ALIMA operationalized treatment centres in Bunia and Rwampara and MSF supported a 65-bed Ebola treatment centre in Ituri alongside isolation units in multiple health facilities (31 May 2026). Progress was constrained by delays in ETC construction at all sites (Nyankunde, CME, HGR Rwampara and HGR Bunia), the absence of standard-compliant transit centres and Ebola treatment centres in Ituri, and fires that destroyed the isolation unit at Mongbwalu General Referral Hospital and the Rwampara transit centre - an Ebola treatment centre in Mongbwalu health zone was set on fire by local communities, bringing to two the number of treatment centres destroyed during the outbreak. Available capacity remained insufficient for the number of suspected and hospitalized confirmed cases. The newly rehabilitated standard-compliant Ebola treatment centre at CME Rwampara was officially inaugurated and handed over by the WHO Director-General to the Ebola Incident Manager representing the Minister of Public Health (31 May-1 June 2026). On 1 June 2026, 117 patients were hospitalized across four Ebola treatment centres (Bunia ALIMA, CME WHO, Nyankunde Bon Samaritain and Rwampara ALIMA), an MSF-supported treatment centre in Mongbwalu was under construction and the capacity of the Nyankunde and Rwampara centres was expected to increase during the week. Works on three isolation units at CS Shari, CS Makabo and CS Lengabo in Rwampara health zone were completed (3 June), and construction of the treatment centres at HGR Bunia, CME Bunia and HGR Rwampara continued to be monitored, with finishing works ongoing at HGR Bunia. Medical care activities were launched at two Ebola treatment centres, HGR Bunia (by IMC) and HGR Rwampara (by ALIMA), on 7 June 2026. The Bunia treatment centre became fully operational, including completion of patient transfers from the former isolation facility, while construction of a 24-bed extension for suspected cases continued; 14 Bundibugyo virus disease treatment and transit facilities were functional across nine health zones in DRC by 7 June 2026, with six further facilities planned to add 157 beds including in Katwa and Nyankunde health zones, as existing capacity remained insufficient for the number of suspected and hospitalized confirmed cases. Youths in Lengabo threatened to burn facilities if response tents were installed (1 June 2026)."
   },
   {
     "source": [
@@ -557,12 +827,27 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-14",
     "end_date": null,
-    "npi_description": "Implementation of infection prevention and control (IPC) measures in local health facilities of the affected health zones, reported as facing implementation difficulties; IPC measures were progressively strengthened through supportive supervision, health facility assessments, environmental decontamination and workforce capacity-building (24 May 2026). IPC scorecard assessments were introduced in health facilities to measure compliance and identify priority gaps (Clinique la Reconnaissance 46%, Jésus est Sauveur CBCA health area 20%, Bunia Cité health area 49% and CH Rwankole 21% on 24 May 2026; CS Tchunga 24.2% and CH Aru 34% on 30 May 2026), and IPC mentoring, facility assessments and decontamination activities continued (30 May 2026). By 31 May 2026 IPC assessments had been conducted in 54 health facilities, identifying major gaps in screening, triage, isolation capacity, PPE availability and health worker protection, which were used to guide targeted IPC strengthening. IPC activities at community level, especially around confirmed cases, had not been initiated, decontamination of health facilities remained inadequate, and IPC materials (PPE, disinfectants and chlorine) were lacking, particularly in North Kivu."
+    "npi_description": "Implementation of infection prevention and control (IPC) measures in local health facilities of the affected health zones, reported as facing implementation difficulties; IPC measures were progressively strengthened through supportive supervision, health facility assessments, environmental decontamination and workforce capacity-building (24 May 2026). IPC scorecard assessments were introduced in health facilities to measure compliance and identify priority gaps (Clinique la Reconnaissance 46%, Jésus est Sauveur CBCA health area 20%, Bunia Cité health area 49% and CH Rwankole 21% on 24 May 2026; CS Tchunga 24.2% and CH Aru 34% on 30 May 2026), and IPC mentoring, facility assessments and decontamination activities continued (30 May 2026). By 31 May 2026 IPC assessments had been conducted in 54 health facilities, identifying major gaps in screening, triage, isolation capacity, PPE availability and health worker protection, which were used to guide targeted IPC strengthening. IPC activities at community level, especially around confirmed cases, had not been initiated, decontamination of health facilities remained inadequate, and IPC materials (PPE, disinfectants and chlorine) were lacking, particularly in North Kivu. IPC assessments and mentoring continued in Ituri, including facility assessments in Bunia Cité (2 June 2026) and scorecard assessments of eight health facilities on 7 June 2026 (four in Bunia scoring between 11.3% and 67.7%, two in Aru scoring 5% and 25%, one in Bambu 58.1% and one in Nyankunde 45.8%), with 20 supervisors briefed on use of the scorecard tool; by 7 June 2026 IPC assessments had been conducted in over 70 health facilities in DRC, identifying critical IPC gaps requiring targeted support, while screening, triage and temporary isolation capacities were being established."
   },
   {
     "source": [
@@ -652,12 +937,52 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-17",
     "end_date": null,
-    "npi_description": "Isolation of suspected and confirmed cases in health facilities: 12 suspected cases were in isolation in Mongbwalu (3), Rwampara (5) and Bunia (4) health zones on 17 May 2026; 72 suspected cases were in isolation and treatment facilities across Ituri by 18 May 2026; by 24 May 2026, 133 patients including eight health workers were in isolation centres, with 281 cumulative admissions across 17 treatment and isolation facilities (largest numbers in Bunia, Nyankunde, Rwampara and Mongbwalu health zones). Numbers in isolation continued to rise: 103 patients were hospitalized in isolation on 27 May 2026 (bed occupancy of 70.1% for suspected and 8.7% for confirmed cases), 95 on 29 May, 142 on 30 May, and 342 persons (104 suspected and 238 confirmed cases) were being managed in isolation and treatment facilities across the affected provinces on 31 May 2026, of whom 101 suspected cases were in isolation. Suspected cases validated from alerts were evacuated to designated transit centres (51 individuals on 26 May 2026). Retention in isolation was a major problem: 18 suspected cases escaped after an Ebola treatment centre in Mongbwalu health zone was set on fire, a patient who had escaped from Rwampara refused to return despite sensitization, a confirmed patient at Hoho health centre was released under community pressure after unsuccessful counselling, a confirmed case absconded from CH Salama, and 15 patients left treatment centres during the reporting period to 31 May 2026, including 11 from HGR Bambu; confirmed cases at designated centres also refused isolation because of inadequate standards at the treatment facilities. Patients were transferred from health facilities to designated case-management sites (30 May 2026)."
+    "npi_description": "Isolation of suspected and confirmed cases in health facilities: 12 suspected cases were in isolation in Mongbwalu (3), Rwampara (5) and Bunia (4) health zones on 17 May 2026; 72 suspected cases were in isolation and treatment facilities across Ituri by 18 May 2026; by 24 May 2026, 133 patients including eight health workers were in isolation centres, with 281 cumulative admissions across 17 treatment and isolation facilities (largest numbers in Bunia, Nyankunde, Rwampara and Mongbwalu health zones). Numbers in isolation continued to rise: 103 patients were hospitalized in isolation on 27 May 2026 (bed occupancy of 70.1% for suspected and 8.7% for confirmed cases), 95 on 29 May, 142 on 30 May, and 342 persons (104 suspected and 238 confirmed cases) were being managed in isolation and treatment facilities across the affected provinces on 31 May 2026, of whom 101 suspected cases were in isolation. Suspected cases validated from alerts were evacuated to designated transit centres (51 individuals on 26 May 2026). Retention in isolation was a major problem: 18 suspected cases escaped after an Ebola treatment centre in Mongbwalu health zone was set on fire, a patient who had escaped from Rwampara refused to return despite sensitization, a confirmed patient at Hoho health centre was released under community pressure after unsuccessful counselling, a confirmed case absconded from CH Salama, and 15 patients left treatment centres during the reporting period to 31 May 2026, including 11 from HGR Bambu; confirmed cases at designated centres also refused isolation because of inadequate standards at the treatment facilities. Patients were transferred from health facilities to designated case-management sites (30 May 2026). The number of patients in isolation continued to rise: 129 patients (104 suspected cases) on 31 May 2026, 206 (159 suspected) on 2 June, 233 (171 suspected) on 3 June, 258 (186 suspected) on 4 June, 283 (178 suspected) on 6 June and 309 patients (193 suspected and 116 confirmed) on 7 June 2026 across treatment and transit centres in DRC. Absconding from isolation continued to undermine containment, with 7 patients escaping on 31 May, 11 on 2 June, 20 on 3 June (19 in Bunia, including 2 confirmed and 17 suspected cases, plus one confirmed case from the Lwiro treatment centre in South Kivu), 14 on 4 June, 6 on 6 June and 10 on 7 June 2026 (six suspected and four confirmed cases); three confirmed cases had also escaped from health facilities in North Kivu. Nutritional support including hot meals was provided to patients in isolation and described as crucial for compliance with isolation, and on 7 June 2026 the military Governor of Ituri visited the Ebola treatment centre at CME Nyankunde to encourage patients and their families to accept isolation at the treatment centre."
   },
   {
     "source": [
@@ -740,12 +1065,57 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Delivery of infection prevention and control, hygiene and burial supplies to the response. Over 17 tonnes of emergency supplies were shipped to DRC, including PPE, viral haemorrhagic fever supplies, tents, body bags and IPC materials; WHO delivered 5 tonnes of IPC kits and sample-collection materials to Bunia and MEDAIR donated six body bags (18 May 2026). Subsequent deliveries: WASH kits to four health centres in Mongbwalu by ACF (19 May); hand-washing stations from MUSACA and 30 kg of chlorine from Save the Children (19 May); PPE and decontamination equipment for Bunia teams and IPC inputs from ALIMA (20 May); 120 plastic chairs, 60 boxes of gloves and other IPC materials including liquid soap from IOM for points of entry and control points (20 May); 14 tonnes of logistics materials and PPE from WHO Kinshasa and 19 tonnes of IPC inputs and kits from UNICEF (21 May); IPC and protection inputs for four category-1 health facilities and supplies to Lita health zone for safe burials (22 May); IPC inputs to eight category-1 health facilities, preparation of an IPC and sampling-kit shipment for Mongbwalu, and collection of SDB materials from the WFP warehouse (23 May). Logistics corridors from Kinshasa, Nairobi and Dakar remained operational, though shortages of protective equipment persisted (24 May 2026). Further deliveries were reported: IPC inputs to the reference facilities CSR Lembabo, HGR Kilo, HGR Mongbwalu and HGR Lita (24 May); IPC inputs and materials to the category-1 facilities CME Bunia, HGR Mongbwalu and HGR Nyankunde, plus inputs received from UNFPA (26 May); safe-burial inputs to the Bunia and Rwampara health zone offices (28 May); IPC inputs to health facilities in Rwampara health zone, to CME Bunia and to three schools in Bunia (EP Maki, EP Nyangabo and EP Musango) with WHO and OCHA support, and Tyvek suits, gowns, gloves and tents from UNICEF (29 May); and emergency PPE to CH UNIBU and Clinique SOFEPADI, IPC kits to the Rwampara health zone office and to CS Yedi and CS Ngamau, 45 kg of chlorine and IPC inputs to the provincial laboratory (30 May 2026). By 31 May 2026, 38 metric tonnes of medical equipment, laboratory consumables, PPE and other emergency supplies had been transported to Ituri, North Kivu and South Kivu, with an additional five metric tonnes received through MONUSCO, and IPC kits including PPE had been distributed to 60 high-risk health facilities; commodities worth about US$ 1.88 million had been mobilized, of which 20% had been delivered. Shortages of PPE, disinfectants and chlorine persisted, particularly in North Kivu."
+    "npi_description": "Delivery of infection prevention and control, hygiene and burial supplies to the response. Over 17 tonnes of emergency supplies were shipped to DRC, including PPE, viral haemorrhagic fever supplies, tents, body bags and IPC materials; WHO delivered 5 tonnes of IPC kits and sample-collection materials to Bunia and MEDAIR donated six body bags (18 May 2026). Subsequent deliveries: WASH kits to four health centres in Mongbwalu by ACF (19 May); hand-washing stations from MUSACA and 30 kg of chlorine from Save the Children (19 May); PPE and decontamination equipment for Bunia teams and IPC inputs from ALIMA (20 May); 120 plastic chairs, 60 boxes of gloves and other IPC materials including liquid soap from IOM for points of entry and control points (20 May); 14 tonnes of logistics materials and PPE from WHO Kinshasa and 19 tonnes of IPC inputs and kits from UNICEF (21 May); IPC and protection inputs for four category-1 health facilities and supplies to Lita health zone for safe burials (22 May); IPC inputs to eight category-1 health facilities, preparation of an IPC and sampling-kit shipment for Mongbwalu, and collection of SDB materials from the WFP warehouse (23 May). Logistics corridors from Kinshasa, Nairobi and Dakar remained operational, though shortages of protective equipment persisted (24 May 2026). Further deliveries were reported: IPC inputs to the reference facilities CSR Lembabo, HGR Kilo, HGR Mongbwalu and HGR Lita (24 May); IPC inputs and materials to the category-1 facilities CME Bunia, HGR Mongbwalu and HGR Nyankunde, plus inputs received from UNFPA (26 May); safe-burial inputs to the Bunia and Rwampara health zone offices (28 May); IPC inputs to health facilities in Rwampara health zone, to CME Bunia and to three schools in Bunia (EP Maki, EP Nyangabo and EP Musango) with WHO and OCHA support, and Tyvek suits, gowns, gloves and tents from UNICEF (29 May); and emergency PPE to CH UNIBU and Clinique SOFEPADI, IPC kits to the Rwampara health zone office and to CS Yedi and CS Ngamau, 45 kg of chlorine and IPC inputs to the provincial laboratory (30 May 2026). By 31 May 2026, 38 metric tonnes of medical equipment, laboratory consumables, PPE and other emergency supplies had been transported to Ituri, North Kivu and South Kivu, with an additional five metric tonnes received through MONUSCO, and IPC kits including PPE had been distributed to 60 high-risk health facilities; commodities worth about US$ 1.88 million had been mobilized, of which 20% had been delivered. Shortages of PPE, disinfectants and chlorine persisted, particularly in North Kivu. Deliveries and installations of IPC and hygiene supplies continued: provision and installation of waste management devices in Bunia, installation of six hand-washing devices at Bambu General Referral Hospital and provision of four hand-washing devices to the Anglican church in Aru health zone (31 May 2026); 37 labelled medical waste bins installed across departments of Bambu General Referral Hospital and one Thermoflash device provided in Bunia (1 June); IPC inputs delivered to Mambasa, Mandima, Niania and Mongbwalu health zones and, with UG-PDSS support, to Rwampara health zone (2-3 June); chlorine and thermoflash devices provided to 40 priority health facilities in South Kivu with support from the NGO AFPDE (2 June); 100 hand-washing kits (40 to health facilities and 60 in the community) and 40 decontamination kits distributed in Miti-Murhesa and Katana health zones of South Kivu (4-6 June); IPC inputs delivered to 13 general referral hospitals (Drodro, Lita, Mangala, Jiba, Damas, Kilo, Nizi, Bambu, Linga, Nyarambe, Rimba, Logo Angumu and Mahagi), to seven medical training institutes and to schools (EP Mudzi Pela, ISP Bunia and IDAP) (4 June); and IPC inputs delivered to CS Bigo, CME Bunia including its nursery, the Ituri provincial health division and the CHEM-CHEM orphanage (7 June 2026). By 7 June 2026, large-scale distribution of PPE, laboratory reagents, IPC supplies, tents, cold-chain equipment and clinical materials had expanded across affected health zones, coordinated from Kinshasa with inter-agency support including MONUSCO, while a critical stockout of IPC inputs was reported in North Kivu and shortages of PPE persisted at some screening and triage sites."
   },
   {
     "source": [
@@ -823,12 +1193,42 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Traveller screening at points of entry and control points, supported by IOM: screening strengthened at official and informal border crossings, major transit routes and pilgrimage corridors. The Dele (Rwampara) and Mudzibala (Bunia) control points were activated with IOM support and 124 staff were identified for 10 control points (20 May 2026); hand-washing points were installed at control points; on 20 May 1 881 travellers were screened, washed their hands and were sensitized with no refusals, while on 22 May refusals of screening and hand-washing were recorded (for example 104 at Mudzibala). By 24 May 2026 six points of entry had been activated, with 11 143 of 11 628 travellers (95.8%) screened and all 11 628 given Ebola risk communication messages; no alerts were generated. Screening was maintained and expanded at the six activated points of entry and control (Bunia airport, Dele, Mudzibala, Chai/Tchai, Iga-Barrière and the newly activated Nizi point), with daily figures of 13 221 travellers passing, 13 075 screened and 12 005 washing their hands (25 May); 15 504 travellers all screened and 9 440 washing their hands (26 May); 14 662 passing, 14 530 screened and 14 314 washing their hands (27 May); 16 905 passing, 16 704 (98.8%) screened and 16 674 washing their hands, with two alerts raised in Aru health zone (28 May); 18 239 passing, 18 010 (98.7%) screened and 16 936 (92.8%) washing their hands (29 May); and 13 960 passing, 13 187 (94.4%) screened and washing their hands with all travellers sensitized (30 May 2026), reported across five points of entry/control in Bunia, Rwampara, Tchomia, Aru and Nyankunde. Supporting measures included a digital notification form validated and deployed at points of entry, sprayers provided to the Mudzibala, Iga-Barrière and Nizi points and 200 litres of water to three control points by IOM (26 May); four 3 000-litre water tanks provided by Samaritan's Purse to the Dele and Mudzibala points, with all hand-washing devices connected to water storage at the Tchai, Dele and Mudzibala points (27-28 May); supervision of surveillance, IPC and RCCE activities at the five operational control points; identification of five further control points in Mongbwalu health zone (Poipo, Pluto, Njebi, Pont-Frigo and Kilo) to be made operational; a chronogram of 11 intensive point-of-entry activities to be conducted over 12 days; updating of population movement mapping in Bunia and Rwampara health zones; and a joint assessment of the military terminal at Bunia airport to organize health control activities (29-30 May 2026). A rumour that chlorinated water contained the Ebola virus was recorded at the Mudzibala control point."
+    "npi_description": "Traveller screening at points of entry and control points, supported by IOM: screening strengthened at official and informal border crossings, major transit routes and pilgrimage corridors. The Dele (Rwampara) and Mudzibala (Bunia) control points were activated with IOM support and 124 staff were identified for 10 control points (20 May 2026); hand-washing points were installed at control points; on 20 May 1 881 travellers were screened, washed their hands and were sensitized with no refusals, while on 22 May refusals of screening and hand-washing were recorded (for example 104 at Mudzibala). By 24 May 2026 six points of entry had been activated, with 11 143 of 11 628 travellers (95.8%) screened and all 11 628 given Ebola risk communication messages; no alerts were generated. Screening was maintained and expanded at the six activated points of entry and control (Bunia airport, Dele, Mudzibala, Chai/Tchai, Iga-Barrière and the newly activated Nizi point), with daily figures of 13 221 travellers passing, 13 075 screened and 12 005 washing their hands (25 May); 15 504 travellers all screened and 9 440 washing their hands (26 May); 14 662 passing, 14 530 screened and 14 314 washing their hands (27 May); 16 905 passing, 16 704 (98.8%) screened and 16 674 washing their hands, with two alerts raised in Aru health zone (28 May); 18 239 passing, 18 010 (98.7%) screened and 16 936 (92.8%) washing their hands (29 May); and 13 960 passing, 13 187 (94.4%) screened and washing their hands with all travellers sensitized (30 May 2026), reported across five points of entry/control in Bunia, Rwampara, Tchomia, Aru and Nyankunde. Supporting measures included a digital notification form validated and deployed at points of entry, sprayers provided to the Mudzibala, Iga-Barrière and Nizi points and 200 litres of water to three control points by IOM (26 May); four 3 000-litre water tanks provided by Samaritan's Purse to the Dele and Mudzibala points, with all hand-washing devices connected to water storage at the Tchai, Dele and Mudzibala points (27-28 May); supervision of surveillance, IPC and RCCE activities at the five operational control points; identification of five further control points in Mongbwalu health zone (Poipo, Pluto, Njebi, Pont-Frigo and Kilo) to be made operational; a chronogram of 11 intensive point-of-entry activities to be conducted over 12 days; updating of population movement mapping in Bunia and Rwampara health zones; and a joint assessment of the military terminal at Bunia airport to organize health control activities (29-30 May 2026). A rumour that chlorinated water contained the Ebola virus was recorded at the Mudzibala control point. Screening at points of entry and control continued: 14 057 travellers passed on 31 May 2026, of whom 13 901 (98.8%) were screened and washed their hands and 13 963 (99.3%) were sensitized, at five points in Bunia, Rwampara, Tchomia, Aru and Nyankunde; 18 153 travellers on 1 June with 17 900 (98.6%) screened, 17 192 washing their hands and 17 442 sensitized, together with Bundibugyo virus disease awareness briefings for 52 point-of-entry and point-of-control staff; 14 378 travellers on 6 June with 97.9% screened (2.1% refusing screening), 98.9% washing their hands (1.1% refusing) and 95.9% sensitized, with 13 of 55 points of control (23.6%) activated; and 15 951 travellers on 7 June with 99.2% screened, 98.6% washing their hands and 98.9% sensitized, with 14 of 55 points of control (25.4%) activated. WHO reported passenger screening operational across 32 points of entry and control in DRC on 7 June 2026, representing 84.6% of planned coverage, with three alerts involving dead bodies identified and reported. The network was further developed: an assessment of the Mudzibala control point by ICCN preceded the start of construction of shelters (6 June); construction of shelters and installation of a hand-washing point began at the Dele control point and the sub-pillar team was deployed to activate the Komanda control point on the Bunia-Kisangani axis (7 June); and a joint visit of the response coordination and point-of-entry teams to Bunia airport discussed the health protocol for travel during the epidemic, followed by a simulation exercise with the heads of the Mahagi, Aru and Kasenyi land and lake border posts, platform users and airport service providers to test adapted departure and arrival circuits (7 June 2026). Bunia airport was reopened by the Ministry of Transport on 2 June 2026 with strict passenger exit and entry screening measures instituted."
   },
   {
     "source": [
@@ -860,12 +1260,22 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Identification and follow-up of contacts of the confirmed imported cases in Uganda: 127 contacts under follow-up on 18 May 2026 (including 47 linked to the first confirmed case), rising to 311 contacts identified by 24 May 2026; four active cross-border exposure clusters identified in Ntoroko District were under investigation, and field teams used Go.Data for contact tracing. Contact monitoring continued to expand: 515 contacts were listed with a 36% follow-up rate (27-28 May 2026); 580 contacts had been listed by 29 May 2026, of which 518 were eligible for follow-up and only 36% were followed up; and 634-642 contacts were under follow-up with a 93% follow-up rate as of 29-30 May 2026. One newly confirmed case was detected among contacts under follow-up, high-risk contacts were evacuated to quarantine centres, and cumulatively two known contacts on the contact list tested positive."
+    "npi_description": "Identification and follow-up of contacts of the confirmed imported cases in Uganda: 127 contacts under follow-up on 18 May 2026 (including 47 linked to the first confirmed case), rising to 311 contacts identified by 24 May 2026; four active cross-border exposure clusters identified in Ntoroko District were under investigation, and field teams used Go.Data for contact tracing. Contact monitoring continued to expand: 515 contacts were listed with a 36% follow-up rate (27-28 May 2026); 580 contacts had been listed by 29 May 2026, of which 518 were eligible for follow-up and only 36% were followed up; and 634-642 contacts were under follow-up with a 93% follow-up rate as of 29-30 May 2026. One newly confirmed case was detected among contacts under follow-up, high-risk contacts were evacuated to quarantine centres, and cumulatively two known contacts on the contact list tested positive. Contact tracing and daily follow-up of identified contacts continued in Uganda, with 668 contacts listed by 2 June 2026 (34 newly listed) and a 59% follow-up rate; by 7 June 2026 a cumulative 783 contacts had been identified, of whom 368 had completed 21 days of monitoring while 415 remained under follow-up, with a 91% follow-up rate reported in the previous 24 hours. High-risk contacts continued to be evacuated to quarantine centres."
   },
   {
     "source": [
@@ -897,12 +1307,22 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Activation of isolation facilities in high-risk districts of Uganda and management of confirmed cases in isolation at the Mulago Isolation/Ebola Treatment Unit in Kampala (one case on 18 May 2026, five confirmed cases by 24 May 2026); the 80-bed Mulago unit, with five intensive care and ten high-dependency beds, is having its IPC measures strengthened. The Mulago Ebola treatment unit reported 20 active and 42 cumulative admissions, with 11 suspected cases evacuated to the facility including five family members of a confirmed case and an 11-day-old infant (27-29 May 2026); a newly confirmed case was swiftly isolated by the rapid response team (29 May 2026); and five confirmed cases remained under treatment at the unit on 31 May 2026. IPC in the unit was maintained through decontamination, chlorine preparation and cleaning of red and green zones, hand hygiene, laundry, screening and PPE management for staff and patients, and was strengthened through staff training, supervision, health-care waste management and supply replenishment."
+    "npi_description": "Activation of isolation facilities in high-risk districts of Uganda and management of confirmed cases in isolation at the Mulago Isolation/Ebola Treatment Unit in Kampala (one case on 18 May 2026, five confirmed cases by 24 May 2026); the 80-bed Mulago unit, with five intensive care and ten high-dependency beds, is having its IPC measures strengthened. The Mulago Ebola treatment unit reported 20 active and 42 cumulative admissions, with 11 suspected cases evacuated to the facility including five family members of a confirmed case and an 11-day-old infant (27-29 May 2026); a newly confirmed case was swiftly isolated by the rapid response team (29 May 2026); and five confirmed cases remained under treatment at the unit on 31 May 2026. IPC in the unit was maintained through decontamination, chlorine preparation and cleaning of red and green zones, hand hygiene, laundry, screening and PPE management for staff and patients, and was strengthened through staff training, supervision, health-care waste management and supply replenishment. One Ebola treatment centre was fully operational with 12 confirmed cases admitted, while facilities in Entebbe, Kasese and Fort Portal remained on standby to support surge capacity if case numbers increased (2 June 2026). Five confirmed cases remained under treatment at the Mulago Ebola Treatment Unit in Kampala on 7 June 2026, and clinical care and IPC assessments of the isolation and treatment facilities in Entebbe and Kasese were planned to support surge-capacity readiness."
   },
   {
     "source": [
@@ -929,12 +1349,22 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Expansion of laboratory testing capacity in Uganda: deployment of a mobile laboratory to Kasese near the DRC border, strengthening of sequencing and sample-transport systems, and continued confirmatory testing and genomic sequencing at the National Reference Laboratory. Sample referral and testing continued, with 10 districts referring samples within 24 hours and 56 individuals tested, all negative results being uploaded to the results dispatch system, and laboratory preparedness and rapid response capacity enhanced through laboratory rapid response teams available at Fort Portal Hospital and in Yumbe and Kamwenge districts (27-29 May 2026). Confirmatory testing continued through the national reference laboratory network, with partners supporting quality assurance, surge testing capacity and regional laboratory preparedness (31 May 2026)."
+    "npi_description": "Expansion of laboratory testing capacity in Uganda: deployment of a mobile laboratory to Kasese near the DRC border, strengthening of sequencing and sample-transport systems, and continued confirmatory testing and genomic sequencing at the National Reference Laboratory. Sample referral and testing continued, with 10 districts referring samples within 24 hours and 56 individuals tested, all negative results being uploaded to the results dispatch system, and laboratory preparedness and rapid response capacity enhanced through laboratory rapid response teams available at Fort Portal Hospital and in Yumbe and Kamwenge districts (27-29 May 2026). Confirmatory testing continued through the national reference laboratory network, with partners supporting quality assurance, surge testing capacity and regional laboratory preparedness (31 May 2026). Laboratory testing continued with ongoing analysis of submitted samples to support case confirmation and clinical management (2 June 2026), and four laboratories were activated to test for Bundibugyo virus in Uganda as of 7 June 2026."
   },
   {
     "source": [
@@ -1012,12 +1442,47 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Environmental decontamination of health facilities, ambulances and households by decontamination teams established per health zone and briefed on IPC measures. Decontamination accompanied safe burials at Bunia GRH, CEM Nyankunde and CS Les Merites and covered rooms of the CME internal medicine ward, Clinique Tumaini and a household in Rwampara, plus the Mongbwalu isolation unit (19 May); Clinique La Grace Divine, CM Gloria and the ambulance that had carried a suspected case (19 May); the Bunia GRH isolation building, the Rwampara GRH isolation room, and Matanda Hospital in Katwa health zone, North Kivu, where a confirmed case was staying (20 May); surfaces at CME Nyakunde, the Rwampara GRH intensive care unit and isolation room, 20 households around a case in Rwampara, the Mongbwalu GRH ambulance, and a household in Marabo with the Nyakunde boarding facility (22 May); four rooms where deaths had occurred in Bunia and two households in Rwampara (23 May); and household decontamination in Nyankunde and North Kivu as part of 15 SDB and decontamination interventions (23-24 May). Community resistance to household decontamination was reported in Rwampara health zone. Decontamination continued: the Bunia health zone office, the emergency room of Bunia General Referral Hospital and the Ituri Provincial Health Division premises, including its multipurpose hall and offices (25-26 May); two households in Solenyama and Lembabo Hospital in Bunia, two community decontaminations in Nyankunde health zone and disinfection of the Bakitha hall in Aru health zone (27-28 May); the household of a confirmed case in Ngezi quarter and four rooms of CH UNIBU, two decontaminations in Rwampara health area and the isolation room of a confirmed case at HGR Bambu (29 May); and two decontaminations in Bunia health zone (General Referral Hospital and Bigo health area), three households in Rwampara health zone and a room of the internal medicine ward of HGR Mongbwalu plus five households in Mongbwalu health zone (30 May 2026). Decontamination teams were briefed on the importance of wearing PPE (26 May) and a cumulative 102 safe burials with associated decontamination had been conducted by 31 May 2026. Community resistance to household decontamination persisted in Rwampara and Mongbwalu health zones and decontamination of health facilities remained inadequate."
+    "npi_description": "Environmental decontamination of health facilities, ambulances and households by decontamination teams established per health zone and briefed on IPC measures. Decontamination accompanied safe burials at Bunia GRH, CEM Nyankunde and CS Les Merites and covered rooms of the CME internal medicine ward, Clinique Tumaini and a household in Rwampara, plus the Mongbwalu isolation unit (19 May); Clinique La Grace Divine, CM Gloria and the ambulance that had carried a suspected case (19 May); the Bunia GRH isolation building, the Rwampara GRH isolation room, and Matanda Hospital in Katwa health zone, North Kivu, where a confirmed case was staying (20 May); surfaces at CME Nyakunde, the Rwampara GRH intensive care unit and isolation room, 20 households around a case in Rwampara, the Mongbwalu GRH ambulance, and a household in Marabo with the Nyakunde boarding facility (22 May); four rooms where deaths had occurred in Bunia and two households in Rwampara (23 May); and household decontamination in Nyankunde and North Kivu as part of 15 SDB and decontamination interventions (23-24 May). Community resistance to household decontamination was reported in Rwampara health zone. Decontamination continued: the Bunia health zone office, the emergency room of Bunia General Referral Hospital and the Ituri Provincial Health Division premises, including its multipurpose hall and offices (25-26 May); two households in Solenyama and Lembabo Hospital in Bunia, two community decontaminations in Nyankunde health zone and disinfection of the Bakitha hall in Aru health zone (27-28 May); the household of a confirmed case in Ngezi quarter and four rooms of CH UNIBU, two decontaminations in Rwampara health area and the isolation room of a confirmed case at HGR Bambu (29 May); and two decontaminations in Bunia health zone (General Referral Hospital and Bigo health area), three households in Rwampara health zone and a room of the internal medicine ward of HGR Mongbwalu plus five households in Mongbwalu health zone (30 May 2026). Decontamination teams were briefed on the importance of wearing PPE (26 May) and a cumulative 102 safe burials with associated decontamination had been conducted by 31 May 2026. Community resistance to household decontamination persisted in Rwampara and Mongbwalu health zones and decontamination of health facilities remained inadequate. Decontamination continued across the affected provinces: one health facility (Clinique Marie Claire) in Bunia and three decontaminations in Rwampara (31 May 2026); four temporarily closed health facilities and the maternity ward of Clinique Elikya Mère-Enfant in Rwampara (1 June); HGR Bunia (2 June); the isolation room of a recovered patient at Heal Africa hospital in Goma, two households and five health facilities in Katwa and Butembo health zones, and two health facilities including the Sodeseka private medical centre in Katana health zone around a high-risk suspected case who had died at HGR Katana (4 June); the household of a confirmed case in Aru, seven health facilities in Mongbwalu, two of six rooms of the Horizon university clinics in Goma around two health workers who tested positive, and support to decontamination of the intensive care unit of HGR Katana (6 June); and CH Mudzi (internal medicine building and semi-clinical block) plus three houses of confirmed cases in Bunia followed by provision of hand-washing devices, six households of confirmed cases in Rwampara, six decontaminations in Mongbwalu, four of six rooms of the Horizon university clinics in Goma, and support to decontamination of KABINDI primary school in South Kivu with mentoring of four people on the preparation of 0.05% and 0.5% chlorinated solutions (7 June 2026). More than 120 safe and dignified burials and decontamination interventions had been conducted in DRC by 7 June 2026, community resistance to household decontamination persisted, and several decontamination teams reported stockouts of decontamination supplies."
   },
   {
     "source": [
@@ -1039,12 +1504,17 @@
         "source": "INSP",
         "date_report": "2026-05-26",
         "file_name": "SitRep_MVE_RDC_N°012_26052026_Vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
       }
     ],
     "location": "Mongbwalu health zone (Ituri)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Community mobilization started in Mongbwalu health zone. A community dialogue was convened around the Mayor (Bourgmestre) of the rural commune of Mongbwalu (25-26 May 2026)."
+    "npi_description": "Community mobilization started in Mongbwalu health zone. A community dialogue was convened around the Mayor (Bourgmestre) of the rural commune of Mongbwalu (25-26 May 2026). A joint mission of INSP, WHO, UNICEF and WFP to Mongbwalu health zone on 2 June 2026 held exchanges with the politico-administrative authorities and community leaders on their roles in prevention, early detection of cases and compliance with barrier measures."
   },
   {
     "source": [
@@ -1061,12 +1531,27 @@
         "source": "INSP",
         "date_report": "2026-05-21",
         "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Social listening and community feedback mechanisms, including deployment of UNICEF digital platforms (U-Report and I-Hear-You) to improve community feedback and information sharing; the first meeting to analyse rumours and community feedback was held on 20 May 2026."
+    "npi_description": "Social listening and community feedback mechanisms, including deployment of UNICEF digital platforms (U-Report and I-Hear-You) to improve community feedback and information sharing; the first meeting to analyse rumours and community feedback was held on 20 May 2026. Community feedback continued to be collected and analysed: analysis of feedback captured in Ituri on 6 June 2026 identified multiple community complaints about the poor availability of the services promoted through risk communication (late safe and dignified burials, weak handling of alerts notified by community actors and by the helpline, limited availability of decontamination teams and limited care, especially nutritional support, which was linked to multiple escapes from treatment centres); seven rumours were clarified in North Kivu (7 June 2026), and community feedback, community assessments and perception studies continued in affected areas."
   },
   {
     "source": [
@@ -1124,12 +1609,17 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": null,
     "starting_date": "2026-05-18",
     "end_date": null,
-    "npi_description": "Dissemination of WHO travel and border health guidance across countries and transport sectors, stating that cases and contacts should avoid travel unless medically evacuated and advising against travel or trade restrictions and border closures; affected and neighbouring countries were strengthening points-of-entry preparedness, including activation of health emergency plans and enhanced screening at airports, seaports, land crossings and major internal transit routes. Implementation of the guidance continued to be supported by IOM and national authorities (24 May 2026). Point-of-entry and traveller screening operations were reinforced at high-risk crossings and internal transit routes in both DRC and Uganda, with national authorities, IOM and partners supporting point-of-entry surveillance, implementation of WHO travel and border health guidance and measures at points of control on high-priority travel corridors (31 May 2026)."
+    "npi_description": "Dissemination of WHO travel and border health guidance across countries and transport sectors, stating that cases and contacts should avoid travel unless medically evacuated and advising against travel or trade restrictions and border closures; affected and neighbouring countries were strengthening points-of-entry preparedness, including activation of health emergency plans and enhanced screening at airports, seaports, land crossings and major internal transit routes. Implementation of the guidance continued to be supported by IOM and national authorities (24 May 2026). Point-of-entry and traveller screening operations were reinforced at high-risk crossings and internal transit routes in both DRC and Uganda, with national authorities, IOM and partners supporting point-of-entry surveillance, implementation of WHO travel and border health guidance and measures at points of control on high-priority travel corridors (31 May 2026). Point-of-entry and traveller screening operations continued to be reinforced at airports, high-risk crossings and internal transit routes in both DRC and Uganda, with national authorities, IOM and partners supporting point-of-entry surveillance, implementation of WHO travel and border health guidance and measures at points of control on high-priority travel corridors; priority operational actions included rapid assessments and mapping of points of entry, informal crossings and congregation points, and ensuring that field teams had adequate staffing, equipment, training, PPE, screening materials, disinfectants and referral systems. Regional readiness activities continued under a preparedness and prioritization framework, focusing among other measures on strengthening of points of entry and border health measures, dissemination of case definitions, training of health-care workers and deployment of supplies to high-risk areas (7 June 2026)."
   },
   {
     "source": [
@@ -1183,12 +1673,22 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Deployment of surveillance teams to the three health zones in outbreak (Bunia, Rwampara and Nyankunde) and briefing of surveillance teams on alerts, investigations, active case finding, and contact listing and follow-up; point-of-entry and control-point teams were briefed on the mapping of their sites. Terms of reference for briefing providers and community health workers in eight health zones were finalized and multidisciplinary teams were deployed to the health zones (25-26 May 2026), with multidisciplinary teams of service providers briefed before deployment to Mongbwalu, Aru, Rwampara, Bambu and Nyankunde health zones (26 May 2026). The surveillance pillar was reorganized and epidemiologists arriving from Kinshasa were integrated into sub-pillars and deployed to hotspot health zones (29-30 May 2026), and by 31 May 2026, 15 epidemiologists had been deployed across affected health zones in Ituri, North Kivu and South Kivu provinces to support alert investigation, case investigation and contact tracing."
+    "npi_description": "Deployment of surveillance teams to the three health zones in outbreak (Bunia, Rwampara and Nyankunde) and briefing of surveillance teams on alerts, investigations, active case finding, and contact listing and follow-up; point-of-entry and control-point teams were briefed on the mapping of their sites. Terms of reference for briefing providers and community health workers in eight health zones were finalized and multidisciplinary teams were deployed to the health zones (25-26 May 2026), with multidisciplinary teams of service providers briefed before deployment to Mongbwalu, Aru, Rwampara, Bambu and Nyankunde health zones (26 May 2026). The surveillance pillar was reorganized and epidemiologists arriving from Kinshasa were integrated into sub-pillars and deployed to hotspot health zones (29-30 May 2026), and by 31 May 2026, 15 epidemiologists had been deployed across affected health zones in Ituri, North Kivu and South Kivu provinces to support alert investigation, case investigation and contact tracing. Deployment of response teams was disrupted by insecurity: investigation teams were unable to deploy to the field on 31 May 2026 following attacks against response teams in Bunia health zone, and field deployment of response teams to Nizi and Bambu health zones was suspended because of insecurity (1-2 June 2026); the multidisciplinary rapid response team had still not been deployed to Mongbwalu, Aru and other high-risk health zones as of 2 June 2026."
   },
   {
     "source": [
@@ -1261,12 +1761,37 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Community sensitization sessions on Ebola prevention measures for defined population groups: 56 tuberculosis patients (7 women) in Mudzi-Maria health area and 26 community action cell members (12 women) in Kasegwa health area tasked with activating home visits in all avenues and villages (19 May); provincial government officials and staff during the morning parade, and 97 family caregivers, 9 hygienists, 11 workers, 92 teachers and 25 taxi drivers (20 May); 38 livestock keepers and cattle traders (16 women, 22 men) at the Bunia industrial abattoir and 25 people in Shari health area, Rwampara (21 May); 19 heads of service at Bunia airport (15 men, 4 women) on Ebola and prevention measures in public settings, and an educational talk with 30 women at an antenatal session in Bigo health area, Bunia (22 May). RCCE was scaled up, with over 122 000 people reached through church outreach, mass sensitization campaigns, interactive radio programmes and engagement of community leaders, U-Reporters and community health workers and volunteers (24 May 2026). Sensitization of specific population groups continued: Ebola prevention messages were delivered to 6 700 worshippers at Catholic and other Christian church services in Bunia and Mahagi (24 May); 216 transporters and moto-taxi drivers at several parking areas in Bunia health zone (25 May); nine religious leaders and 21 taxi drivers, and 478 people (323 women, 135 men) at Bunia central market, with communication materials deployed at Murongo national airport and Bunia central market (26-27 May); officers and soldiers of the 32nd Military Region at FARDC headquarters in Bunia on correct hand-washing, acceptance of safe and dignified burials and referral of symptomatic people to health centres, patients and their caregivers in Lopa health area (Nizi) and 24 pregnant women at antenatal consultations in Mangambo health area (Bambu) (29 May); and 250 Adventist church members during a Swahili-language service, 45 moto-taxi drivers at two transport hubs in Rwampara and 78 people (25 women, 53 men) in Bambili village (Badiya health area, Nyankunde) on correct hand-washing and acceptance of safe and dignified burials (30 May 2026). By 31 May 2026 more than 6 500 people had been reached with health promotion messaging through schools, churches, community volunteers, youth groups and community dialogues in the Bunia, Mongbwalu, Butembo, Katwa, Nyankunde, Bambu, Aru and Rwampara health zones."
+    "npi_description": "Community sensitization sessions on Ebola prevention measures for defined population groups: 56 tuberculosis patients (7 women) in Mudzi-Maria health area and 26 community action cell members (12 women) in Kasegwa health area tasked with activating home visits in all avenues and villages (19 May); provincial government officials and staff during the morning parade, and 97 family caregivers, 9 hygienists, 11 workers, 92 teachers and 25 taxi drivers (20 May); 38 livestock keepers and cattle traders (16 women, 22 men) at the Bunia industrial abattoir and 25 people in Shari health area, Rwampara (21 May); 19 heads of service at Bunia airport (15 men, 4 women) on Ebola and prevention measures in public settings, and an educational talk with 30 women at an antenatal session in Bigo health area, Bunia (22 May). RCCE was scaled up, with over 122 000 people reached through church outreach, mass sensitization campaigns, interactive radio programmes and engagement of community leaders, U-Reporters and community health workers and volunteers (24 May 2026). Sensitization of specific population groups continued: Ebola prevention messages were delivered to 6 700 worshippers at Catholic and other Christian church services in Bunia and Mahagi (24 May); 216 transporters and moto-taxi drivers at several parking areas in Bunia health zone (25 May); nine religious leaders and 21 taxi drivers, and 478 people (323 women, 135 men) at Bunia central market, with communication materials deployed at Murongo national airport and Bunia central market (26-27 May); officers and soldiers of the 32nd Military Region at FARDC headquarters in Bunia on correct hand-washing, acceptance of safe and dignified burials and referral of symptomatic people to health centres, patients and their caregivers in Lopa health area (Nizi) and 24 pregnant women at antenatal consultations in Mangambo health area (Bambu) (29 May); and 250 Adventist church members during a Swahili-language service, 45 moto-taxi drivers at two transport hubs in Rwampara and 78 people (25 women, 53 men) in Bambili village (Badiya health area, Nyankunde) on correct hand-washing and acceptance of safe and dignified burials (30 May 2026). By 31 May 2026 more than 6 500 people had been reached with health promotion messaging through schools, churches, community volunteers, youth groups and community dialogues in the Bunia, Mongbwalu, Butembo, Katwa, Nyankunde, Bambu, Aru and Rwampara health zones. Sensitization of specific population groups continued in Ituri: 190 community leaders (17 women) in Rwampara, an educational talk with 72 worshippers at Brahanam church in Nyankunde and 391 people (233 women) in Sota health area, alongside hand-washing sensitization in Bunia led by the Directors-General of INSP and WHO and an interactive broadcast on RTNC (31 May 2026); 50 war-displaced people at the Kigonze site in Bunia health zone sensitized on the importance of safe and dignified burial following a death, after which they requested a coffin (4 June); 42 women representatives of the three communes of the city of Bunia briefed on preventive measures for markets and homes with emphasis on correct hand washing and acceptance of safe and dignified burial, and seven mass sensitization sessions in seven affected health zones reaching 1 210 people (6 June); sensitization of the wives and children of military compartment heads on Bundibugyo virus disease (6 June); and ten mass sensitization sessions reaching 1 819 people in seven health zones on preventive measures, the importance of safe and dignified burial and community alert reporting (7 June 2026). By 7 June 2026, more than 379 650 people had been sensitized through community outreach activities in DRC, over 180 community and religious leaders and 54 local chiefs had been engaged through community dialogue sessions, media engagement continued through 36 radio stations across Ituri province and Goma, and sensitization sessions on barrier measures and patient admission procedures were conducted for health workers and caregivers at health facilities in Bunia."
   },
   {
     "source": [
@@ -1340,12 +1865,22 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-26",
         "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Ituri",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Dissemination of the Provincial Military Governor's message on compliance with Ebola control measures in Ituri Province through several communication channels including radio, schools and social media; dissemination continued on 20 May 2026. The Governor's communiqué set out preventive measures including safe and dignified burials, the prohibition of funeral wakes (veillées mortuaires) and the prohibition of transporting dead bodies; on 24 May 2026 the coordinator of the Ituri civil society Forces Vives recorded a voice message to popularize the communiqué through various communication channels."
+    "npi_description": "Dissemination of the Provincial Military Governor's message on compliance with Ebola control measures in Ituri Province through several communication channels including radio, schools and social media; dissemination continued on 20 May 2026. The Governor's communiqué set out preventive measures including safe and dignified burials, the prohibition of funeral wakes (veillées mortuaires) and the prohibition of transporting dead bodies; on 24 May 2026 the coordinator of the Ituri civil society Forces Vives recorded a voice message to popularize the communiqué through various communication channels. The military Governor of Ituri conducted broad public sensitization against the rumour that the coffins buried by response teams were empty (3 June 2026) and, during a Sunday visit to the Ebola treatment centre installed at CME Nyankunde, encouraged patients and their family members to accept isolation at the treatment centre when required (7 June 2026)."
   },
   {
     "source": [
@@ -1419,12 +1954,17 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Bunia health zone (Ituri)",
     "starting_date": "2026-05-19",
     "end_date": null,
-    "npi_description": "Door-to-door sensitization by Red Cross of the DRC volunteers in Bigo health area, reaching 4 680 people (768 men, 887 women, 1 637 girls and 1 389 boys). Door-to-door sensitization continued: about 1 735 people (294 men, 338 women, 691 girls, 519 boys) were reached on 24 May 2026 and 7 323 people (1 024 men, 1 286 women, 2 626 girls, 2 327 boys) during home visits in Bunia and Rwampara health zones on 27-28 May 2026."
+    "npi_description": "Door-to-door sensitization by Red Cross of the DRC volunteers in Bigo health area, reaching 4 680 people (768 men, 887 women, 1 637 girls and 1 389 boys). Door-to-door sensitization continued: about 1 735 people (294 men, 338 women, 691 girls, 519 boys) were reached on 24 May 2026 and 7 323 people (1 024 men, 1 286 women, 2 626 girls, 2 327 boys) during home visits in Bunia and Rwampara health zones on 27-28 May 2026. Home-visit sensitization continued, with 592 households visited and 3 738 people (1 450 men, 2 122 women, 65 boys and 101 girls) reached for behaviour change by 58 community relays deployed in the field (7 June 2026)."
   },
   {
     "source": [
@@ -1488,12 +2028,22 @@
         "source": "INSP",
         "date_report": "2026-05-22",
         "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
       }
     ],
     "location": "Bunia health zone (Ituri)",
     "starting_date": "2026-05-21",
     "end_date": null,
-    "npi_description": "Engagement of religious and municipal leaders in Bunia to support Ebola response communication: advocacy with the Bishop of the Diocese of Bunia (represented by the Vicar General) and with the mayors of the Shari, Nyakasanza and Mbunya communes; nine Church of Christ in Congo leaders sensitized on preventive measures and agreeing that the RCCE team deliver messages at Sunday services; two Islamic community leaders agreeing to RCCE messaging in five mosques (Ville, Cite, Yambi, Prison and Kanyasi) on Friday 22 May 2026; one Kimbanguist leader and the CHRISCO church accepting messaging during Sunday services."
+    "npi_description": "Engagement of religious and municipal leaders in Bunia to support Ebola response communication: advocacy with the Bishop of the Diocese of Bunia (represented by the Vicar General) and with the mayors of the Shari, Nyakasanza and Mbunya communes; nine Church of Christ in Congo leaders sensitized on preventive measures and agreeing that the RCCE team deliver messages at Sunday services; two Islamic community leaders agreeing to RCCE messaging in five mosques (Ville, Cite, Yambi, Prison and Kanyasi) on Friday 22 May 2026; one Kimbanguist leader and the CHRISCO church accepting messaging during Sunday services. A community dialogue was held with the leaders of the Nyakasanza quarter of Bunia (3 June 2026), and a community dialogue in Bunia health zone with 21 leaders of different religious denominations delivered educational messages on Bundibugyo virus disease prevention in church settings and in the community (4 June 2026)."
   },
   {
     "source": [
@@ -1547,12 +2097,17 @@
         "source": "AfroWHO",
         "date_report": "2026-05-24",
         "file_name": "2026-05-24_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Bunia health zone (Ituri)",
     "starting_date": "2026-05-24",
-    "end_date": null,
-    "npi_description": "Closure of Bunia airport, reported as an operational constraint affecting response scale-up; the report does not state the reason for, the authority behind, or the start date of the closure."
+    "end_date": "2026-06-02",
+    "npi_description": "Closure of Bunia airport, reported as an operational constraint affecting response scale-up; the report does not state the reason for, the authority behind, or the start date of the closure. The airport was reopened by the Ministry of Transport on 2 June 2026 following the period of brief closure, with strict passenger exit and entry screening measures instituted; the reopening significantly improved cargo throughput and field delivery timelines."
   },
   {
     "source": [
@@ -1568,12 +2123,17 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-24",
     "end_date": null,
-    "npi_description": "Strengthening of infection prevention and control measures in quarantine and treatment settings in Uganda, with IPC assessments conducted in four quarantine facilities to identify gaps and improve IPC measures and practices. IPC assessments were extended to 88 health facilities across 10 regions to identify and address gaps in health-care worker protection, PPE availability, training, screening, triage and isolation capacity, and WHO-supported IPC and health-worker risk assessment tools were validated and digitalized to strengthen real-time monitoring and targeted interventions (31 May 2026)."
+    "npi_description": "Strengthening of infection prevention and control measures in quarantine and treatment settings in Uganda, with IPC assessments conducted in four quarantine facilities to identify gaps and improve IPC measures and practices. IPC assessments were extended to 88 health facilities across 10 regions to identify and address gaps in health-care worker protection, PPE availability, training, screening, triage and isolation capacity, and WHO-supported IPC and health-worker risk assessment tools were validated and digitalized to strengthen real-time monitoring and targeted interventions (31 May 2026). IPC strengthening continued in Uganda with revision of Ebola IPC guidance, prepositioning of PPE and outbreak supplies and activation of 10 IPC rapid response teams; more than 3 500 health-care workers were reached through IPC training and mentorship activities, and over 375 high-risk health facilities and 20 isolation units were assessed to guide targeted IPC interventions, decontamination activities and supply distribution in affected districts (7 June 2026)."
   },
   {
     "source": [
@@ -1705,7 +2265,8 @@
   },
   {
     "source": [
-      "AfricaCDC"
+      "AfricaCDC",
+      "INSP"
     ],
     "report_history": [
       {
@@ -1717,12 +2278,27 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-26",
         "file_name": "2026-05-26_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "npi_description": "Training of health-care providers and community health workers on Bundibugyo virus disease surveillance and on safe and dignified burials in affected and high-risk health zones across the three affected provinces, including Ituri province."
+    "npi_description": "Training of health-care providers and community health workers on Bundibugyo virus disease surveillance and on safe and dignified burials in affected and high-risk health zones across the three affected provinces, including Ituri province. The first training session for 35 safe and dignified burial agents was held in Bunia and Rwampara health zones (3 June 2026), burial teams were briefed in Nizi health zone (6 June) and training of two local burial teams (24 providers) began in Nizi health zone (7 June 2026)."
   },
   {
     "source": [
@@ -1815,12 +2391,32 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
       }
     ],
     "location": "Bunia health zone (Ituri)",
     "starting_date": "2026-05-27",
     "end_date": null,
-    "npi_description": "Rumour and infodemic management around safe and dignified burials, decontamination and the fall in health facility attendance: 21 journalists from local Bunia media (radio, television and online outlets) committed to communicating only verified information, and 31 administrative and political authorities (the mayor and heads of services) of Shari commune (Bunia health zone) were engaged to prevent and manage the infodemic and community resistance (27 May 2026); the Deputy Incident Manager also gave interviews to 10 local media outlets on ongoing response operations with a focus on safe and dignified burials (28 May 2026)."
+    "npi_description": "Rumour and infodemic management around safe and dignified burials, decontamination and the fall in health facility attendance: 21 journalists from local Bunia media (radio, television and online outlets) committed to communicating only verified information, and 31 administrative and political authorities (the mayor and heads of services) of Shari commune (Bunia health zone) were engaged to prevent and manage the infodemic and community resistance (27 May 2026); the Deputy Incident Manager also gave interviews to 10 local media outlets on ongoing response operations with a focus on safe and dignified burials (28 May 2026). Rumour management continued: the Director-General of INSP held a press conference with 25 journalists (3 June 2026) and spoke to the local press on the positive management of rumours, adherence to safe and dignified burial, referral of people with disease signs to health facilities and the importance of Ebola treatment centres (4 June 2026). Rumours recorded in this period included claims that HGR Bunia was sending people to infect community toilets in order to spread Ebola, that patients admitted to treatment centres were injected with water so that they would die, that the coffins buried by response teams were empty, beliefs in traditional plant-based remedies, denial of the existence of the disease, fear among quarter chiefs of calling response teams, and fears that Ebola virus could be injected into children during concurrent polio vaccination campaigns."
   },
   {
     "source": [
@@ -1858,28 +2454,59 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-30",
         "file_name": "2026-05-30_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (DRC)",
     "starting_date": "2026-05-31",
     "end_date": null,
-    "npi_description": "Establishment of screening and triage points at health facilities in affected areas: 11 screening and triage points had been established as of 31 May 2026 as part of IPC strengthening; the absence of triage systems in health facilities in Ituri province was reported as a persistent gap on 29-30 May 2026."
+    "npi_description": "Establishment of screening and triage points at health facilities in affected areas: 11 screening and triage points had been established as of 31 May 2026 as part of IPC strengthening; the absence of triage systems in health facilities in Ituri province was reported as a persistent gap on 29-30 May 2026. Six health workers at CS Lembabo in Bunia were trained on triage and surveillance ring activities (1 June 2026), and screening, triage and temporary isolation capacities were reported as being established in affected areas as of 7 June 2026, while shortages of PPE persisted at some screening and triage sites."
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "INSP"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "North Kivu and South Kivu",
     "starting_date": "2026-05-31",
     "end_date": null,
-    "npi_description": "Expansion of isolation and treatment capacity outside Ituri: ALIMA operationalized a treatment centre in Goma, and MSF supported construction and operationalization of an 80-bed Ebola treatment centre in Goma and additional treatment centres in Bukavu and Lwiro, alongside isolation units in multiple health facilities."
+    "npi_description": "Expansion of isolation and treatment capacity outside Ituri: ALIMA operationalized a treatment centre in Goma, and MSF supported construction and operationalization of an 80-bed Ebola treatment centre in Goma and additional treatment centres in Bukavu and Lwiro, alongside isolation units in multiple health facilities. Rehabilitation works on the Ebola treatment centre at HGR Katwa in North Kivu continued to be monitored (6-7 June 2026) and training of 45 health providers for the Katwa treatment centre was completed (7 June 2026); six further facilities were planned across DRC to add 157 beds, including in Katwa health zone (7 June 2026). One confirmed case absconded from the Lwiro treatment centre in South Kivu (3 June 2026)."
   },
   {
     "source": [
@@ -1941,7 +2568,8 @@
   },
   {
     "source": [
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -1958,12 +2586,22 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-27",
         "file_name": "2026-05-27_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-25",
     "end_date": null,
-    "npi_description": "Enhanced mortality surveillance and reporting, including swabbing of non-trauma deaths, particularly in high-risk border districts and the Kampala Metropolitan Area; 184 non-trauma deaths had been recorded and 40 samples collected as of 27-29 May 2026."
+    "npi_description": "Enhanced mortality surveillance and reporting, including swabbing of non-trauma deaths, particularly in high-risk border districts and the Kampala Metropolitan Area; 184 non-trauma deaths had been recorded and 40 samples collected as of 27-29 May 2026. Mortality surveillance and death investigations continued across multiple districts to identify potential Ebola-related deaths and support safe and dignified burials, with 456 non-trauma deaths reported cumulatively and 212 samples collected for testing as of 7 June 2026."
   },
   {
     "source": [
@@ -2057,7 +2695,8 @@
   },
   {
     "source": [
-      "AfricaCDC"
+      "AfricaCDC",
+      "AfroWHO"
     ],
     "report_history": [
       {
@@ -2074,12 +2713,22 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-29",
         "file_name": "2026-05-29_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-27",
     "end_date": null,
-    "npi_description": "Alert management and community-based surveillance in Uganda: 10 alerts managed within 24 hours, with two alerts evacuated and samples collected from eight alerts, and community-based surveillance conducted with 10 alerts detected, five community referrals made and 46 door-to-door visits carried out."
+    "npi_description": "Alert management and community-based surveillance in Uganda: 10 alerts managed within 24 hours, with two alerts evacuated and samples collected from eight alerts, and community-based surveillance conducted with 10 alerts detected, five community referrals made and 46 door-to-door visits carried out. Community-based surveillance continued through engagement with community health workers, local leaders and community networks, and alert management remained active, with 604 alerts reported cumulatively as of 7 June 2026, of which 594 had been verified."
   },
   {
     "source": [
@@ -2120,19 +2769,25 @@
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
       }
     ],
     "location": "national (Uganda)",
     "starting_date": "2026-05-31",
     "end_date": null,
-    "npi_description": "Implementation of an IPC ring approach around high-risk health facilities and affected households, with decontamination conducted in all identified high-risk health-care facilities and households linked to confirmed cases."
+    "npi_description": "Implementation of an IPC ring approach around high-risk health facilities and affected households, with decontamination conducted in all identified high-risk health-care facilities and households linked to confirmed cases. Following confirmation of case 10, decontamination activities were conducted in affected households, health facilities and community settings, and the identification and assessment of additional health facilities visited by confirmed cases continued; several decontamination teams reported stockouts of decontamination supplies and PPE (2 June 2026)."
   },
   {
     "source": [
@@ -2169,12 +2824,22 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
       }
     ],
     "location": null,
     "starting_date": "2026-05-25",
     "end_date": null,
-    "npi_description": "International travel restrictions maintained by other countries for travellers who had been in DRC, Uganda or South Sudan within the previous 21 to 30 days: the United States of America, Bahrain, Jordan, Rwanda and Uganda (reported as unchanged from 25 May 2026), with Canada included in the list from 28 May 2026."
+    "npi_description": "International travel restrictions maintained by other countries for travellers who had been in DRC, Uganda or South Sudan within the previous 21 to 30 days: the United States of America, Bahrain, Jordan, Rwanda and Uganda (reported as unchanged from 25 May 2026), with Canada included in the list from 28 May 2026. These restrictions were reported as unchanged on 1 and 2 June 2026."
   },
   {
     "source": [
@@ -2217,11 +2882,304 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": null,
     "starting_date": "2026-05-31",
     "end_date": null,
-    "npi_description": "WHO mass gathering guidance provided to countries, with mass gathering risk assessment capacity being built: postponement of mass gatherings is advised in areas with documented detection of the virus until transmission is interrupted, while a risk-based approach applies to events elsewhere; event-specific risk assessment using the WHO all-hazards mass gathering tool is recommended, complemented by referral pathways and RT-PCR capacity established before events so that suspected cases can be isolated pending laboratory confirmation, and by primary symptom screening, hand hygiene and Bundibugyo virus disease risk messaging at events, event-based surveillance, cross-border contact tracing and post-event surveillance for at least 21 days."
+    "npi_description": "WHO mass gathering guidance provided to countries, with mass gathering risk assessment capacity being built: postponement of mass gatherings is advised in areas with documented detection of the virus until transmission is interrupted, while a risk-based approach applies to events elsewhere; event-specific risk assessment using the WHO all-hazards mass gathering tool is recommended, complemented by referral pathways and RT-PCR capacity established before events so that suspected cases can be isolated pending laboratory confirmation, and by primary symptom screening, hand hygiene and Bundibugyo virus disease risk messaging at events, event-based surveillance, cross-border contact tracing and post-event surveillance for at least 21 days. The guidance was restated on 7 June 2026, adding that symptom-based screening should be combined with review of travel history within the previous 21 days and that event organizers should distribute information to all attendees before and during events, covering Bundibugyo virus disease symptoms, what to do if feeling unwell and the health services available."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      }
+    ],
+    "location": "Ituri",
+    "starting_date": "2026-05-31",
+    "end_date": null,
+    "npi_description": "Implementation of an infection prevention and control 'ring' approach around confirmed cases and affected health facilities in Ituri: a ring drawn around CME Nyankunde in Rwampara health zone identified three health facilities, nine schools, nine churches and 1 496 households (31 May 2026); six health workers at CS Lembabo in Bunia were trained on triage and surveillance ring activities (1 June 2026); and three rings were opened around confirmed cases in the Aero and Rwambuzi health areas and one health facility in Bunia health zone, with churches, schools, households and health facilities identified, while 30 ring households were identified in Aru health zone (7 June 2026)."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Safe and dignified burials in North Kivu and South Kivu provinces: six safe and dignified burials were conducted on 4 June 2026 (three in Katwa and three in Beni health zones, North Kivu); a body was secured in the intensive care unit of HGR FOMULAC Katana in South Kivu (7 June 2026); and 208 people from six health areas of Katana and Miti-Murhesa health zones were briefed on decontamination, safe and dignified burial and compliance with barrier measures (7 June 2026). Burial teams faced violent community resistance: on 2 June 2026 a Red Cross safe and dignified burial team was attacked by the population at Katana in South Kivu, the coffin was abandoned and the body was handled by the community, creating a major risk of new transmission chains, and WHO reported a further attack on a safe and dignified burial team at Katana on 4 June 2026 that forced responders to abandon a body before safe burial procedures could be completed."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Monitoring and follow-up of travellers placed in quarantine in North Kivu province, reported as ongoing on 2 and 3 June 2026."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Training and briefing of health-care providers and community actors on infection prevention and control in North Kivu and South Kivu: 40 providers trained at HGR Virunga and 126 staff briefed at Heal Africa in North Kivu (2 June 2026); five providers at CM La Grâce and 44 providers at Karisimbi in North Kivu, and 80 people (56 community relays and 24 U-Report members) in South Kivu, briefed on standard precautions and PPE donning and doffing (3 June); 56 providers briefed on standard precautions in Katwa health zone and 25 providers (head nurses and doctors) in South Kivu on community and clinical IPC (4 June); a health-worker risk assessment at CH Saint Joseph in Rughenda health area, North Kivu (6 June); and mentoring of four people in South Kivu on the preparation of 0.05% and 0.5% chlorinated solutions, together with completion of training for 45 health providers of the Katwa Ebola treatment centre (7 June 2026). A critical stockout of IPC inputs was reported in North Kivu."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Infection prevention and control assessments of health facilities in North Kivu and South Kivu using the IPC scorecard tool to measure compliance and identify gaps: an average IPC score of 40% was reported in North Kivu on 2 June 2026, 22.9% on 3 and 4 June and 36.9% on 6 June (Clinique La vie des Hommes 27.5%, Dispensaire Nya Kalunga Makuha 22.5%, CS Vuhika 51.1% and CS Masuli 46.5%); in South Kivu, assessment of 35 facilities across eight health zones began on 2 June 2026 (19 of 35 completed by 3 June), with reported scores including CH Kachucha 44%, CH Kavumu 56%, CH Chaoboka 38% and CH Lwiro Centre 43%, and improvement plans were developed for the assessed facilities."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Mass and door-to-door community sensitization on Bundibugyo virus disease prevention in North Kivu and South Kivu: 22 580 people sensitized in North Kivu (2 June 2026); 19 832 people in North Kivu, including 17 357 reached during door-to-door visits to 7 352 of 18 584 targeted households (40%), with 241 Red Cross volunteers and 18 local radio stations engaged and home visits to 448 households in Butembo reaching 1 335 people, plus a community dialogue with 36 participants at Kahungu in South Kivu (3 June); 16 132 people sensitized during door-to-door visits in three North Kivu health zones, with 9 260 households visited by 917 of 1 923 planned community relays and 18 local radio stations engaged producing and broadcasting three formats (4 June); and seven educational talks reaching 361 people (members of mutual and youth associations, motorcyclists and prayer groups) and 2 454 people sensitized during home visits in North Kivu, alongside mass sensitization of 78 people at Katana market and an educational talk with 19 moto-taxi drivers at Kavumu centre in South Kivu (6 June 2026). Large numbers of cases of community reluctance were recorded in North Kivu (511 on 2 June and 699 on 3 June 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "School-based risk communication sessions on Ebola prevention measures and disease signs in North Kivu and South Kivu: 399 schoolchildren sensitized in Miti-Murhesa and Ibanda health zones of South Kivu (2 June 2026); 1 648 pupils and 60 teachers in North Kivu and 714 schoolchildren (339 girls) and 18 teachers in South Kivu (3 June); and 2 268 pupils and 93 teachers in North Kivu plus 382 pupils (164 girls) at Kahaya primary school in Kavumu health area, Miti-Murhesa health zone (4 June 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      }
+    ],
+    "location": "North Kivu and South Kivu",
+    "starting_date": "2026-06-02",
+    "end_date": null,
+    "npi_description": "Briefing and engagement of community relays (RECOs), community action cell (CAC) and CODESA members, community leaders and religious leaders on Bundibugyo virus disease prevention, community-based surveillance, alert reporting and community feedback in North Kivu and South Kivu: 40 community relays briefed at Kavumu in South Kivu (2 June 2026); advocacy with 17 religious leaders in Katana health zone, briefing of 80 community relays and CAC members in the Lwiro, Buhandahanda and Kavumu health areas of South Kivu and briefing of 130 religious leaders in North Kivu on prevention and community engagement (4 June); briefing of 19 community leaders and CODESA members of Kirima health area on community-based surveillance and adoption of preventive measures, briefing of health-zone management committee members on risk communication and harmonization of the community relay briefing module (6 June); and 255 community actors in and around Goma (including religious leaders, traditional practitioners, soldiers, health providers, motorcyclists, municipal agents, community relays and church leaders) trained on risk communication, community engagement, community surveillance and rumour management, 45 grassroots leaders in Mondo health area (Katwa) and 78 community leaders briefed on risk communication and community alert reporting, advocacy with 40 health-area leaders in Katana and Miti-Murhesa health zones, and support to the briefing of 150 community relays on the Ebola package, communication techniques and risk-communication interventions around cases in Miti-Murhesa and Katana health zones (7 June 2026)."
+  },
+  {
+    "source": [
+      "AfricaCDC"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      }
+    ],
+    "location": "Rwampara health zone (Ituri)",
+    "starting_date": "2026-06-01",
+    "end_date": null,
+    "npi_description": "Four health facilities in Rwampara health zone were temporarily closed and were decontaminated, together with the maternity ward of Clinique Elikya Mère-Enfant (reported for 1 June 2026)."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      }
+    ],
+    "location": "Mahagi (Ituri)",
+    "starting_date": "2026-06-06",
+    "end_date": null,
+    "npi_description": "Closure of the Mahagi-Port point of entry in Ituri province, reported under point-of-entry and point-of-control activities for 6 June 2026."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      }
+    ],
+    "location": "Katana (South Kivu)",
+    "starting_date": "2026-06-03",
+    "end_date": null,
+    "npi_description": "Seventeen high-risk contacts were placed in isolation at HGR FOMULAC Katana in South Kivu (3 June 2026)."
   }
 ]
