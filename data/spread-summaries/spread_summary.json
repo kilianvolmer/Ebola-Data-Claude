@@ -125,6 +125,51 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "DRC",
@@ -132,10 +177,10 @@
     "country": "DRC",
     "province": null,
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-05-30",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Country-level record for the Democratic Republic of the Congo, the origin country of its 17th Ebola outbreak (Bundibugyo virus). Clustered deaths of unknown cause were reported in Mongbwalu Health Zone, Ituri Province, between 1 April and 13 May 2026 (health signal 5 May, official notification 8 May 2026). On 14 May 2026, 8 of 13 samples analysed at INRB Kinshasa tested positive for non-Zaire Ebola virus; sequencing on 15 May 2026 identified the Bundibugyo strain and the Minister of Public Health, Hygiene and Social Welfare officially declared the outbreak the same day, initially affecting the Bunia, Rwampara and Mongbwalu health zones of Ituri. The outbreak then extended to North Kivu (confirmed cases reported in the data covering 18 May 2026) and to South Kivu (Miti-Murhesa, first confirmed case 21 May 2026), reaching 13 affected health zones in three provinces by 24 May 2026 (105 confirmed cases, 10 deaths among confirmed cases). Between 24 and 30 May 2026 it expanded further: Oicha and Kalunguta (North Kivu) reported cases for the first time on 24 May 2026, Damas (Ituri) on 28 May, Kyondo (North Kivu) was added to the affected list on 28 May, and six more Ituri health zones (Aungba, Bambu, Gety, Komanda, Lita, Mangala) plus Beni (North Kivu) on 29 May 2026. INSP reported 121 cumulative confirmed cases on 26 May, 125 on 27 May, 210 on 28 May (84 new confirmations that day), 263 on 29 May (54 new) and 282 on 30 May 2026 (19 new, and no newly affected province that day) with 42 deaths among confirmed cases, distributed as Ituri 264, North Kivu 15 and South Kivu 3 across 22 affected health zones nationally (Ituri 14/36, North Kivu 7/35, South Kivu 1/34); much of the sharp increase was attributed to clearance of a backlog of laboratory results. Africa CDC reported 291 confirmed cases continentally (DRC 282, Uganda 9) as of 31 May 2026. WHO reported 321 laboratory-confirmed cases with 48 confirmed deaths in the DRC as of 31 May 2026, the outbreak having expanded from 13 to 23 affected health zones across Ituri (15), North Kivu (seven) and South Kivu (one), with transmission described as sustained and intensifying and with continuing risk of national and regional spread, including cross-border spread to Uganda."
+    "spread_description": "Country-level record for the Democratic Republic of the Congo, the origin country of its 17th Ebola outbreak (Bundibugyo virus). Clustered deaths of unknown cause were reported in Mongbwalu Health Zone, Ituri Province, between 1 April and 13 May 2026 (health signal 5 May, official notification 8 May 2026). On 14 May 2026, 8 of 13 samples analysed at INRB Kinshasa tested positive for non-Zaire Ebola virus; sequencing on 15 May 2026 identified the Bundibugyo strain and the Minister of Public Health, Hygiene and Social Welfare officially declared the outbreak the same day, initially affecting the Bunia, Rwampara and Mongbwalu health zones of Ituri. The outbreak then extended to North Kivu (confirmed cases reported in the data covering 18 May 2026) and to South Kivu (Miti-Murhesa, first confirmed case 21 May 2026), reaching 13 affected health zones in three provinces by 24 May 2026 (105 confirmed cases, 10 deaths among confirmed cases). Between 24 and 30 May 2026 it expanded further: Oicha and Kalunguta (North Kivu) reported cases for the first time on 24 May 2026, Damas (Ituri) on 28 May, Kyondo (North Kivu) was added to the affected list on 28 May, and six more Ituri health zones (Aungba, Bambu, Gety, Komanda, Lita, Mangala) plus Beni (North Kivu) on 29 May 2026. INSP reported 121 cumulative confirmed cases on 26 May, 125 on 27 May, 210 on 28 May (84 new confirmations that day), 263 on 29 May (54 new) and 282 on 30 May 2026 (19 new, and no newly affected province that day) with 42 deaths among confirmed cases, distributed as Ituri 264, North Kivu 15 and South Kivu 3 across 22 affected health zones nationally (Ituri 14/36, North Kivu 7/35, South Kivu 1/34); much of the sharp increase was attributed to clearance of a backlog of laboratory results. Africa CDC reported 291 confirmed cases continentally (DRC 282, Uganda 9) as of 31 May 2026. WHO reported 321 laboratory-confirmed cases with 48 confirmed deaths in the DRC as of 31 May 2026, the outbreak having expanded from 13 to 23 affected health zones across Ituri (15), North Kivu (seven) and South Kivu (one), with transmission described as sustained and intensifying and with continuing risk of national and regional spread, including cross-border spread to Uganda. INSP's SitRep 017 (data as of 31 May 2026) reported 321 cumulative confirmed cases and 48 deaths among confirmed cases across 23 health zones of the three provinces (Ituri 299, North Kivu 19, South Kivu 3), with 12 new confirmations on 31 May 2026 and Logo (Ituri) newly affected. Africa CDC reported 332 confirmed cases continentally on 1 June 2026 (DRC 321, Uganda 11) and 359 on 2 June 2026 (DRC 344, Uganda 15), noting that Mambasa Health Zone in Ituri Province reported cases for the first time. INSP then reported 363 cumulative confirmed cases nationally on 2 June 2026 (19 new, Rimba newly affected, 25 affected health zones), 381 on 3 June (18 new), 452 on 4 June (71 new including 21 deaths, spread over 12 health zones - 10 in Ituri and two in North Kivu), 515 on 6 June (27 new, no newly affected health zone) and 550 on 7 June 2026 (35 new, no newly affected health zone), with 101 deaths among confirmed cases. WHO reported the same cumulative total of 550 laboratory-confirmed cases including 101 confirmed deaths (CFR 18.4%) as of 7 June 2026 across the three affected provinces, 229 new confirmed cases and 53 new confirmed deaths having been reported since 31 May 2026, and stated that the number of affected health zones had risen to 25 (17 of 36 in Ituri, seven of 34 in North Kivu and one of 34 in South Kivu), with Mambasa and Rimba in Ituri the latest to be affected; intense community transmission and increasing geographic spread continued, particularly along the Ituri-North Kivu corridor, while the last confirmed case in South Kivu dated back to 26 May 2026."
   },
   {
     "source": [
@@ -263,6 +308,51 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Ituri",
@@ -270,10 +360,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-05-30",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Province in north-eastern DRC and the epicentre of the outbreak; it shares a long border with Uganda and South Sudan and hosts more than a million internally displaced people. The index cluster occurred in Mongbwalu Health Zone (Djugu territory), described as the starting point of the epidemic. The first laboratory confirmations were reported on 14 May 2026 and the outbreak was declared on 15 May 2026 for the Mongbwalu, Rwampara and Bunia health zones. The province progressively reported further affected health zones: Nyankunde (18 May), Bambu (20 May), Nizi and Kilo (21 May), Aru (22 May), Damas (explicitly reported as a newly affected zone on 28 May 2026, bringing Ituri to 8/36) and six more on 29 May 2026 (Aungba, Bambu, Gety, Komanda, Lita and Mangala), bringing Ituri to 14 of 36 affected health zones. No new confirmed case was notified in Ituri on 24 May 2026 (94 cumulative confirmed cases) or on 27 May 2026; the province recorded 110 cumulative confirmed cases on 26-27 May, 245 on 29 May 2026 (52 of that day's 54 new confirmations) and 264 on 30 May 2026, all 19 of that day's new confirmations being in Ituri. INSP's report for 30 May 2026 stated that positive results announced that day came from the Nyankunde, Rwampara, Mongbwalu, Boga, Lita and Bunia health zones (Boga is not included in the province's own list of 14 affected health zones). WHO reported that Ituri accounted for 299 of 321 confirmed cases (93.1%) as of 31 May 2026 and that 15 of the 36 health zones were affected, adding Logo to the newly affected health zones; Bunia, Rwampara, Mongbwalu and Nyankunde were the most affected, and mining-linked mobility corridors, notably Mongbwalu-Bunia, remained the highest-priority transmission zones."
+    "spread_description": "Province in north-eastern DRC and the epicentre of the outbreak; it shares a long border with Uganda and South Sudan and hosts more than a million internally displaced people. The index cluster occurred in Mongbwalu Health Zone (Djugu territory), described as the starting point of the epidemic. The first laboratory confirmations were reported on 14 May 2026 and the outbreak was declared on 15 May 2026 for the Mongbwalu, Rwampara and Bunia health zones. The province progressively reported further affected health zones: Nyankunde (18 May), Bambu (20 May), Nizi and Kilo (21 May), Aru (22 May), Damas (explicitly reported as a newly affected zone on 28 May 2026, bringing Ituri to 8/36) and six more on 29 May 2026 (Aungba, Bambu, Gety, Komanda, Lita and Mangala), bringing Ituri to 14 of 36 affected health zones. No new confirmed case was notified in Ituri on 24 May 2026 (94 cumulative confirmed cases) or on 27 May 2026; the province recorded 110 cumulative confirmed cases on 26-27 May, 245 on 29 May 2026 (52 of that day's 54 new confirmations) and 264 on 30 May 2026, all 19 of that day's new confirmations being in Ituri. INSP's report for 30 May 2026 stated that positive results announced that day came from the Nyankunde, Rwampara, Mongbwalu, Boga, Lita and Bunia health zones (Boga is not included in the province's own list of 14 affected health zones). WHO reported that Ituri accounted for 299 of 321 confirmed cases (93.1%) as of 31 May 2026 and that 15 of the 36 health zones were affected, adding Logo to the newly affected health zones; Bunia, Rwampara, Mongbwalu and Nyankunde were the most affected, and mining-linked mobility corridors, notably Mongbwalu-Bunia, remained the highest-priority transmission zones. INSP reported Ituri with 299 cumulative confirmed cases and 46 deaths in 15 of 36 health zones on 31 May 2026, the 12 new confirmations of that day being in Rwampara (5), Bunia (4), Nyankunde (1), Nizi (1) and the newly affected Logo (1). Africa CDC reported 15 of 36 health zones affected on 1 June 2026 and, on 2 June 2026, 16 of 36 after Mambasa reported cases for the first time (322 cumulative confirmed cases and 46 deaths, with 23 new confirmations attributed to Mongbwalu (11), Bunia (6), Rwampara (3), Mambasa (2) and Komanda (1)). INSP then reported 341 confirmed cases in 17 of 36 health zones on 2 June 2026 (19 new in Rwampara, Bunia, Nyankunde, the newly affected Rimba and Damas), 359 on 3 June (18 new in Bunia, Rwampara, Damas and Lita), 424 with 66 deaths on 4 June (65 new spread over 10 health zones), 487 with 74 deaths on 6 June (27 new in Mongbwalu, Rwampara and Bunia, no newly affected zone) and 518 with 80 deaths on 7 June 2026 (31 new in Rwampara, Bunia, Mongbwalu and Nyankunde, no newly affected zone); 94 confirmed cases remained unassigned to a health zone. WHO reported Ituri accounting for 518 of the 550 confirmed cases (94.2%) and 80 confirmed deaths as of 7 June 2026, with 17 of 36 health zones affected, the most affected being Bunia (152 cases, 15 deaths), Rwampara (111 cases, 20 deaths), Mongbwalu (98 cases, 29 deaths) and Nyankunde (26 cases, one death), which together accounted for 70.4% of all cases in the country."
   },
   {
     "source": [
@@ -371,6 +461,41 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Mongbwalu",
@@ -378,10 +503,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC (Djugu territory, about 70-90 km from Bunia) and the starting point of the outbreak; it contains several mining sites that attract people from other territories and provinces and has frequent population movement towards Uganda. Clustered unexplained deaths were reported there between 1 April and 13 May 2026 (about 50 deaths circulating on social media on 5 May, official notification 8 May 2026), with the focus in Quartier Shun (Sun 1), avenues Alimasi 1 and 2, and 100 deaths including 4 health workers. The first laboratory confirmations of the outbreak, on 14 May 2026, came from cases originating in Mongbwalu, Rwampara and Bunia, and Mongbwalu was one of the three health zones named in the 15 May 2026 declaration; 57 probable cases were recorded there as of 15 May 2026. New confirmed cases were reported on 18 May (1), 19 May (12), 21 May (1), 22 May (2) and 23 May 2026 (9), reaching 19 cumulative confirmed cases with 339 suspected cases and 88 suspected deaths as of 24 May 2026 (364 suspected cases as of 25 May). The cumulative total rose to 20 confirmed cases by 27 May 2026 and to 47 by 29 May 2026, including 8 new confirmations attributed to the zone on 29 May 2026 (10 confirmed deaths). INSP's report for 30 May 2026 listed Mongbwalu among the health zones from which positive results were announced that day. WHO continued to describe Mongbwalu as one of the most affected health zones of Ituri and, with Bunia, as part of the highest-priority mining-linked transmission corridor as of 31 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC (Djugu territory, about 70-90 km from Bunia) and the starting point of the outbreak; it contains several mining sites that attract people from other territories and provinces and has frequent population movement towards Uganda. Clustered unexplained deaths were reported there between 1 April and 13 May 2026 (about 50 deaths circulating on social media on 5 May, official notification 8 May 2026), with the focus in Quartier Shun (Sun 1), avenues Alimasi 1 and 2, and 100 deaths including 4 health workers. The first laboratory confirmations of the outbreak, on 14 May 2026, came from cases originating in Mongbwalu, Rwampara and Bunia, and Mongbwalu was one of the three health zones named in the 15 May 2026 declaration; 57 probable cases were recorded there as of 15 May 2026. New confirmed cases were reported on 18 May (1), 19 May (12), 21 May (1), 22 May (2) and 23 May 2026 (9), reaching 19 cumulative confirmed cases with 339 suspected cases and 88 suspected deaths as of 24 May 2026 (364 suspected cases as of 25 May). The cumulative total rose to 20 confirmed cases by 27 May 2026 and to 47 by 29 May 2026, including 8 new confirmations attributed to the zone on 29 May 2026 (10 confirmed deaths). INSP's report for 30 May 2026 listed Mongbwalu among the health zones from which positive results were announced that day. WHO continued to describe Mongbwalu as one of the most affected health zones of Ituri and, with Bunia, as part of the highest-priority mining-linked transmission corridor as of 31 May 2026. Africa CDC attributed 11 of the 23 new confirmations reported in its issue of 2 June 2026 (data as of 1 June 2026) to Mongbwalu. INSP recorded 47 cumulative confirmed cases with 10 confirmed deaths through 3 June 2026, 64 with 21 deaths on 4 June, 92 with 25 deaths on 6 June 2026 (18 of that day's 27 new confirmations, the largest daily number for any health zone) and 98 with 29 deaths on 7 June 2026 (6 new confirmations). WHO listed Mongbwalu as the third most affected health zone of Ituri (98 cases, 29 deaths) as of 7 June 2026 and noted that recurrent insecurity and armed group activity in and around Mongbwalu were disrupting surveillance, patient referral and safe burial activities."
   },
   {
     "source": [
@@ -474,6 +599,46 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Rwampara",
@@ -481,10 +646,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": "Transfer/referral of patients from Mongbwalu Health Zone: suspected viral haemorrhagic fever deaths occurred among patients hospitalised at the Centre Medical Evangelique of Rwampara who had come from Mongbwalu, and most of the people sampled in Rwampara originated from Mongbwalu.",
-    "spread_description": "Health zone in Ituri Province, DRC, affected from the beginning of the outbreak and named in the 15 May 2026 declaration. Rwampara reported suspected viral haemorrhagic fever deaths among patients hospitalised at the Centre Medical Evangelique who had come from Mongbwalu Health Zone; 20 samples were collected there during the 12 May 2026 investigation, mostly from people originating in Mongbwalu, and the first laboratory confirmations were reported on 14 May 2026. Thirteen of the 20 Rwampara samples were positive in the situation reported for 15-17 May 2026, and 27 probable cases were recorded as of 15 May 2026. New confirmed cases followed on 18 May (6), 19 May (4), 20 May (3) and 21 May 2026 (7), giving 32 cumulative confirmed cases with 228 suspected cases and 69 suspected deaths as of 24 May 2026. The cumulative total rose to 33 confirmed cases by 27 May 2026 and to 65 by 29 May 2026, including 12 new confirmations attributed to the zone on 29 May 2026 (13 confirmed deaths); the outbreak's first recovered patient was recorded at the Rwampara Ebola treatment centre on 27 May 2026. INSP's report for 30 May 2026 listed Rwampara among the health zones from which positive results were announced. WHO listed Rwampara among the most affected health zones of Ituri as of 31 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC, affected from the beginning of the outbreak and named in the 15 May 2026 declaration. Rwampara reported suspected viral haemorrhagic fever deaths among patients hospitalised at the Centre Medical Evangelique who had come from Mongbwalu Health Zone; 20 samples were collected there during the 12 May 2026 investigation, mostly from people originating in Mongbwalu, and the first laboratory confirmations were reported on 14 May 2026. Thirteen of the 20 Rwampara samples were positive in the situation reported for 15-17 May 2026, and 27 probable cases were recorded as of 15 May 2026. New confirmed cases followed on 18 May (6), 19 May (4), 20 May (3) and 21 May 2026 (7), giving 32 cumulative confirmed cases with 228 suspected cases and 69 suspected deaths as of 24 May 2026. The cumulative total rose to 33 confirmed cases by 27 May 2026 and to 65 by 29 May 2026, including 12 new confirmations attributed to the zone on 29 May 2026 (13 confirmed deaths); the outbreak's first recovered patient was recorded at the Rwampara Ebola treatment centre on 27 May 2026. INSP's report for 30 May 2026 listed Rwampara among the health zones from which positive results were announced. WHO listed Rwampara among the most affected health zones of Ituri as of 31 May 2026. Rwampara recorded 5 of the 12 new confirmations of 31 May 2026, 3 of the 23 attributed by Africa CDC to 1 June 2026, 7 of the 19 of 2 June, 4 of the 18 of 3 June, 5 of the 27 of 6 June and 13 of the 35 of 7 June 2026; its cumulative total rose from 65 confirmed cases (data as of 1 June 2026) to 72 on 2 June, 76 on 3 June, 86 on 4 June, 98 on 6 June and 111 confirmed cases with 20 confirmed deaths on 7 June 2026, when WHO listed it as the second most affected health zone of Ituri."
   },
   {
     "source": [
@@ -582,6 +747,46 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Bunia",
@@ -589,10 +794,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-14",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": "Linked to the Mongbwalu transmission chain: of 15 deaths in a single family from the Mongbwalu health area following a family gathering, 5 occurred in Bunia. Bunia is also the provincial capital and a commercial and transport hub with substantial population mobility and cross-border movement.",
-    "spread_description": "Health zone containing the capital of Ituri Province, DRC, and a commercial and transport hub facilitating substantial population mobility and cross-border movement. Bunia was one of the three health zones named in the 15 May 2026 outbreak declaration, the first laboratory confirmations of 14 May 2026 having come from cases originating in Mongbwalu, Rwampara and Bunia. INSP reported that among 15 deaths in a single family from the Mongbwalu health area following a family gathering, 5 occurred in Bunia, and recorded 3 probable cases in Bunia as of 15 May 2026. New confirmed cases were reported on 18 May (8), 20 May (5), 21 May (6) and 22 May 2026 (1), giving 24 cumulative confirmed cases with 249 suspected cases and 48 suspected deaths as of 24 May 2026. The cumulative total rose to 37 confirmed cases by 27 May 2026 and to 80 by 29 May 2026: 5 of the 84 new confirmations of 28 May 2026 were people deprived of liberty (detainees) in Bunia Health Zone, and 21 of the 54 new confirmations of 29 May 2026 were attributed to Bunia (8 confirmed deaths). INSP's report for 30 May 2026 listed Bunia among the health zones from which positive results were announced, and Africa CDC reported the recovery of four health workers in Bunia on 31 May 2026. WHO listed Bunia among the most affected health zones of Ituri as of 31 May 2026 and, with Mongbwalu, as part of the highest-priority mining-linked transmission corridor."
+    "spread_description": "Health zone containing the capital of Ituri Province, DRC, and a commercial and transport hub facilitating substantial population mobility and cross-border movement. Bunia was one of the three health zones named in the 15 May 2026 outbreak declaration, the first laboratory confirmations of 14 May 2026 having come from cases originating in Mongbwalu, Rwampara and Bunia. INSP reported that among 15 deaths in a single family from the Mongbwalu health area following a family gathering, 5 occurred in Bunia, and recorded 3 probable cases in Bunia as of 15 May 2026. New confirmed cases were reported on 18 May (8), 20 May (5), 21 May (6) and 22 May 2026 (1), giving 24 cumulative confirmed cases with 249 suspected cases and 48 suspected deaths as of 24 May 2026. The cumulative total rose to 37 confirmed cases by 27 May 2026 and to 80 by 29 May 2026: 5 of the 84 new confirmations of 28 May 2026 were people deprived of liberty (detainees) in Bunia Health Zone, and 21 of the 54 new confirmations of 29 May 2026 were attributed to Bunia (8 confirmed deaths). INSP's report for 30 May 2026 listed Bunia among the health zones from which positive results were announced, and Africa CDC reported the recovery of four health workers in Bunia on 31 May 2026. WHO listed Bunia among the most affected health zones of Ituri as of 31 May 2026 and, with Mongbwalu, as part of the highest-priority mining-linked transmission corridor. Bunia recorded 4 of the 12 new confirmations of 31 May 2026, 6 of the 23 attributed by Africa CDC to 1 June 2026, 5 of the 19 of 2 June, 12 of the 18 of 3 June, 4 of the 27 of 6 June and 10 of the 35 of 7 June 2026; its cumulative total rose from 80 confirmed cases (data as of 1 June 2026) to 85 on 2 June, 97 on 3 June, 123 on 4 June, 142 on 6 June and 152 confirmed cases with 15 confirmed deaths on 7 June 2026, making Bunia the most affected health zone of the outbreak in WHO's report as of 7 June 2026."
   },
   {
     "source": [
@@ -649,6 +854,21 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Uganda",
@@ -656,10 +876,10 @@
     "country": "Uganda",
     "province": null,
     "first_case_date": "2026-05-15",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-02",
     "status": "active",
     "spread_pathway": "Cross-border importation from DRC through travel of infected people for health care, followed by secondary transmission among contacts and health-care workers: the first case, a 59-year-old man from DRC, sought care in Hoima District in western Uganda before being admitted to a Kampala health facility on 11 May 2026; the second, a 51-year-old woman from Bunia (Ituri, DRC), travelled to Uganda for further care. Later cases include a Ugandan driver who transported the index case, a Congolese health worker liaising for Congolese nationals seeking care in Uganda, Congolese nationals who travelled from DRC for medical care, and health workers of the private facility that admitted case 1; the two cases confirmed in the 48 hours to 29 May 2026 were Congolese nationals, one detected among contacts under follow-up and the other epidemiologically linked to case 1 through case investigation.",
-    "spread_description": "Country-level record for Uganda, reached by cross-border importation from DRC. Two imported confirmed cases, including one death, were confirmed on 15 and 16 May 2026, both reported in Kampala. The first, a 59-year-old man from DRC, initially sought care in Hoima District in western Uganda, was admitted to a health facility in Kampala on 11 May 2026, died on 15 May 2026 and was subsequently confirmed; the second, a 51-year-old woman from Bunia, Ituri Province, DRC, was treated for suspected malaria before travelling to Uganda for further care and was confirmed by laboratory testing on 15 May 2026. By 24 May 2026 Uganda had reported seven confirmed cases and one death, all in Kampala, including a Ugandan driver who transported the index case, a Congolese health worker acting as liaison for Congolese nationals seeking health care in Uganda, a Congolese woman who travelled from DRC for medical care, and two Ugandan health workers who had cared for an earlier confirmed case at a private health facility. Africa CDC reported the last two of those cases (health workers of the private Kampala facility that had admitted case 1) as reported on 25 May 2026, one further confirmed case on 27 May 2026 (cumulative 8), a second death on 28 May 2026, and one more confirmed case on 29 May 2026 (cumulative 9 confirmed cases and 1 death, three of them health workers), with no new confirmed case on 30 or 31 May 2026. WHO reported that, as of 30 May 2026, Uganda had 12 cases (11 confirmed and one probable), including two deaths (one confirmed and one probable), spanning two districts, Kampala and Wakiso, within the Kampala Metropolitan Area, five of them health workers; all cases remained linked to previous cases or to travel from DRC, with evidence of both imported infection and secondary transmission among contacts and health workers, and international travel involving confirmed cases highlighting a continued risk of international spread. All suspected cases in Uganda were reclassified following investigation, so only confirmed and probable cases are reported."
+    "spread_description": "Country-level record for Uganda, reached by cross-border importation from DRC. Two imported confirmed cases, including one death, were confirmed on 15 and 16 May 2026, both reported in Kampala. The first, a 59-year-old man from DRC, initially sought care in Hoima District in western Uganda, was admitted to a health facility in Kampala on 11 May 2026, died on 15 May 2026 and was subsequently confirmed; the second, a 51-year-old woman from Bunia, Ituri Province, DRC, was treated for suspected malaria before travelling to Uganda for further care and was confirmed by laboratory testing on 15 May 2026. By 24 May 2026 Uganda had reported seven confirmed cases and one death, all in Kampala, including a Ugandan driver who transported the index case, a Congolese health worker acting as liaison for Congolese nationals seeking health care in Uganda, a Congolese woman who travelled from DRC for medical care, and two Ugandan health workers who had cared for an earlier confirmed case at a private health facility. Africa CDC reported the last two of those cases (health workers of the private Kampala facility that had admitted case 1) as reported on 25 May 2026, one further confirmed case on 27 May 2026 (cumulative 8), a second death on 28 May 2026, and one more confirmed case on 29 May 2026 (cumulative 9 confirmed cases and 1 death, three of them health workers), with no new confirmed case on 30 or 31 May 2026. WHO reported that, as of 30 May 2026, Uganda had 12 cases (11 confirmed and one probable), including two deaths (one confirmed and one probable), spanning two districts, Kampala and Wakiso, within the Kampala Metropolitan Area, five of them health workers; all cases remained linked to previous cases or to travel from DRC, with evidence of both imported infection and secondary transmission among contacts and health workers, and international travel involving confirmed cases highlighting a continued risk of international spread. All suspected cases in Uganda were reclassified following investigation, so only confirmed and probable cases are reported. Africa CDC reported two further confirmed cases on 1 June 2026, bringing Uganda to 11 confirmed cases (4 imported, 7 local) with one death and two patients recovered and discharged, and four more confirmed cases on 2 June 2026, bringing the cumulative total to 15 confirmed cases (8 imported, 7 local) with one death and five health-worker cases (one Congolese, four Ugandans), all still reported from Kampala. WHO reported that Uganda had recorded eight additional confirmed cases, including one confirmed death, since 31 May 2026, for a cumulative 20 cases (19 confirmed and one probable) including three deaths (two confirmed and one probable) as of 7 June 2026, still spanning the two districts of Kampala and Wakiso within the Kampala Metropolitan Area, five of the cases being health workers and five patients having recovered. The outbreak in Uganda remained epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and health-care workers, the risk being driven by cross-border movement from affected areas of the DRC, exposure in urban and transit settings, and infections among health workers."
   },
   {
     "source": [
@@ -716,6 +936,21 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Kampala",
@@ -723,10 +958,10 @@
     "country": "Uganda",
     "province": "Kampala",
     "first_case_date": "2026-05-15",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-02",
     "status": "active",
     "spread_pathway": "Importation of infected people from DRC who travelled to Kampala for health care (one via Hoima District, one from Bunia, Ituri), followed by local transmission to a driver who transported the index case, to health workers of the private facility that admitted case 1, and to contacts; the two cases confirmed in the 48 hours to 29 May 2026 were Congolese nationals, one detected among contacts under follow-up and the other linked to case 1 through case investigation.",
-    "spread_description": "Kampala was the first and, until 30 May 2026, the only location in Uganda reported with confirmed cases; WHO's subnational table lists it at both the province and health-zone level. Two imported confirmed cases, including one death, were confirmed there on 15 and 16 May 2026 (a 59-year-old man from DRC admitted to a Kampala health facility on 11 May 2026 after seeking care in Hoima District, who died on 15 May 2026; and a 51-year-old woman from Bunia, Ituri, DRC, confirmed on 15 May 2026 and hospitalised). By 24 May 2026 the number of confirmed cases in Kampala had risen to seven with one death, including locally acquired infections in a Ugandan driver who transported the index case, a Congolese health worker liaising for Congolese nationals seeking care in Uganda, a Congolese woman who travelled from DRC for medical care, and two Ugandan health workers who cared for an earlier confirmed case at a private health facility. Africa CDC reported the last two of those cases as reported on 25 May 2026, an eighth confirmed case on 27 May 2026, a second death on 28 May 2026 and a ninth confirmed case on 29 May 2026, with no new confirmed case on 30 or 31 May 2026; three of the nine cases were health workers of the private Kampala facility that admitted case 1, and five confirmed cases were still under treatment at the Mulago Ebola Treatment Unit in Kampala as of 31 May 2026. WHO reported that Uganda's 12 cases as of 30 May 2026 spanned two districts, Kampala and Wakiso, within the Kampala Metropolitan Area."
+    "spread_description": "Kampala was the first and, until 30 May 2026, the only location in Uganda reported with confirmed cases; WHO's subnational table lists it at both the province and health-zone level. Two imported confirmed cases, including one death, were confirmed there on 15 and 16 May 2026 (a 59-year-old man from DRC admitted to a Kampala health facility on 11 May 2026 after seeking care in Hoima District, who died on 15 May 2026; and a 51-year-old woman from Bunia, Ituri, DRC, confirmed on 15 May 2026 and hospitalised). By 24 May 2026 the number of confirmed cases in Kampala had risen to seven with one death, including locally acquired infections in a Ugandan driver who transported the index case, a Congolese health worker liaising for Congolese nationals seeking care in Uganda, a Congolese woman who travelled from DRC for medical care, and two Ugandan health workers who cared for an earlier confirmed case at a private health facility. Africa CDC reported the last two of those cases as reported on 25 May 2026, an eighth confirmed case on 27 May 2026, a second death on 28 May 2026 and a ninth confirmed case on 29 May 2026, with no new confirmed case on 30 or 31 May 2026; three of the nine cases were health workers of the private Kampala facility that admitted case 1, and five confirmed cases were still under treatment at the Mulago Ebola Treatment Unit in Kampala as of 31 May 2026. WHO reported that Uganda's 12 cases as of 30 May 2026 spanned two districts, Kampala and Wakiso, within the Kampala Metropolitan Area. Africa CDC reported two new confirmed cases in Uganda on 1 June 2026 (cumulative 11) and four more on 2 June 2026, bringing the cumulative total reported under Kampala to 15 confirmed cases with one death, five of them health workers, two patients recovered and discharged and 12 confirmed cases admitted to the designated Ebola treatment facility; Africa CDC continued to report the whole Ugandan caseload from a single district, Kampala. WHO reported that Uganda's 20 cases as of 7 June 2026 still spanned the two districts of Kampala and Wakiso, with five confirmed cases under treatment at the Mulago Ebola Treatment Unit in Kampala."
   },
   {
     "source": [
@@ -809,6 +1044,46 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Nyankunde",
@@ -816,10 +1091,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC. No explicit first-case date is given; Nyankunde first appears as an affected health zone with 4 confirmed cases, 14 suspected cases and 1 suspected death in the reports covering 18 May 2026. New confirmed cases were subsequently reported on 20 May (3), 21 May (2) and 22 May 2026 (1), giving 9 cumulative confirmed cases with 45 suspected cases and 8 suspected deaths as of 24 May 2026. The cumulative total rose to 10 confirmed cases by 27 May 2026 and to 19 by 29 May 2026, including 2 new confirmations attributed to the zone on 29 May 2026 (1 confirmed death). INSP's report for 30 May 2026 listed Nyankunde among the health zones from which positive results were announced, and WHO listed Nyankunde among the most affected health zones of Ituri as of 31 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC. No explicit first-case date is given; Nyankunde first appears as an affected health zone with 4 confirmed cases, 14 suspected cases and 1 suspected death in the reports covering 18 May 2026. New confirmed cases were subsequently reported on 20 May (3), 21 May (2) and 22 May 2026 (1), giving 9 cumulative confirmed cases with 45 suspected cases and 8 suspected deaths as of 24 May 2026. The cumulative total rose to 10 confirmed cases by 27 May 2026 and to 19 by 29 May 2026, including 2 new confirmations attributed to the zone on 29 May 2026 (1 confirmed death). INSP's report for 30 May 2026 listed Nyankunde among the health zones from which positive results were announced, and WHO listed Nyankunde among the most affected health zones of Ituri as of 31 May 2026. Nyankunde recorded 1 of the 12 new confirmations of 31 May 2026, 3 of the 19 of 2 June 2026 and 2 of the 35 of 7 June 2026; its cumulative total was 19 confirmed cases in the data as of 1 June 2026, 22 from 2 to 4 June, 24 on 6 June and 26 confirmed cases with one confirmed death on 7 June 2026, when WHO listed it among the four most affected health zones of Ituri."
   },
   {
     "source": [
@@ -932,6 +1207,46 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "North Kivu",
@@ -939,10 +1254,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-05-24",
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Province in eastern DRC and the second province reached by the outbreak. No explicit first-case date is stated; North Kivu first appears as affected with 3 confirmed cases, one each in the Butembo, Katwa and Goma health zones, in the reports covering 18 May 2026. Further confirmed cases were reported on 20, 22 and 23 May 2026, and four new confirmed cases were attributed to the province for the reporting day of 24 May 2026 (2 in Butembo and 1 each in the newly affected Oicha and Kalunguta health zones), bringing it to 5 of 35 affected health zones and 10 cumulative confirmed cases. Cumulative confirmed cases then fluctuated with data harmonization (11 on 25 May, 10 on 26 May, 14 on 27 May, 15 on 29 and 30 May 2026, with 6 confirmed deaths), and no new confirmation was attributed to the province on 29 or 30 May 2026. The number of affected health zones rose to 6 of 35 on 28 May 2026 with the addition of Kyondo and to 7 of 35 on 29 May 2026 with the addition of Beni (Goma, Beni, Butembo, Oicha, Kalunguta, Katwa and Kyondo). WHO reported 19 confirmed cases across seven of 35 health zones in North Kivu as of 31 May 2026, with contact follow-up coverage of 90.7%, notably higher than in Ituri, and noted persisting laboratory turnaround delays in certain North Kivu health zones."
+    "spread_description": "Province in eastern DRC and the second province reached by the outbreak. No explicit first-case date is stated; North Kivu first appears as affected with 3 confirmed cases, one each in the Butembo, Katwa and Goma health zones, in the reports covering 18 May 2026. Further confirmed cases were reported on 20, 22 and 23 May 2026, and four new confirmed cases were attributed to the province for the reporting day of 24 May 2026 (2 in Butembo and 1 each in the newly affected Oicha and Kalunguta health zones), bringing it to 5 of 35 affected health zones and 10 cumulative confirmed cases. Cumulative confirmed cases then fluctuated with data harmonization (11 on 25 May, 10 on 26 May, 14 on 27 May, 15 on 29 and 30 May 2026, with 6 confirmed deaths), and no new confirmation was attributed to the province on 29 or 30 May 2026. The number of affected health zones rose to 6 of 35 on 28 May 2026 with the addition of Kyondo and to 7 of 35 on 29 May 2026 with the addition of Beni (Goma, Beni, Butembo, Oicha, Kalunguta, Katwa and Kyondo). WHO reported 19 confirmed cases across seven of 35 health zones in North Kivu as of 31 May 2026, with contact follow-up coverage of 90.7%, notably higher than in Ituri, and noted persisting laboratory turnaround delays in certain North Kivu health zones. INSP reported North Kivu with 19 cumulative confirmed cases in seven of 34 health zones and no new confirmation on 31 May, 2 June and 3 June 2026 (13 confirmed deaths in the data as of 1 June 2026). Six new confirmed cases, including two deaths, were reported in two (unnamed) North Kivu health zones on 4 June 2026, raising the province to 25 confirmed cases with 15 deaths (CFR 60.0%); the per-zone table of the same report shows the increase falling entirely on Katwa (7 to 11) and Butembo (2 to 4). No new confirmation was reported on 6 June (25 cases, 16 deaths), and four new confirmed cases in Beni Health Zone on 7 June 2026 brought the province to 29 confirmed cases with 20 deaths (CFR 69.0%), the highest case fatality of the three provinces, attributed by INSP to delayed care-seeking and to confirmed cases absconding from health facilities. WHO reported 25 confirmed cases including 15 deaths (CFR 60.0%) in North Kivu as of 7 June 2026 and described the high case fatality there as concerning."
   },
   {
     "source": [
@@ -1000,6 +1315,21 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Butembo",
@@ -1007,10 +1337,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-05-24",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC. No explicit first-case date is stated; Butembo first appears as an affected health zone with 1 confirmed case and 1 suspected case in the reports covering 18 May 2026 (two of the outbreak's early confirmations were analysed at the Butembo laboratory). It was listed again among the health zones with a new confirmed case on 22 May 2026, and 2 of the 4 new confirmed cases of 24 May 2026 were attributed to Butembo, bringing it to 3 cumulative confirmed cases (7 suspected cases). The cumulative total reached 5 confirmed cases by 27 May 2026 and remained 5, with 2 confirmed deaths, on 29 May 2026, with no further confirmation attributed to the zone; it remained on North Kivu's list of affected health zones on 30 May 2026."
+    "spread_description": "Health zone in North Kivu Province, DRC. No explicit first-case date is stated; Butembo first appears as an affected health zone with 1 confirmed case and 1 suspected case in the reports covering 18 May 2026 (two of the outbreak's early confirmations were analysed at the Butembo laboratory). It was listed again among the health zones with a new confirmed case on 22 May 2026, and 2 of the 4 new confirmed cases of 24 May 2026 were attributed to Butembo, bringing it to 3 cumulative confirmed cases (7 suspected cases). The cumulative total reached 5 confirmed cases by 27 May 2026 and remained 5, with 2 confirmed deaths, on 29 May 2026, with no further confirmation attributed to the zone; it remained on North Kivu's list of affected health zones on 30 May 2026. Butembo's cumulative total was revised down to 2 confirmed cases with 2 confirmed deaths in the data as of 1 June 2026 and rose to 4 confirmed cases on 4 June 2026, the day on which six new confirmations were reported in two unnamed North Kivu health zones, the same report's per-zone table showing the increase falling on Katwa and Butembo (2 to 4); Butembo remained at 4 confirmed cases with 2 deaths through 7 June 2026 and stayed among the seven affected health zones of North Kivu."
   },
   {
     "source": [
@@ -1078,6 +1408,26 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Katwa",
@@ -1085,10 +1435,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": "2026-05-23",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC. No explicit first-case date is stated; Katwa first appears as an affected health zone with 1 confirmed case and 1 suspected case in the reports covering 18 May 2026. Further confirmed cases were reported on 20 May, 22 May and 23 May 2026, giving 4 cumulative confirmed cases with 13 suspected cases as of 23 May. A confirmed case from Katwa Health Zone was hospitalised at Matanda Hospital. Katwa remained at 4 cumulative confirmed cases in every report covering 24 to 29 May 2026 (3 confirmed deaths as of 29 May 2026), with no new confirmation attributed to the zone, and it remained on North Kivu's list of affected health zones on 30 May 2026."
+    "spread_description": "Health zone in North Kivu Province, DRC. No explicit first-case date is stated; Katwa first appears as an affected health zone with 1 confirmed case and 1 suspected case in the reports covering 18 May 2026. Further confirmed cases were reported on 20 May, 22 May and 23 May 2026, giving 4 cumulative confirmed cases with 13 suspected cases as of 23 May. A confirmed case from Katwa Health Zone was hospitalised at Matanda Hospital. Katwa remained at 4 cumulative confirmed cases in every report covering 24 to 29 May 2026 (3 confirmed deaths as of 29 May 2026), with no new confirmation attributed to the zone, and it remained on North Kivu's list of affected health zones on 30 May 2026. Katwa's cumulative total was 7 confirmed cases with 5 confirmed deaths in the data as of 1 June 2026 and rose to 11 confirmed cases with 7 deaths on 4 June 2026, the day on which six new confirmations were reported in two unnamed North Kivu health zones, the same report's per-zone table showing the increase falling on Katwa (7 to 11) and Butembo; Katwa remained at 11 confirmed cases with 8 deaths on 6 and 7 June 2026, one patient being declared recovered there on 6 June 2026, and stayed among the seven affected health zones of North Kivu."
   },
   {
     "source": [
@@ -1146,6 +1496,26 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-30",
         "file_name": "2026-05-30_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Goma",
@@ -1156,7 +1526,7 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone containing the North Kivu provincial capital, DRC, and a major transport and commercial hub. No explicit first-case date is stated; Goma first appears as an affected health zone with 1 confirmed case in the reports covering 18 May 2026 (one confirmation analysed at the Goma laboratory), and no date of a most recent confirmed case is given. The cumulative total remained 1 confirmed case in every report from 23 to 29 May 2026, with no new confirmation attributed to the zone, and Goma remained on North Kivu's list of affected health zones on 30 May 2026; Africa CDC reported one recovery from Goma, North Kivu, on 30 May 2026. WHO noted continued spread of the outbreak into major transport and commercial hubs including Goma."
+    "spread_description": "Health zone containing the North Kivu provincial capital, DRC, and a major transport and commercial hub. No explicit first-case date is stated; Goma first appears as an affected health zone with 1 confirmed case in the reports covering 18 May 2026 (one confirmation analysed at the Goma laboratory), and no date of a most recent confirmed case is given. The cumulative total remained 1 confirmed case in every report from 23 to 29 May 2026, with no new confirmation attributed to the zone, and Goma remained on North Kivu's list of affected health zones on 30 May 2026; Africa CDC reported one recovery from Goma, North Kivu, on 30 May 2026. WHO noted continued spread of the outbreak into major transport and commercial hubs including Goma. Goma remained at 1 cumulative confirmed case with no confirmed death and no newly attributed confirmation from the data of 1 June 2026 through 7 June 2026, staying among the seven affected health zones of North Kivu; the province's first recovered patient was officially discharged in Goma on 3 June 2026. The situations of 6 and 7 June 2026 additionally report decontamination of premises of the Horizon university clinics in Goma Health Zone around two health-care providers who had tested positive (described on 7 June 2026 as two confirmed cases), without stating any date of confirmation, while the per-zone tables continued to credit Goma with a single confirmed case."
   },
   {
     "source": [
@@ -1208,6 +1578,21 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Bambu",
@@ -1215,10 +1600,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-20",
-    "last_confirmed_case_date": "2026-05-20",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": "Case recorded from a mining site in the health zone: the positive result of 20 May 2026 was attributed to 'Bambu, mine'.",
-    "spread_description": "Health zone in Ituri Province, DRC, explicitly reported as a newly affected zone ('a new affected zone in Ituri Province, namely Bambu') in the situation of 20 May 2026, when one confirmed case was recorded among that day's positive results, attributed to a mining site in Bambu ('Bambu, mine'), together with 1 new suspected case and 128 newly listed contacts. In the reports covering 24 to 27 May 2026 (INSP SitReps 010-013 and Africa CDC issues 8, 9 and 11) Bambu was listed with 0 confirmed cases (6 suspected cases, 2 suspected deaths) and was not included in the list of affected health zones of Ituri. From the situation of 29 May 2026 Bambu was again listed among the 14 affected health zones of Ituri, with 2 cumulative confirmed cases and 2 confirmed deaths and no new confirmation attributed to it that day, and it remained on that list on 30 May 2026; a transit centre (CT / HGR Bambu) operates in the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, explicitly reported as a newly affected zone ('a new affected zone in Ituri Province, namely Bambu') in the situation of 20 May 2026, when one confirmed case was recorded among that day's positive results, attributed to a mining site in Bambu ('Bambu, mine'), together with 1 new suspected case and 128 newly listed contacts. In the reports covering 24 to 27 May 2026 (INSP SitReps 010-013 and Africa CDC issues 8, 9 and 11) Bambu was listed with 0 confirmed cases (6 suspected cases, 2 suspected deaths) and was not included in the list of affected health zones of Ituri. From the situation of 29 May 2026 Bambu was again listed among the 14 affected health zones of Ituri, with 2 cumulative confirmed cases and 2 confirmed deaths and no new confirmation attributed to it that day, and it remained on that list on 30 May 2026; a transit centre (CT / HGR Bambu) operates in the zone. Bambu remained at 2 cumulative confirmed cases with 2 confirmed deaths from 1 to 3 June 2026 and rose to 5 confirmed cases with 2 deaths on 4 June 2026, Bambu being one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations; it remained at 5 confirmed cases through 7 June 2026."
   },
   {
     "source": [
@@ -1276,6 +1661,31 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Nizi",
@@ -1283,10 +1693,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-21",
-    "last_confirmed_case_date": "2026-05-21",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC. Nizi first reported a confirmed case among the new confirmations of 21 May 2026 (1 case, with 3 suspected cases and 1 probable death recorded that day); its cumulative confirmed cases rose to 2 in the table of 22 May 2026 and remained 2 in every table from 23 to 29 May 2026 (6 suspected cases, 2 suspected deaths), with no further confirmation attributed to the zone. WHO listed Nizi among the Ituri health zones with confirmed cases as of 24 May 2026 and included it in the Mongbwalu-Bunia-Nizi-Fataki corridor prioritised because of mining-linked mobility; the zone remained on Ituri's list of affected health zones on 30 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC. Nizi first reported a confirmed case among the new confirmations of 21 May 2026 (1 case, with 3 suspected cases and 1 probable death recorded that day); its cumulative confirmed cases rose to 2 in the table of 22 May 2026 and remained 2 in every table from 23 to 29 May 2026 (6 suspected cases, 2 suspected deaths), with no further confirmation attributed to the zone. WHO listed Nizi among the Ituri health zones with confirmed cases as of 24 May 2026 and included it in the Mongbwalu-Bunia-Nizi-Fataki corridor prioritised because of mining-linked mobility; the zone remained on Ituri's list of affected health zones on 30 May 2026. One of the 12 new confirmations of 31 May 2026 was recorded in Nizi. Its cumulative total was 2 confirmed cases on 2 and 3 June 2026 and rose to 5 confirmed cases with no confirmed death on 4 June 2026, Nizi being one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations; it remained at 5 confirmed cases through 7 June 2026. The report for 4 June 2026 refers to Nizi as a recently affected health zone."
   },
   {
     "source": [
@@ -1333,6 +1743,31 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Kilo",
@@ -1340,10 +1775,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-21",
-    "last_confirmed_case_date": "2026-05-21",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, also referred to as 'Kilo Mission'. It was explicitly identified as a newly affected health zone with 1 confirmed case among the new confirmations of 21 May 2026, alongside 1 new suspected case. The zone still recorded 1 confirmed case in every table from 23 to 27 May 2026 (6-8 suspected cases) and 2 cumulative confirmed cases as of 29 May 2026, without an explicitly stated date for the additional confirmation; it remained on Ituri's list of affected health zones on 30 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC, also referred to as 'Kilo Mission'. It was explicitly identified as a newly affected health zone with 1 confirmed case among the new confirmations of 21 May 2026, alongside 1 new suspected case. The zone still recorded 1 confirmed case in every table from 23 to 27 May 2026 (6-8 suspected cases) and 2 cumulative confirmed cases as of 29 May 2026, without an explicitly stated date for the additional confirmation; it remained on Ituri's list of affected health zones on 30 May 2026. Kilo's cumulative total was 2 confirmed cases on 2 and 3 June 2026 and rose to 3 confirmed cases with one confirmed death on 4 June 2026, Kilo being one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations; it stood at 4 confirmed cases with one death on 6 and 7 June 2026, the additional confirmation falling in the period for which the data of 5 June 2026 were missing."
   },
   {
     "source": [
@@ -1416,6 +1851,41 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "South Kivu",
@@ -1426,7 +1896,7 @@
     "last_confirmed_case_date": "2026-05-29",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Province in eastern DRC, explicitly reported as a newly affected province ('a new affected province (South Kivu) through the Miti-Murhesa health zone') with 1 confirmed case, including 1 death among confirmed cases, among the new confirmations of 21 May 2026. It remained at 1 confirmed case in 1/34 health zones in every report from 23 to 28 May 2026. Two new confirmed cases were attributed to South Kivu on 29 May 2026, bringing the province to 3 cumulative confirmed cases including 1 confirmed death, still all in the single affected health zone of Miti-Murhesa (1/34); no new confirmation was reported for 30 May 2026. WHO confirmed three confirmed cases in South Kivu, in one of 34 health zones, as of 31 May 2026."
+    "spread_description": "Province in eastern DRC, explicitly reported as a newly affected province ('a new affected province (South Kivu) through the Miti-Murhesa health zone') with 1 confirmed case, including 1 death among confirmed cases, among the new confirmations of 21 May 2026. It remained at 1 confirmed case in 1/34 health zones in every report from 23 to 28 May 2026. Two new confirmed cases were attributed to South Kivu on 29 May 2026, bringing the province to 3 cumulative confirmed cases including 1 confirmed death, still all in the single affected health zone of Miti-Murhesa (1/34); no new confirmation was reported for 30 May 2026. WHO confirmed three confirmed cases in South Kivu, in one of 34 health zones, as of 31 May 2026. South Kivu reported no new confirmed case on 31 May or on 2, 3, 4, 6 and 7 June 2026, remaining at 3 cumulative confirmed cases with one confirmed death in its single affected health zone (Miti-Murhesa, 1 of 34). INSP's reports for 6 and 7 June 2026 describe South Kivu as the least affected province and state that its last confirmed case dates back to 26 May 2026 (earlier reports had attributed the province's two most recent confirmations to 29 May 2026, which is retained here as the more recent explicitly stated date), and WHO confirmed on 7 June 2026 that no new cases had been reported in South Kivu. A safe and dignified burial team was attacked at Katana on 4 June 2026, but no confirmed case is reported for Katana."
   },
   {
     "source": [
@@ -1489,6 +1959,26 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Miti-Murhesa",
@@ -1499,7 +1989,7 @@
     "last_confirmed_case_date": "2026-05-29",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in South Kivu Province, DRC, and the only affected health zone in that province. One confirmed case, with one death among confirmed cases, was reported among the new confirmations of 21 May 2026, marking the extension of the outbreak to a third province. The zone still recorded 1 confirmed case and 1 suspected case in every report from 23 to 28 May 2026, and WHO described Miti-Murhesa as the most recent health zone to report a confirmed case as of 24 May 2026. Two new confirmed cases were attributed to Miti-Murhesa on 29 May 2026, raising its cumulative total to 3 confirmed cases with 1 confirmed death; it remained the only affected health zone of South Kivu through 31 May 2026."
+    "spread_description": "Health zone in South Kivu Province, DRC, and the only affected health zone in that province. One confirmed case, with one death among confirmed cases, was reported among the new confirmations of 21 May 2026, marking the extension of the outbreak to a third province. The zone still recorded 1 confirmed case and 1 suspected case in every report from 23 to 28 May 2026, and WHO described Miti-Murhesa as the most recent health zone to report a confirmed case as of 24 May 2026. Two new confirmed cases were attributed to Miti-Murhesa on 29 May 2026, raising its cumulative total to 3 confirmed cases with 1 confirmed death; it remained the only affected health zone of South Kivu through 31 May 2026. Miti-Murhesa remained at 3 cumulative confirmed cases with one confirmed death and no new confirmation from 31 May through 7 June 2026. INSP's reports for 6 and 7 June 2026 state that the last confirmed case in South Kivu Province dates back to 26 May 2026 (earlier reports had attributed the province's two most recent confirmations to 29 May 2026, which is retained here as the more recent explicitly stated date), and WHO confirmed on 7 June 2026 that no new cases had been reported in South Kivu, which remained at three confirmed cases including one death."
   },
   {
     "source": [
@@ -1546,6 +2036,21 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Aru",
@@ -1553,10 +2058,10 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-22",
-    "last_confirmed_case_date": "2026-05-22",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in the north of Ituri Province, DRC, on the border with Uganda and South Sudan (points of entry Ofoo, Odhumoni, Ombayi, Sans Plainte, Vis-a-vis and Kengezi-Base). Aru was explicitly reported as a newly affected health zone, with 1 confirmed case among the 7 new confirmations of 22 May 2026, bringing the number of affected health zones in Ituri to 7/36. It still recorded 1 confirmed case, 4 suspected cases and 1 suspected death in the tables covering 24 to 27 May 2026, and 2 cumulative confirmed cases with 1 confirmed death as of 29 May 2026, without an explicitly stated date for the additional confirmation; two alerts were raised at its points of entry on 28 May 2026 and the zone remained on Ituri's list of affected health zones on 30 May 2026."
+    "spread_description": "Health zone in the north of Ituri Province, DRC, on the border with Uganda and South Sudan (points of entry Ofoo, Odhumoni, Ombayi, Sans Plainte, Vis-a-vis and Kengezi-Base). Aru was explicitly reported as a newly affected health zone, with 1 confirmed case among the 7 new confirmations of 22 May 2026, bringing the number of affected health zones in Ituri to 7/36. It still recorded 1 confirmed case, 4 suspected cases and 1 suspected death in the tables covering 24 to 27 May 2026, and 2 cumulative confirmed cases with 1 confirmed death as of 29 May 2026, without an explicitly stated date for the additional confirmation; two alerts were raised at its points of entry on 28 May 2026 and the zone remained on Ituri's list of affected health zones on 30 May 2026. Aru remained at 2 cumulative confirmed cases with one confirmed death from 1 to 3 June 2026 and rose to 3 confirmed cases with one death on 4 June 2026, Aru being one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations; it remained at 3 confirmed cases through 7 June 2026, and one confirmed patient was declared recovered in Aru on 4 June 2026."
   },
   {
     "source": [
@@ -1598,6 +2103,16 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Oicha",
@@ -1608,7 +2123,7 @@
     "last_confirmed_case_date": "2026-05-24",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. Africa CDC stated that 'two new HZs in North Kivu, Oicha and Kalunguta reported cases for the first time, bringing the total number of affected health zones in North Kivu to five', with 1 of the 4 new confirmed cases of the reporting day of 24 May 2026 attributed to Oicha. INSP first listed Oicha in the table for 24 May 2026 with 1 confirmed case, noting that only the positive laboratory result had been received without further details. The cumulative total was 1 confirmed case on 24-25 May 2026, 2 on 27 May 2026 and 1 again on 29 May 2026 after data harmonization, and Oicha remained on North Kivu's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. Africa CDC stated that 'two new HZs in North Kivu, Oicha and Kalunguta reported cases for the first time, bringing the total number of affected health zones in North Kivu to five', with 1 of the 4 new confirmed cases of the reporting day of 24 May 2026 attributed to Oicha. INSP first listed Oicha in the table for 24 May 2026 with 1 confirmed case, noting that only the positive laboratory result had been received without further details. The cumulative total was 1 confirmed case on 24-25 May 2026, 2 on 27 May 2026 and 1 again on 29 May 2026 after data harmonization, and Oicha remained on North Kivu's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone. Oicha stood at 2 cumulative confirmed cases with 2 confirmed deaths in the data as of 1 June 2026 and no further confirmation was attributed to it through 7 June 2026, when it remained among the seven affected health zones of North Kivu."
   },
   {
     "source": [
@@ -1650,6 +2165,16 @@
         "source": "AfricaCDC",
         "date_report": "2026-05-28",
         "file_name": "2026-05-28_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Kalunguta",
@@ -1660,7 +2185,7 @@
     "last_confirmed_case_date": "2026-05-24",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. Africa CDC stated that 'two new HZs in North Kivu, Oicha and Kalunguta reported cases for the first time, bringing the total number of affected health zones in North Kivu to five', with 1 of the 4 new confirmed cases of the reporting day of 24 May 2026 attributed to Kalunguta. INSP first listed Kalunguta in the table for 24 May 2026 with 1 confirmed case, noting that only the positive laboratory result had been received without further details. The cumulative total was 1 confirmed case on 24-25 May 2026, 2 on 27 May 2026 and 1 again on 29 May 2026 after data harmonization (with 1 confirmed death), and Kalunguta remained on North Kivu's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. Africa CDC stated that 'two new HZs in North Kivu, Oicha and Kalunguta reported cases for the first time, bringing the total number of affected health zones in North Kivu to five', with 1 of the 4 new confirmed cases of the reporting day of 24 May 2026 attributed to Kalunguta. INSP first listed Kalunguta in the table for 24 May 2026 with 1 confirmed case, noting that only the positive laboratory result had been received without further details. The cumulative total was 1 confirmed case on 24-25 May 2026, 2 on 27 May 2026 and 1 again on 29 May 2026 after data harmonization (with 1 confirmed death), and Kalunguta remained on North Kivu's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone. Kalunguta remained at 1 cumulative confirmed case with 1 confirmed death from the data of 1 June 2026 through 7 June 2026, with no new confirmation attributed to it, and stayed among the seven affected health zones of North Kivu."
   },
   {
     "source": [
@@ -1708,6 +2233,16 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Kyondo",
@@ -1718,12 +2253,13 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC (also spelled 'Kayondo' in one Africa CDC table). No explicit first-case date is stated. Kyondo first appears with 1 confirmed case in the INSP table for 25 May 2026 (and as 'Kayondo' with 1 confirmed case in the Africa CDC table of 26 May, in which a separate 'Kyondo' row showed 0), then with 0 confirmed cases in the table for 27 May 2026. From the situation of 28 May 2026 Kyondo was explicitly included in the list of affected health zones of North Kivu, raising the province to 6 of 35 affected health zones, and it remained on that list on 29 and 30 May 2026 with 1 cumulative confirmed case. WHO stated on 31 May 2026 that the detection of confirmed cases in the Beni and Kyondo health zones had increased the number of affected health zones in North Kivu to seven out of 35. No date of a most recent confirmed case and no route of introduction are stated."
+    "spread_description": "Health zone in North Kivu Province, DRC (also spelled 'Kayondo' in one Africa CDC table). No explicit first-case date is stated. Kyondo first appears with 1 confirmed case in the INSP table for 25 May 2026 (and as 'Kayondo' with 1 confirmed case in the Africa CDC table of 26 May, in which a separate 'Kyondo' row showed 0), then with 0 confirmed cases in the table for 27 May 2026. From the situation of 28 May 2026 Kyondo was explicitly included in the list of affected health zones of North Kivu, raising the province to 6 of 35 affected health zones, and it remained on that list on 29 and 30 May 2026 with 1 cumulative confirmed case. WHO stated on 31 May 2026 that the detection of confirmed cases in the Beni and Kyondo health zones had increased the number of affected health zones in North Kivu to seven out of 35. No date of a most recent confirmed case and no route of introduction are stated. Kyondo remained at 1 cumulative confirmed case with no confirmed death and no new confirmation from the data of 1 June 2026 through 7 June 2026, staying on the list of the seven affected health zones of North Kivu; no first-case date and no date of most recent confirmed case are stated."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1740,6 +2276,26 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Beni",
@@ -1747,10 +2303,10 @@
     "country": "DRC",
     "province": "North Kivu",
     "first_case_date": null,
-    "last_confirmed_case_date": null,
+    "last_confirmed_case_date": "2026-06-07",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. No explicit first-case date is stated; Beni was first listed among the affected health zones of North Kivu in the situation of 29 May 2026, when the province's affected health zones rose to 7 of 35 (Goma, Beni, Butembo, Oicha, Kalunguta, Katwa and Kyondo), with 2 cumulative confirmed cases and no new confirmation attributed to the zone that day. It remained on the list on 30 May 2026. WHO stated on 31 May 2026 that the detection of confirmed cases in the Beni and Kyondo health zones had increased the number of affected health zones in North Kivu to seven out of 35. No date of a most recent confirmed case and no route of introduction are stated."
+    "spread_description": "Health zone in North Kivu Province, DRC, and a newly affected location in this reporting period. No explicit first-case date is stated; Beni was first listed among the affected health zones of North Kivu in the situation of 29 May 2026, when the province's affected health zones rose to 7 of 35 (Goma, Beni, Butembo, Oicha, Kalunguta, Katwa and Kyondo), with 2 cumulative confirmed cases and no new confirmation attributed to the zone that day. It remained on the list on 30 May 2026. WHO stated on 31 May 2026 that the detection of confirmed cases in the Beni and Kyondo health zones had increased the number of affected health zones in North Kivu to seven out of 35. No date of a most recent confirmed case and no route of introduction are stated. Beni's cumulative total was 5 confirmed cases with 3 confirmed deaths in the data as of 1 June 2026 and remained 5 through 6 June 2026. Four new confirmed cases were reported in Beni on 7 June 2026 - the only health zone outside Ituri Province with new confirmations that day - raising Beni to 9 confirmed cases with 7 confirmed deaths and making it the second most affected health zone of North Kivu."
   },
   {
     "source": [
@@ -1783,6 +2339,21 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Damas",
@@ -1790,15 +2361,16 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-28",
-    "last_confirmed_case_date": "2026-05-28",
+    "last_confirmed_case_date": "2026-06-03",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, explicitly reported as the newly affected health zone of the day in the situation of 28 May 2026 ('one (1) new health zone affected in Ituri Province, namely Damas'), among the 84 new confirmed cases notified on 28 May 2026; this brought Ituri to 8 of 36 affected health zones and the country to 15. Africa CDC likewise reported that 'one new HZ Damas in Ituri province began reporting cases for the first time', and WHO listed Damas among the newly affected health zones of Ituri as of 31 May 2026. Damas recorded 1 cumulative confirmed case and 1 new suspected case as of 29 May 2026, with no new confirmation attributed to it that day, and it remained on Ituri's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, explicitly reported as the newly affected health zone of the day in the situation of 28 May 2026 ('one (1) new health zone affected in Ituri Province, namely Damas'), among the 84 new confirmed cases notified on 28 May 2026; this brought Ituri to 8 of 36 affected health zones and the country to 15. Africa CDC likewise reported that 'one new HZ Damas in Ituri province began reporting cases for the first time', and WHO listed Damas among the newly affected health zones of Ituri as of 31 May 2026. Damas recorded 1 cumulative confirmed case and 1 new suspected case as of 29 May 2026, with no new confirmation attributed to it that day, and it remained on Ituri's list of affected health zones on 30 May 2026. The reports do not state how the disease reached the zone. Damas recorded 1 of the 19 new confirmations of 2 June 2026 (cumulative 2) and 1 of the 18 new confirmations of 3 June 2026, reaching 3 cumulative confirmed cases with no confirmed death, and remained at 3 confirmed cases through 7 June 2026."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1815,6 +2387,16 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Aungba",
@@ -1825,12 +2407,13 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Aungba first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Aungba among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Aungba first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Aungba among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone. Aungba remained at 1 cumulative confirmed case with no confirmed death and no newly attributed confirmation from the data of 1 June 2026 through 7 June 2026, staying on the list of the 17 affected health zones of Ituri Province."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1847,6 +2430,16 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Gety",
@@ -1857,12 +2450,13 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC (also spelled 'Gethy'), one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Gety first appears in the table for 29 May 2026 with 1 cumulative confirmed case and 3 new suspected cases, with no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Gety among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC (also spelled 'Gethy'), one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Gety first appears in the table for 29 May 2026 with 1 cumulative confirmed case and 3 new suspected cases, with no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Gety among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone. Gety remained at 1 cumulative confirmed case with no confirmed death and no newly attributed confirmation from the data of 1 June 2026 through 7 June 2026, staying on the list of the 17 affected health zones of Ituri Province."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1879,6 +2473,31 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Komanda",
@@ -1886,15 +2505,16 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": null,
-    "last_confirmed_case_date": null,
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Komanda first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Komanda among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Komanda first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Komanda among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone. Africa CDC attributed one of the 23 new confirmations reported in its issue of 2 June 2026 (data as of 1 June 2026) to Komanda, although the per-zone tables kept Komanda at 1 cumulative confirmed case on 2 and 3 June 2026. Komanda rose to 3 confirmed cases with no confirmed death on 4 June 2026, being one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations, and remained at 3 confirmed cases through 7 June 2026."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1911,6 +2531,31 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Lita",
@@ -1918,15 +2563,16 @@
     "country": "DRC",
     "province": "Ituri",
     "first_case_date": "2026-05-29",
-    "last_confirmed_case_date": "2026-05-29",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. Lita was the only one of those newly listed zones with a confirmation attributed to that day: 1 new confirmed case on 29 May 2026, for 1 cumulative confirmed case. It remained on Ituri's list of affected health zones on 30 May 2026 and INSP's report for 30 May 2026 listed Lita among the health zones from which positive results were announced that day; WHO listed Lita among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. Lita was the only one of those newly listed zones with a confirmation attributed to that day: 1 new confirmed case on 29 May 2026, for 1 cumulative confirmed case. It remained on Ituri's list of affected health zones on 30 May 2026 and INSP's report for 30 May 2026 listed Lita among the health zones from which positive results were announced that day; WHO listed Lita among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone. Lita stood at 1 cumulative confirmed case in the data as of 1 June 2026 and on 2 June, recorded 1 of the 18 new confirmations of 3 June 2026 (cumulative 2) and rose to 3 confirmed cases on 4 June 2026 as one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations; it stood at 4 confirmed cases with no confirmed death on 6 and 7 June 2026."
   },
   {
     "source": [
       "INSP",
-      "AfroWHO"
+      "AfroWHO",
+      "AfricaCDC"
     ],
     "report_history": [
       {
@@ -1943,6 +2589,16 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Mangala",
@@ -1953,28 +2609,60 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Mangala first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Mangala among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone."
+    "spread_description": "Health zone in Ituri Province, DRC, one of six health zones explicitly reported as newly affected in the situation of 29 May 2026, which raised Ituri to 14 of 36 affected health zones and the country to 22. No explicit first-case date is stated: Mangala first appears in the table for 29 May 2026 with 1 cumulative confirmed case and no new confirmation attributed to it that day, so no date of a most recent confirmed case can be established. It remained on Ituri's list of affected health zones on 30 May 2026, and WHO listed Mangala among the newly affected health zones of Ituri as of 31 May 2026. The reports do not state how the disease reached the zone. Mangala remained at 1 cumulative confirmed case with no confirmed death and no newly attributed confirmation from the data of 1 June 2026 through 7 June 2026, staying on the list of the 17 affected health zones of Ituri Province."
   },
   {
     "source": [
-      "AfroWHO"
+      "AfroWHO",
+      "INSP",
+      "AfricaCDC"
     ],
     "report_history": [
       {
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-01",
+        "file_name": "2026-06-01_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-01",
+        "file_name": "SitRep_MVE_RDC_N017_01_06_2026-Revised_JO_PA_IM-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
       }
     ],
     "location": "Logo",
     "location_level": "health_zone",
     "country": "DRC",
     "province": "Ituri",
-    "first_case_date": null,
-    "last_confirmed_case_date": null,
+    "first_case_date": "2026-05-31",
+    "last_confirmed_case_date": "2026-06-04",
     "status": "active",
     "spread_pathway": null,
-    "spread_description": "Health zone in Ituri Province, DRC, named by WHO among the newly affected health zones of Ituri (Aungba, Damas, Gety, Komanda, Lita, Logo and Mangala) in the situation as of 31 May 2026, when 15 of the 36 health zones of Ituri were reported as affected and the outbreak had expanded from 13 to 23 affected health zones nationally. No explicit first-case date, date of most recent confirmed case, case count or route of introduction is given for Logo, and Logo does not appear in the INSP list of 14 affected health zones of Ituri for 30 May 2026."
+    "spread_description": "Health zone in Ituri Province, DRC, named by WHO among the newly affected health zones of Ituri (Aungba, Damas, Gety, Komanda, Lita, Logo and Mangala) in the situation as of 31 May 2026, when 15 of the 36 health zones of Ituri were reported as affected and the outbreak had expanded from 13 to 23 affected health zones nationally. No explicit first-case date, date of most recent confirmed case, case count or route of introduction is given for Logo, and Logo does not appear in the INSP list of 14 affected health zones of Ituri for 30 May 2026. INSP subsequently identified Logo as the newly affected health zone of 31 May 2026 ('newly affected (31 May 2026): Logo (Ituri)'), one of the 12 new confirmed cases notified that day having been recorded there, which raised Ituri to 15 of 36 affected health zones; Africa CDC likewise reported on 1 June 2026 that 'one (1) new health zone in Ituri Province, Logo Health Zone, reported confirmed cases, bringing the total number of affected health zones to 15 out of 36 (41.6%) in the province'. Logo remained at 1 cumulative confirmed case in the data as of 1 June and on 2 and 3 June 2026, and rose to 2 confirmed cases with no confirmed death on 4 June 2026 as one of the 10 Ituri health zones whose per-zone counts increased among that day's 65 new confirmations, remaining at 2 through 7 June 2026. The reports do not state how the disease reached the zone."
   },
   {
     "source": [
@@ -1985,6 +2673,11 @@
         "source": "AfroWHO",
         "date_report": "2026-05-31",
         "file_name": "2026-05-31_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
       }
     ],
     "location": "Wakiso",
@@ -1995,6 +2688,106 @@
     "last_confirmed_case_date": null,
     "status": "active",
     "spread_pathway": "Extension of the Ugandan outbreak beyond Kampala within the Kampala Metropolitan Area; all cases in Uganda are reported as linked to previous cases or to travel from the Democratic Republic of the Congo, with evidence of both imported infection and secondary transmission among contacts and health-care workers. The specific route of introduction into Wakiso is not stated.",
-    "spread_description": "District in Uganda (recorded at the subnational level used for Ugandan districts in this dataset), within the Kampala Metropolitan Area, and a newly affected location in this reporting period: WHO stated that, as of 30 May 2026, Uganda's 12 cases (11 confirmed and one probable), including two deaths (one confirmed and one probable), spanned two districts, Kampala and Wakiso. The report does not give the number of cases in Wakiso, whether they are confirmed or probable, an explicit first-case date, or a date of the most recent confirmed case."
+    "spread_description": "District in Uganda (recorded at the subnational level used for Ugandan districts in this dataset), within the Kampala Metropolitan Area, and a newly affected location in this reporting period: WHO stated that, as of 30 May 2026, Uganda's 12 cases (11 confirmed and one probable), including two deaths (one confirmed and one probable), spanned two districts, Kampala and Wakiso. The report does not give the number of cases in Wakiso, whether they are confirmed or probable, an explicit first-case date, or a date of the most recent confirmed case. WHO confirmed that, as of 7 June 2026, Uganda's cumulative 20 cases (19 confirmed and one probable), including three deaths, continued to span the two districts of Kampala and Wakiso within the Kampala Metropolitan Area; the report still gives no case count, first-case date or date of most recent confirmed case for Wakiso."
+  },
+  {
+    "source": [
+      "AfricaCDC",
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfricaCDC",
+        "date_report": "2026-06-02",
+        "file_name": "2026-06-02_bundibugyo_sitrep.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Mambasa",
+    "location_level": "health_zone",
+    "country": "DRC",
+    "province": "Ituri",
+    "first_case_date": "2026-06-01",
+    "last_confirmed_case_date": "2026-06-01",
+    "status": "active",
+    "spread_pathway": null,
+    "spread_description": "Health zone in Ituri Province, DRC (Mambasa territory), and a newly affected location in this reporting period. Africa CDC reported in its issue of 2 June 2026 that 'one new health zone (Mambasa) in Ituri Province reported two confirmed cases' and that 'Mambasa Health Zone in Ituri Province reported cases for the first time', attributing 2 of the 23 new confirmed cases of the reporting day (data as of 1 June 2026) to Mambasa and raising Ituri to 16 of 36 affected health zones. INSP listed Mambasa among the affected health zones of Ituri from its situation of 2 June 2026 onwards, with 2 cumulative confirmed cases and 1 confirmed death, unchanged through 7 June 2026. WHO stated that the Mambasa and Rimba health zones in Ituri Province were the latest to be affected as of 7 June 2026, and noted that recurrent insecurity and armed group activity in and around newly affected areas such as Mambasa were disrupting surveillance, patient referral and safe burial activities. The reports do not state how the disease reached the zone."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-06-03",
+        "file_name": "2026-06-01_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-04",
+        "file_name": "2026-06-02_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-05",
+        "file_name": "SitRep_MVE_RDC_N21_04_JUIN_2026-_JO_PA-FINAL_OK.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-06_INSP_report.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-06-08",
+        "file_name": "2026-06-07_INSP_report.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-06-07",
+        "file_name": "2026-06-07_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Rimba",
+    "location_level": "health_zone",
+    "country": "DRC",
+    "province": "Ituri",
+    "first_case_date": "2026-06-02",
+    "last_confirmed_case_date": "2026-06-02",
+    "status": "active",
+    "spread_pathway": null,
+    "spread_description": "Health zone in Ituri Province, DRC, explicitly reported as newly affected in the situation of 2 June 2026 ('the Rimba health zone (Ituri) is newly affected, bringing to 17 the number of affected zones in this province'), with 3 of the 19 new confirmed cases notified on 2 June 2026 recorded there; this raised Ituri to 17 of 36 affected health zones and the country to 25. INSP described the geographic expansion towards Rimba as evidence of active community transmission. Rimba remained at 3 cumulative confirmed cases with no confirmed death from 3 June through 7 June 2026, with no further confirmation attributed to it. WHO stated that the Mambasa and Rimba health zones in Ituri Province were the latest to be affected as of 7 June 2026. The reports do not state how the disease reached the zone."
   }
 ]
