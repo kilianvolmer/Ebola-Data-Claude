@@ -426,6 +426,34 @@
       "report_date": "2026-07-20",
       "report_number": "67",
       "downloaded_at": "2026-07-23T05:03:46.723097+00:00"
+    },
+    "https://insp.cd/sitrep-n072-mvb_25-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°_72_25-07-2026.pdf",
+      "filename": "2026-07-25_INSP_report.pdf",
+      "report_date": "2026-07-25",
+      "report_number": "72",
+      "downloaded_at": "2026-07-27T00:17:20.504071+00:00"
+    },
+    "https://insp.cd/sitrep-n071-mvb_24-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°_71_24-07-2026.pdf",
+      "filename": "2026-07-24_INSP_report.pdf",
+      "report_date": "2026-07-24",
+      "report_number": "71",
+      "downloaded_at": "2026-07-27T00:17:27.258449+00:00"
+    },
+    "https://insp.cd/sitrep-n070-mvb_23-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°_70_23-07-2026.pdf",
+      "filename": "2026-07-23_INSP_report.pdf",
+      "report_date": "2026-07-23",
+      "report_number": "70",
+      "downloaded_at": "2026-07-27T00:17:34.944504+00:00"
+    },
+    "https://insp.cd/sitrep-n069-mvb_22-07-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/07/SitRep_MVE_RDC_N°_69_22-07-2026.pdf",
+      "filename": "2026-07-22_INSP_report.pdf",
+      "report_date": "2026-07-22",
+      "report_number": "69",
+      "downloaded_at": "2026-07-27T00:17:43.079877+00:00"
     }
   },
   "outdated_posts": {
