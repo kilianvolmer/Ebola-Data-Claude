@@ -21,7 +21,7 @@ The mobility data are downloaded from:
 
 The local mirror is expected at:
 
-`data/processed/README_bdbv2026_mobility_data.md `
+`data/raw/bdbv2026_mobility_data/README_bdbv2026_mobility_data.md `
 
 The downloader preserves upstream paths, so inspect these folders when present:
 

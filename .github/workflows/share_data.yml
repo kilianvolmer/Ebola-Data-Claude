@@ -28,11 +28,11 @@ jobs:
             url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_FULL_URL
             token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_FULL_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-all-data
-            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research"
+            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
             url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_URL
             token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-all-data-Full
-            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research"
+            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
             url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_FULL_URL
             token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_FULL_TOKEN
     steps:
