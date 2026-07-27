@@ -1,0 +1,231 @@
+[
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      }
+    ],
+    "location": "national",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Free-of-charge, holistic clinical case management of suspected and confirmed Ebola (Bundibugyo) patients announced by the national response (INSP/COUSP) as a priority of the response to the 17th Ebola outbreak in DR Congo; status at reporting: announced priority action."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      }
+    ],
+    "location": "Ituri Province (Mongbwalu, Bunia and Rwampara health zones)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Immediate deployment of basic medicines, safe blood and therapeutic molecules to the health zones affected by the 17th Ebola outbreak, announced by the national response (INSP/COUSP) as an action that must not be delayed; status at reporting: announced/planned deployment."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-15",
+        "file_name": "Draft-MVE-Ituri-ActuelB-1.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-18",
+        "file_name": "Sitrep_MVE-Ituri_N°-002_18-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-20",
+        "file_name": "Sitrep_MVE-Ituri_N°004-au-20-mai-2026.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Ituri Province, DR Congo (affected health zones)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Establishment, rehabilitation and operationalization of Ebola Treatment Centres (CTE) / standardized treatment facilities for early clinical care of Ebola patients in the affected health zones of DR Congo. INSP identified installing or reinforcing CTEs for early patient care as a response priority (15 May 2026) and reported an urgent need for standardized CTEs in the three initially affected health zones (Mongbwalu, Bunia, Rwampara); on 18 May 2026 identification, rehabilitation and/or refurbishment of case-management structures was listed among the planned actions. WHO, together with ALIMA, MSF, IOM and the International Federation of the Red Cross, is supporting the establishment and operationalization of treatment facilities in affected areas (18 May 2026), with the absence of standardized treatment facilities reported as a gap. Prospection of a site for the installation of a CTE was under way in Ituri (reported 19-20 May 2026). As of 24 May 2026, WHO and health partners were accelerating efforts to establish and operationalize standardized ETCs in hotspot areas, including infrastructure rehabilitation and provision of medical supplies, although gaps remained."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-21",
+        "file_name": "SitRep_MVE_RDC_20260521_editing-FV.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Ituri Province (Bunia, Rwampara, Mongbwalu, Nyankunde and Aru health zones)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Admission and clinical management of suspected and confirmed Bundibugyo virus disease patients in treatment facilities in the affected health zones of DR Congo. On 18 May 2026, 12 patients were admitted across Mongbwalu (3), Rwampara (5) and Bunia (4) health zones, out of 72 suspected cases in isolation and treatment facilities across Ituri. Patients under care rose to 126 on 20 May, 165 on 21 May (36 new admissions, of whom 14 severe or critical), 147 on 22 May (28 new admissions) and 141 on 23 May, with a cumulative 270 patients admitted and 25 new admissions that day. As of 24 May 2026, a cumulative 281 patients had been admitted across 17 treatment and isolation facilities, with 133 patients in care including eight health workers; the largest numbers of admissions were in Bunia (53), Nyankunde (33), Rwampara (25) and Mongbwalu (18). Clinical care activities include daily clinical evaluation of patients at HGR Bunia, HGR Rwampara and CME Nyankunde and a briefing of 10 care providers on case management. Care delivery was disrupted by security incidents and refusals of care: 18 suspected patients left the Mongbwalu treatment centre after one of three treatment tents was burned, a patient from Rwampara refused to return to care, a confirmed patient from Nyankunde was readmitted in critical condition, five patients discharged from CH CME after clinical improvement were subsequently found positive, and a confirmed patient at Hoho health centre was released under community pressure."
+  },
+  {
+    "source": [
+      "AfroWHO",
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "INSP",
+        "date_report": "2026-05-22",
+        "file_name": "SitRep_MVE_RDC_20260512-FDv2_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Ituri Province (Bunia)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Emergency supply of medicines and case-management commodities for the Bundibugyo virus disease response in DR Congo. WHO shipped over 17 tonnes of emergency supplies in the days before 18 May 2026, including 6.8 tonnes from its Kinshasa warehouse to Bunia, 4.5 tonnes from the Nairobi Emergency Hub to Bunia via MONUSCO and 6.3 tonnes from the Dakar Emergency Hub, containing medicines and other case-management supplies; a further six-tonne Nairobi air rotation was planned. Ituri reported receiving 14 tonnes of logistics materials, PPE and case-management (PEC) kits sent from WHO Kinshasa (reported 21-22 May 2026). As of 24 May 2026 the Kinshasa, Nairobi and Dakar supply corridors remained operational, shipping viral haemorrhagic fever and case-management supplies, although delays in the release of medical supplies were reported as a constraint."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-18",
+        "file_name": "2026-05-18_afro_who_reports.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Kampala, Uganda",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Clinical management of confirmed Bundibugyo virus disease patients at the Mulago isolation treatment unit in Kampala, Uganda. As of 18 May 2026 one confirmed case was admitted at the Mulago Isolation Treatment Unit and the Uganda National Emergency Medical Team had been deployed to support clinical management, while a second confirmed case remained hospitalized under clinical management. By 24 May 2026, five confirmed cases were being managed at the Mulago Ebola Treatment Unit (ETU), an 80-bed facility with five intensive care unit beds and 10 high-dependency unit beds."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      }
+    ],
+    "location": "Mongbwalu Health Zone (Ituri Province)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Installation of an Ebola Treatment Centre (CTE) at Mongbwalu by Médecins Sans Frontières (MSF); installation works were under way and being monitored as reported on 22-23 May 2026."
+  },
+  {
+    "source": [
+      "INSP"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-23",
+        "file_name": "Draft_SitRep_MVE_RDC_2022vf2_IM.pdf"
+      }
+    ],
+    "location": "Bunia Health Zone (Ituri Province)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Installation of case-management (treatment) tents at Bunia General Referral Hospital (HGR Bunia) by ALIMA and WHO; as reported on 22-23 May 2026 two tents were being erected, one ready and one still in progress, and fitting-out of the CME building was continuing."
+  },
+  {
+    "source": [
+      "INSP",
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "INSP",
+        "date_report": "2026-05-24",
+        "file_name": "SitRep_MVE_RDC_2024fv1_IM.pdf"
+      },
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Ituri Province",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Strengthening of supportive clinical care for Ebola patients in treatment facilities in DR Congo through the provision of additional clinical equipment, including oxygen concentrators and multiparameter monitors, deployed to improve clinical care capacity and quality of care (reported 23-24 May 2026)."
+  },
+  {
+    "source": [
+      "AfroWHO"
+    ],
+    "report_history": [
+      {
+        "source": "AfroWHO",
+        "date_report": "2026-05-24",
+        "file_name": "2026-05-24_afro_who_reports.pdf"
+      }
+    ],
+    "location": "Bunia (Ituri Province)",
+    "starting_date": null,
+    "end_date": null,
+    "pharma_description": "Logistics and infrastructure support for Ebola treatment capacity in DR Congo: assessments and layout finalization for a treatment facility were completed, quantification for Ebola Treatment Centre (ETC) construction and rehabilitation was finalized, and earthworks for ETC expansion in Bunia had been initiated as of 24 May 2026."
+  }
+]
