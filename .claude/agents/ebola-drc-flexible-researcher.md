@@ -17,7 +17,7 @@ description: >
   (per-record sources + dates via source_history; append-never-overwrite). Does NOT
   forecast.
 tools: WebSearch, WebFetch, Read, Write, Glob
-model: claude-opus-4-8
+model: claude-opus-5
 effort: xhigh
 ---
 
