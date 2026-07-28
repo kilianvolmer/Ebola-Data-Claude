@@ -1,0 +1,22 @@
+{
+  "reports": {
+    "84ac74ed-406e-4a1b-9af0-502d24ba7c85": {
+      "url": "https://iris.who.int/server/api/core/bitstreams/84ac74ed-406e-4a1b-9af0-502d24ba7c85/content",
+      "source": "afro-listing",
+      "report_date": "2026-07-19",
+      "report_number": "10",
+      "filename": "2026-07-19_afro_who_reports.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-07-28T00:17:32.486377+00:00"
+    },
+    "46bd6014-40e9-4b5e-9046-9687ce6568c3": {
+      "url": "https://iris.who.int/server/api/core/bitstreams/46bd6014-40e9-4b5e-9046-9687ce6568c3/content",
+      "source": "afro-listing",
+      "report_date": "2026-07-12",
+      "report_number": "09",
+      "filename": "2026-07-12_afro_who_reports.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-07-28T00:17:34.883244+00:00"
+    }
+  }
+}
