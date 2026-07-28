@@ -24,6 +24,6 @@ jobs:
         run: echo "dow=$(date +%u)" >> "$GITHUB_OUTPUT"
       - name: Start share data CI
         if: steps.day.outputs.dow == '2'
-        run: gh workflow run share_data.yml 
+        run: gh workflow run share_data.yml -R "$GITHUB_REPOSITORY"
         env: 
             GH_TOKEN: ${{ secrets.CI_TOKEN }}
