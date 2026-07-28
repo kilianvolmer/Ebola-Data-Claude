@@ -48,6 +48,7 @@ jobs:
 
           # clear target (keep .git), then copy each requested folder
           mkdir -p "target/data"
+          mkdir -p "target/data/raw"
           for f in ${{ matrix.folders }}; do
             rm -rf "target/data/$f"
             cp -r "data/$f" "target/data/$f"
