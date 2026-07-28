@@ -47,6 +47,7 @@ jobs:
           git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${{ matrix.target_repo }}.git" target
 
           # clear target (keep .git), then copy each requested folder
+          mkdir -p "target/data"
           for f in ${{ matrix.folders }}; do
             rm -rf "target/data/$f"
             cp -r "data/$f" "target/data/$f"
