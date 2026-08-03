@@ -7,7 +7,7 @@ description: >
   of interventions (treatment centers, contact tracing, clinical trials, safe burials,
   screening/quarantine). Produces structured, forecast-ready summaries for consumption 
   by downstream modeling agents and stores them.
-tools: WebSearch, WebFetch, Read, Write, Glob
+tools: WebSearch, WebFetch, Read, Write, Glob, Bash
 model: claude-opus-5
 effort: xhigh
 ---

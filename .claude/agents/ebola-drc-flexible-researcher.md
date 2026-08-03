@@ -16,7 +16,7 @@ description: >
   into data/web_research/flexible_summary.json using the shared web-research format
   (per-record sources + dates via source_history; append-never-overwrite). Does NOT
   forecast.
-tools: WebSearch, WebFetch, Read, Write, Glob
+tools: WebSearch, WebFetch, Read, Write, Glob, Bash
 model: claude-opus-5
 effort: xhigh
 ---

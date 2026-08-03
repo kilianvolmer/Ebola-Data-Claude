@@ -2,7 +2,7 @@
 name: ebola-drc-news-agent
 description: Retrieves recent journalistic reporting on the 2026 Ebola (Bundibugyo virus) outbreak in the DR Congo and Uganda
  and summarizes it in a structured, forecast-ready format. Excludes primary statements from public institutions.
-tools: WebSearch, WebFetch, Read, Write, Glob
+tools: WebSearch, WebFetch, Read, Write, Glob, Bash
 model: claude-opus-5
 effort: xhigh
 ---
