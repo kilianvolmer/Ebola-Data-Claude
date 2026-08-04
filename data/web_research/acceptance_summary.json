@@ -1,6 +1,11 @@
 [
   {
-    "source": ["STAT News", "Radio Okapi", "Euronews", "YouTube"],
+    "source": [
+      "STAT News",
+      "Radio Okapi",
+      "Euronews",
+      "YouTube"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -39,7 +44,12 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Rwampara"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Rwampara"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
@@ -48,7 +58,14 @@
     "confidence": "high"
   },
   {
-    "source": ["Euronews", "Radio Okapi", "HumAngle", "STAT News", "YouTube", "X/Twitter"],
+    "source": [
+      "Euronews",
+      "Radio Okapi",
+      "HumAngle",
+      "STAT News",
+      "YouTube",
+      "X/Twitter"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -114,7 +131,13 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu", "Bunia", "Mongbwalu"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Bunia",
+      "Mongbwalu"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre avoidance and late presentation",
@@ -123,7 +146,11 @@
     "confidence": "high"
   },
   {
-    "source": ["Radio Okapi", "HumAngle", "X/Twitter"],
+    "source": [
+      "Radio Okapi",
+      "HumAngle",
+      "X/Twitter"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -153,7 +180,15 @@
         "language": "en"
       }
     ],
-    "geography": ["North Kivu", "Goma", "Katwa", "Butembo", "Beni", "Lubero", "Democratic Republic of the Congo"],
+    "geography": [
+      "North Kivu",
+      "Goma",
+      "Katwa",
+      "Butembo",
+      "Beni",
+      "Lubero",
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "mistrust blocking contact tracing and driving clandestine burials",
@@ -162,7 +197,9 @@
     "confidence": "med"
   },
   {
-    "source": ["The Canberra Times"],
+    "source": [
+      "The Canberra Times"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -174,7 +211,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Nyakunde"],
+    "geography": [
+      "Ituri",
+      "Nyakunde"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "violence at a health facility and patients absconding",
@@ -183,7 +223,10 @@
     "confidence": "med"
   },
   {
-    "source": ["Al Jazeera", "YouTube"],
+    "source": [
+      "Al Jazeera",
+      "YouTube"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -213,7 +256,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Bunia", "Rwampara"],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Rwampara"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "arson attack on hospital / denial that the disease is real",
@@ -222,7 +269,9 @@
     "confidence": "med"
   },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -234,7 +283,10 @@
         "language": "fr"
       }
     ],
-    "geography": ["Ituri", "Djugu"],
+    "geography": [
+      "Ituri",
+      "Djugu"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "resistance to prevention protocols in Djugu",
@@ -243,7 +295,9 @@
     "confidence": "low"
   },
   {
-    "source": ["Radio Okapi"],
+    "source": [
+      "Radio Okapi"
+    ],
     "source_history": [
       {
         "agent": "news",
@@ -255,7 +309,11 @@
         "language": "fr"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "North Kivu", "Ituri"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Ituri"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "refusal of barrier measures; local-leader engagement as proposed remedy",
@@ -264,7 +322,9 @@
     "confidence": "med"
   },
   {
-    "source": ["YouTube"],
+    "source": [
+      "YouTube"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -276,7 +336,10 @@
         "language": "en"
       }
     ],
-    "geography": ["Ituri", "Mongbwalu"],
+    "geography": [
+      "Ituri",
+      "Mongbwalu"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "second treatment-centre arson (Mongbwalu) and patients absconding",
@@ -285,7 +348,11 @@
     "confidence": "med"
   },
   {
-    "source": ["X/Twitter"],
+    "source": [
+      "X/Twitter",
+      "ABC News (AP)",
+      "Taipei Times (AP)"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -295,18 +362,43 @@
         "date_published": "2026-07-08",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/pregnant-women-dying-congo-avoid-hospitals-ebola-135316943",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Taipei Times (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/08/04/2003861920",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-04",
+        "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu"
+    ],
     "starting_date": "2026-05-15",
     "end_date": "2026-07-08",
     "topic": "violence against Ebola responders (aggregate tally)",
-    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks.",
+    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks. Update from later reporting: Associated Press copy carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) reports at least 12 attacks on health facilities since mid-May. That tally is much smaller than OCHA's 76 security incidents because it counts attacks on facilities rather than all security incidents affecting response teams and aid workers; the two figures are not directly comparable and no outlet reconciles them.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
   {
-    "source": ["Facebook", "YouTube"],
+    "source": [
+      "Facebook",
+      "YouTube"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -345,7 +437,12 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Uganda"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Uganda"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "'the disease is not real' denial narrative (MISINFORMATION)",
@@ -354,7 +451,9 @@
     "confidence": "med"
   },
   {
-    "source": ["Facebook"],
+    "source": [
+      "Facebook"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -366,7 +465,11 @@
         "language": "en"
       }
     ],
-    "geography": ["Uganda", "Kasese", "Mpondwe-Lhubiriha"],
+    "geography": [
+      "Uganda",
+      "Kasese",
+      "Mpondwe-Lhubiriha"
+    ],
     "starting_date": "2026-05-27",
     "end_date": null,
     "topic": "non-compliance with border-market closure in Uganda",
@@ -375,7 +478,9 @@
     "confidence": "low"
   },
   {
-    "source": ["X/Twitter"],
+    "source": [
+      "X/Twitter"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -387,7 +492,11 @@
         "language": "sw"
       }
     ],
-    "geography": ["Democratic Republic of the Congo", "North Kivu", "Ituri"],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Ituri"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "gatherings: weddings continue under leader-imposed attendance limits",
@@ -396,7 +505,9 @@
     "confidence": "low"
   },
   {
-    "source": ["Facebook"],
+    "source": [
+      "Facebook"
+    ],
     "source_history": [
       {
         "agent": "social",
@@ -408,12 +519,169 @@
         "language": "en"
       }
     ],
-    "geography": ["Democratic Republic of the Congo"],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
     "starting_date": null,
     "end_date": null,
     "topic": "growing distrust in displacement camps",
     "acceptance_description": "Reuters' Facebook page posted on 14 June 2026 that health workers are struggling to contain Ebola in Congo's displacement camps as distrust grows, pointing to camp populations as a specific setting where community confidence in the response is deteriorating. The Facebook caption itself carries little detail beyond the headline (roughly 188 reactions). Visible comments on the post included speculation about the disease's origins and calls for alternative treatments - MISINFORMATION-adjacent audience reactions on an international wire service's page rather than local voices, so weighted low. Recorded as a distinct setting (displacement camps) not covered by the other acceptance records; no post retrieved in this run names the specific camps or provinces.",
     "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi",
+      "Congo Quotidien"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/03/actualite/sante/les-actes-de-resistance-aux-equipes-de-riposte-contre-ebola-se",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/03/ebola-resistance-butembo-beni/",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Butembo",
+      "Beni",
+      "Katwa"
+    ],
+    "starting_date": "2026-07-30",
+    "end_date": "2026-08-01",
+    "topic": "new wave of resistance to burials and patient evacuation in Butembo and Beni",
+    "acceptance_description": "Radio Okapi and Congo Quotidien (both 3 August 2026) report a fresh cluster of resistance to Ebola response teams in North Kivu, in the cities of Butembo and Beni, distinct from the earlier Ituri incidents. In Butembo's Kyaghala neighbourhood on Friday 31 July a safe-burial team was confronted by residents who demanded the coffin be opened to verify the identity of the deceased, who was suspected of having died of Ebola; both outlets say a video circulating on social media showed several young people handling the body despite safe-burial precautions. In Beni's Cite Belge neighbourhood on Saturday 1 August residents opposed the transfer of a suspected Ebola patient to a treatment centre and the ambulance was stoned, requiring police intervention. Both outlets also report that Crinovic hospital and the Zawadi health post in Butembo were burned between 30 July and 1 August, and recall an attempted attack on the Katwa Ebola treatment centre on 11 June; local sources attribute the acts to rumours about the response teams. Butembo is described as the epicentre of the epidemic in the province. Authorities are quoted warning that each refused evacuation or unsecured burial risks generating further cases, and both outlets draw a comparison with the rumour-driven disruption of the 2018-2020 North Kivu response.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ABC News (AP)",
+      "Taipei Times (AP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/pregnant-women-dying-congo-avoid-hospitals-ebola-135316943",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Taipei Times (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/08/04/2003861920",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-05-25",
+    "end_date": "2026-07-19",
+    "topic": "pregnant women avoiding health facilities",
+    "acceptance_description": "Associated Press reporting carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) says pregnant women in eastern DR Congo are avoiding health facilities because of the Ebola outbreak. Reasons given are fear of being placed in isolation merely for having a fever (described as a common misconception about screening), fear of catching Ebola at a facility, misinformation about quarantine, and fear of being caught in violence near treatment centres; a resident is quoted to the effect that going to hospital with a fever means being told it is Ebola and quarantined. ABC News reports prenatal-care registrations at the Benedicte clinic falling from about 60 a month to roughly 10. Both outlets report, citing UN Population Fund data, that the share of maternal deaths occurring outside health centres in Ituri rose from 9.1 percent to 17.4 percent between 25 May and 19 July 2026, which the reporting links to facility avoidance. AP also reports at least 12 attacks on health facilities since mid-May as part of the deterrent context. Both records derive from the same AP wire story, so this is effectively one reporting source carried by two outlets.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Africanews"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/07/25/dr-congo-more-people-seeking-treatment-for-ebola-as-trust-grows/",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "treatment-centre uptake improving in Bunia",
+    "acceptance_description": "Africanews (25 July 2026) reports the opposite direction of travel in Bunia specifically: more people are voluntarily coming forward for treatment and medical staff say patient care has become easier as community engagement improves. Dr Job Kkabagambe Tibasima, described as deputy supervisor for the Ministry of Health at the Evangelical Medical Centre, is quoted saying patients receive their treatment properly, leave without incident and thank the medical team. The report attributes the shift to patients completing treatment and recovering, which it says has reduced the fear and misinformation that previously drove attacks on facilities. The same article notes that most deaths had still occurred in communities rather than treatment centres and that insecurity continues to limit the response, so the improvement is local and partial. Single outlet; this sits in tension with contemporaneous reporting of facility avoidance elsewhere in Ituri and North Kivu, and the two are recorded separately rather than reconciled.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/13/actualite/sante/les-relais-communautaires-face-aux-agressions-et-au-deni-dans-la-traque",
+        "date_published": "2026-07-13",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "community relays: assaults alongside emerging acceptance",
+    "acceptance_description": "Radio Okapi (13 July 2026) reports community health relays in Bunia facing daily insults, threats and physical assaults from residents resistant to Ebola messaging, while also describing partial gains. Three relays are assigned per avenue in the Bigo health area, and at the Kigonze displacement site relays were recruited from the displaced population themselves, which the report says reduced language and cultural barriers and was accompanied by a significant fall in community mortality linked to the virus. Relay Samuel Rehema is quoted saying the population is beginning to understand that the disease exists and that some people have even accepted voluntary testing. The article says relays are too few to cover all accessible zones of Bunia and that actors warn protecting community agents is essential to avoid uncontrolled transmission chains. Single outlet; acceptance is described as improving in awareness terms while violent resistance persists.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Xinhua"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Xinhua",
+        "source_type": "news_outlet",
+        "url": "https://english.news.cn/20260706/1f9bc2b1ba6d41b5a42c5761530753f1/c.html",
+        "date_published": "2026-07-06",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "awareness gaps among displaced residents",
+    "acceptance_description": "Xinhua (6 July 2026) quotes residents of the Kigonze displacement site near Bunia expressing confusion about the disease, with one resident, Marienne Ilobe, saying cases increase quickly each time, and another, Bienvenu Loli, saying access to healthcare is one of the camp's biggest challenges and that evacuations to hospital are difficult. The report describes a new emergency health centre at the site offering free primary care and Ebola screening, opened 2 July 2026, but says awareness among residents lags the spread of the virus. Single outlet; this is an awareness and access signal rather than documented refusal of care.",
+    "direction": "mixed",
     "confidence": "low"
   }
 ]
