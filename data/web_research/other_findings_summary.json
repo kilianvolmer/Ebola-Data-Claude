@@ -190,7 +190,8 @@
   {
     "source": [
       "Radio Okapi",
-      "MediaCongo"
+      "MediaCongo",
+      "X/Twitter"
     ],
     "source_history": [
       {
@@ -210,6 +211,24 @@
         "date_published": "2026-07-25",
         "date_accessed": "2026-07-28",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/actualitecd/status/2080366958835327190",
+        "date_published": "2026-07-23",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/buniaactualite/status/2080502948816211984",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -220,7 +239,7 @@
     "starting_date": "2026-07-23",
     "end_date": null,
     "topic": "political and governance developments around the response",
-    "finding_description": "Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka travelling to Ituri on 23 July to reaffirm the government's commitment to accelerating the Ebola response, with planned visits to Mongbwalu and to treatment centres in Bunia and Rwampara. Ituri civil society representatives used the visit to press three demands: an end to massacres of civilians by ADF rebels and other armed groups, a revitalised response to counter misinformation, and effective disarmament of active armed groups. MediaCongo (25 July 2026) reported that response workers resumed strike action less than 24 hours after the prime minister left Bunia, saying ministerial payment commitments had not been honoured - an immediate political setback to the visit.",
+    "finding_description": "Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka travelling to Ituri on 23 July to reaffirm the government's commitment to accelerating the Ebola response, with planned visits to Mongbwalu and to treatment centres in Bunia and Rwampara. Ituri civil society representatives used the visit to press three demands: an end to massacres of civilians by ADF rebels and other armed groups, a revitalised response to counter misinformation, and effective disarmament of active armed groups. MediaCongo (25 July 2026) reported that response workers resumed strike action less than 24 hours after the prime minister left Bunia, saying ministerial payment commitments had not been honoured - an immediate political setback to the visit. Social-media corroboration of the prime-ministerial visit: ACTUALITE.CD's X account posted on 23 July 2026 (French) that in Bunia Prime Minister Judith Suminwa reaffirmed the government's commitment and announced reinforced monitoring of the response, and a local Ituri news account posted on 24 July 2026 (French) that she had arrived in Bunia accompanied by an international delegation. Both are headline-level posts; neither reports commitments in detail. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching.",
     "direction": null,
     "confidence": "med"
   },
@@ -639,6 +658,67 @@
     "end_date": "2026-07-06",
     "topic": "humanitarian conditions in the Kigonze displacement site",
     "finding_description": "Xinhua (6 July 2026) reports that the Kigonze displacement site on the outskirts of Bunia holds an estimated 18,000 to 20,000 people in 5,055 households, and that about 45 people, adults and children, had died there since May, of which 20 deaths were confirmed as Ebola. Camp president Sijudose Etienne is quoted saying there is a lack of medicines and water and that the camp had received no assistance for four years. The report describes overflowing latrines, water scarcity, soap being unavailable and cramped shelters facilitating transmission. Recorded as displacement-setting humanitarian context; the camp-level death figures are as reported by a single outlet and are not a substitute for official counts.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/MinofHealthUG/status/2082029801326465174",
+        "date_published": "2026-07-28",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-28",
+    "topic": "livelihood grievance voiced publicly at the end of Uganda's outbreak",
+    "finding_description": "Replies to the Uganda Ministry of Health's 28 July 2026 X post declaring the country Ebola free included an economic grievance distinct from the health message: that Ugandans working abroad and those depending on international travel had faced cancelled opportunities and reduced income during the outbreak, that many had struggled to repay loans and to support their families, and that as the country celebrates being Ebola free attention should also go to helping businesses and affected families. This is a public expression of the livelihood cost of the outbreak and of the associated travel and border measures, recorded as reported by commenters rather than as verified economic data; no figures were given. Caveat: taken from search-result extracts of the post and its replies because X returned HTTP 402 to direct fetching, so the number of replies making this point is unknown. Commenters are private individuals and are referred to by role only.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/actualitecd/status/2057849462421168611",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-08-04",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Kivuinfo24/status/2057820080461717564",
+        "date_published": "2026-05-22",
+        "date_accessed": "2026-08-04",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Goma",
+      "Butembo"
+    ],
+    "starting_date": "2026-05-23",
+    "end_date": null,
+    "topic": "governance: an armed movement, not the health authorities, ordered the Goma-Butembo transport suspension",
+    "finding_description": "ACTUALITE.CD's X account reported on 22 May 2026 (French) that the AFC/M23 had suspended passenger transport between Goma and Butembo because of Ebola, and a local North Kivu news account posted the same day (English) that the suspension took effect on Saturday 23 May 2026, that only goods transport was allowed with a driver plus one assistant, and that authorities were urging the population to comply. The forecast-relevant point recorded here is the governance one rather than the measure itself: on this axis an Ebola movement restriction was issued and enforced by a non-state armed administration in territory it controls, which bears on who can lawfully impose or lift such measures in parts of North Kivu, on how residents are likely to read them, and on the response's ability to negotiate access. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching.",
     "direction": null,
     "confidence": "low"
   }
