@@ -898,5 +898,15 @@
     "source": "INSP",
     "date_of_screening": "2026-08-04",
     "file_name": "2026-05-19_INSP_report_2.pdf"
+  },
+  {
+    "source": "AfricaCDC",
+    "date_of_screening": "2026-08-05",
+    "file_name": "2026-08-02_bundibugyo_sitrep.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-08-05",
+    "file_name": "2026-08-03_INSP_report.pdf"
   }
 ]
