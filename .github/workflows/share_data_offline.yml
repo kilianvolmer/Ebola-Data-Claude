@@ -1,0 +1,56 @@
+name: Sync data subsets (offline)
+
+on:
+  workflow_dispatch:
+
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false        # one failing target doesn't stop the others
+      matrix:
+        include:
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers
+            folders: "processed"
+            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_URL
+            token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_TOKEN
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Interventions
+            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries"
+            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_URL
+            token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_TOKEN
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-all-data
+            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
+            url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_URL
+            token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Push subset to target repo
+        env:
+          TOKEN: ${{ secrets.DISTRIBUTE_SUMMARIES_TOKEN }}
+          URL: ${{ secrets[matrix.url_secret] }}
+          CLAUDE_TOKEN: ${{ secrets[matrix.token_secret] }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${{ matrix.target_repo }}.git" target
+
+          # clear target (keep .git), then copy each requested folder
+          mkdir -p "target/data"
+          mkdir -p "target/data/raw"
+          for f in ${{ matrix.folders }}; do
+            rm -rf "target/data/$f"
+            cp -r "data/$f" "target/data/$f"
+          done
+
+          cd target
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Sync ${{ matrix.folders }} from ${GITHUB_REPOSITORY} @ ${GITHUB_SHA::7}"
+          git push
+          curl -X POST "$URL" \
+          -H "Authorization: Bearer $CLAUDE_TOKEN" \
+          -H "anthropic-version: 2023-06-01" \
+          -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+          -H "Content-Type: application/json" \
+          -d '{"text": "Create forecasts"}'

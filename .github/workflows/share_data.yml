@@ -11,26 +11,14 @@ jobs:
       fail-fast: false        # one failing target doesn't stop the others
       matrix:
         include:
-          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers
-            folders: "processed"
-            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_URL
-            token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Full
             folders: "processed"
             url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_FULL_URL
             token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_FULL_TOKEN
-          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Interventions
-            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries"
-            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_URL
-            token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Interventions-Full
             folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries"
             url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_FULL_URL
             token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_INTERVENTIONS_FULL_TOKEN
-          - target_repo: kilianvolmer/Ebola-Forecast-Claude-all-data
-            folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
-            url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_URL
-            token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-all-data-Full
             folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
             url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_FULL_URL
@@ -60,9 +48,23 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "Sync ${{ matrix.folders }} from ${GITHUB_REPOSITORY} @ ${GITHUB_SHA::7}"
           git push
-          curl -X POST "$URL" \
+          curl -sS --fail-with-body -X POST "$URL" \
           -H "Authorization: Bearer $CLAUDE_TOKEN" \
           -H "anthropic-version: 2023-06-01" \
           -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
           -H "Content-Type: application/json" \
           -d '{"text": "Create forecasts"}'
+
+  start_delay: 
+    needs: sync
+    runs-on: ubuntu-latest
+    steps: 
+      - name: start delay
+        env:
+          TOKEN: ${{ secrets.CF_TRIGGER_TOKEN }}
+          URL: ${{ secrets.CF_TRIGGER_URL }}
+        run: |
+          curl -sS --fail-with-body -X POST "$URL" \
+          -H "Authorization: Bearer $TOKEN" \
+          -H "Content-Type: application/json" \
+          -d '{"delayMinutes": 300}'
