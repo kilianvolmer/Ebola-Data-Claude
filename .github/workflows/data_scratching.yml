@@ -30,16 +30,32 @@ jobs:
         pip install flake8 pytest
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Fetch AfricaCDC
+      continue-on-error: true
+      id: africacdc
       run: python scripts/collect_AfricaCDC_reports.py
     - name: Fetch AfricanWHO
+      continue-on-error: true
+      id: africanwho
       run: python scripts/collect_AfricanWHO_reports.py
     - name: Fetch INSP
+      continue-on-error: true
+      id: insp
       run: python scripts/collect_INSP_reports.py
     - name: Extract numerical data DRC
+      continue-on-error: true
+      id: numdrc
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: python scripts/collect_numerical_data_DRC.py
     - name: Extract numerical data Uganda
+      continue-on-error: true
+      id: numuganda
       run: python scripts/collect_numerical_data_uganda.py
     - name: Extract mobility data
+      continue-on-error: true
+      id: mobil
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: python scripts/collect_mobility_data.py check
     - name: Get current date
       id: date
@@ -77,3 +93,6 @@ jobs:
           -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
           -H "Content-Type: application/json" \
           -d '{"text": "Run analyze scripts"}'
+    - name: Fail if any script fails
+      if: steps.africacdc.outcome == 'failure' || steps.africanwho.outcome == 'failure' || steps.insp.outcome == 'failure' || steps.mobil.outcome == 'failure' || steps.numdrc.outcome == 'failure' || steps.numuganda.outcome == 'failure'
+      run: exit 1

@@ -26,6 +26,7 @@ import argparse
 import csv
 import io
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -38,6 +39,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Iterable
+from urllib.parse import urlparse
 
 import requests
 
@@ -56,6 +58,7 @@ GITHUB_PROCESSED_RAW_BASE_URL = (
     "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/"
     "data/insp_sitrep/processed/"
 )
+GITHUB_AUTH_HOSTS = {"api.github.com", "raw.githubusercontent.com", "github.com"}
 DEFAULT_GITHUB_OUT_DIR = "data/raw/DRC_numerical_data_github_csvs"
 DEFAULT_COMBINED_OUT = "data/processed/DRC_numerical_data_daily.csv"
 DEFAULT_METADATA = "data/processed/DRC_numerical_data_daily_metadata.json"
@@ -138,14 +141,26 @@ def save_json(path: Path, data: dict) -> None:
     atomic_write_text(path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
+def github_auth_headers(url: str) -> dict[str, str]:
+    """Bearer auth for GitHub hosts only, so the token never reaches insp.cd.
+
+    The session is shared with the INSP website scrape, so the header is attached
+    per request instead of in make_session().
+    """
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and urlparse(url).hostname in GITHUB_AUTH_HOSTS:
+        return {"Authorization": f"Bearer {token}"}
+    return {}
+
+
 def request_json(session: requests.Session, url: str) -> list | dict:
-    response = session.get(url, timeout=REQUEST_TIMEOUT)
+    response = session.get(url, timeout=REQUEST_TIMEOUT, headers=github_auth_headers(url))
     response.raise_for_status()
     return response.json()
 
 
 def request_bytes(session: requests.Session, url: str) -> bytes:
-    response = session.get(url, timeout=REQUEST_TIMEOUT)
+    response = session.get(url, timeout=REQUEST_TIMEOUT, headers=github_auth_headers(url))
     response.raise_for_status()
     return response.content
 

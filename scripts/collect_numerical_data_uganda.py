@@ -330,6 +330,25 @@ def write_metadata(
     atomic_write_text(path, json.dumps(payload, indent=2, ensure_ascii=False))
 
 
+def has_usable_existing_outputs(
+    snapshot_csv: Path,
+    cases_csv: Path,
+    metadata_path: Path,
+) -> bool:
+    if not snapshot_csv.is_file() or not cases_csv.is_file() or not metadata_path.is_file():
+        return False
+    try:
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    return bool(
+        read_csv(snapshot_csv)
+        and read_csv(cases_csv)
+        and isinstance(metadata, dict)
+        and metadata.get("dashboard_as_of_date")
+    )
+
+
 def cache_raw(raw_dir: Path, html_text: str, stats_text: str, fetched_at: str) -> tuple[Path, Path]:
     renderable_html_path = raw_dir / "homepage_renderable.html"
     stats_path = raw_dir / "api_stats.json"
@@ -347,8 +366,18 @@ def main() -> int:
     checked_at = datetime.now(timezone.utc).isoformat()
 
     session = make_session()
-    html_text = request_text(session, BASE_URL)
-    stats_text = request_text(session, STATS_URL)
+    try:
+        html_text = request_text(session, BASE_URL)
+        stats_text = request_text(session, STATS_URL)
+    except RuntimeError as exc:
+        if has_usable_existing_outputs(snapshot_csv, cases_csv, metadata_path):
+            print(
+                "Uganda dashboard fetch failed; keeping existing archived "
+                f"Uganda outputs: {exc}",
+                file=sys.stderr,
+            )
+            return 0
+        raise
     snapshot_fields, snapshot_meta = parse_snapshot(html_text)
     case_rows = parse_case_series(stats_text)
     snapshot_row = snapshot_to_wide_row(snapshot_fields, snapshot_meta["as_of_date"])
