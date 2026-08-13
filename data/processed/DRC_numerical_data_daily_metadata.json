@@ -5,34 +5,34 @@
     "local_dir": "data/raw/DRC_numerical_data_github_csvs",
     "files": {
       "insp_sitrep__national_cumulative_confirmed_cases__daily.csv": {
-        "sha": "84ecc873ff5b19120bf99eb0804aedba2845d9a4",
+        "sha": "1be4b41837de86406fc55ba5159243f3898c99cd",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "column": "national_cumulative_confirmed_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-09",
-        "latest_value": 4381
+        "latest_date": "2026-08-10",
+        "latest_value": 4449
       },
       "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv": {
-        "sha": "8d7604ef3b994cd024cfb5e0a6812c25ce9885d1",
+        "sha": "04236a8356641cff8b406231a7ff95a5c9969dff",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "column": "national_cumulative_confirmed_deaths",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-09",
-        "latest_value": 2011
+        "latest_date": "2026-08-10",
+        "latest_value": 2061
       },
       "insp_sitrep__national_cumulative_recovered_cases__daily.csv": {
-        "sha": "ed8409a662160066a9bd4e6e47a3e66ef1f5bb0a",
+        "sha": "25a71a5349ba82916f5a8eb403c63ce89556de8b",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "column": "national_cumulative_recovered_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-09",
-        "latest_value": 869
+        "latest_date": "2026-08-10",
+        "latest_value": 886
       },
       "insp_sitrep__national_cumulative_suspected_cases__daily.csv": {
         "sha": "79ff379febdf2e0d2928bce06f9befbaed4e81b6",
@@ -55,14 +55,14 @@
         "latest_value": 91
       },
       "insp_sitrep__national_suspected_cases_in_isolation__daily.csv": {
-        "sha": "b254238ed6e6758b7e071e3f0def99da3a328d1f",
+        "sha": "20d219d55b07a9d92b01e3686aa1dd49750b8811",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "column": "national_suspected_cases_in_isolation",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-09",
-        "latest_value": 704
+        "latest_date": "2026-08-10",
+        "latest_value": 716
       },
       "insp_sitrep__national_suspected_cases_under_investigation__daily.csv": {
         "sha": "fdd79476434c245a5adfd78e659f170e309c08c7",
