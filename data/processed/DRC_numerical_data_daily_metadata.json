@@ -94,11 +94,11 @@
   "insp_fallback": {
     "needed": true,
     "nom": "DRC",
-    "date": "2026-08-14",
+    "date": "2026-08-15",
     "values": {
-      "national_cumulative_confirmed_cases": "4843",
-      "national_cumulative_confirmed_deaths": "777",
-      "national_cumulative_recovered_cases": "2272"
+      "national_cumulative_confirmed_cases": "4945",
+      "national_cumulative_confirmed_deaths": "2325",
+      "national_cumulative_recovered_cases": "1040"
     },
     "missing_columns": [
       "national_cumulative_suspected_cases",
@@ -111,10 +111,10 @@
       "national_cumulative_confirmed_deaths",
       "national_cumulative_recovered_cases"
     ],
-    "post_url": "https://insp.cd/sitrep-n092-mvebdb-14-08-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_092_14_08_2026.pdf",
-    "filename": "2026-08-14_INSP_report.pdf",
-    "report_number": "92",
+    "post_url": "https://insp.cd/sitrep-n093-mvebdb-15-08-2026/",
+    "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_093_15_08_2026.pdf",
+    "filename": "2026-08-15_INSP_report.pdf",
+    "report_number": "93",
     "downloaded_report": false
   },
   "insp_gap_fallbacks": [
@@ -361,6 +361,32 @@
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_092_14_08_2026.pdf",
       "filename": "2026-08-14_INSP_report.pdf",
       "report_number": "92",
+      "downloaded_report": false
+    },
+    {
+      "needed": true,
+      "nom": "DRC",
+      "date": "2026-08-15",
+      "values": {
+        "national_cumulative_confirmed_cases": "4945",
+        "national_cumulative_confirmed_deaths": "2325",
+        "national_cumulative_recovered_cases": "1040"
+      },
+      "missing_columns": [
+        "national_cumulative_suspected_cases",
+        "national_cumulative_suspected_deaths",
+        "national_suspected_cases_in_isolation",
+        "national_suspected_cases_under_investigation"
+      ],
+      "grid_indicators_found": [
+        "national_cumulative_confirmed_cases",
+        "national_cumulative_confirmed_deaths",
+        "national_cumulative_recovered_cases"
+      ],
+      "post_url": "https://insp.cd/sitrep-n093-mvebdb-15-08-2026/",
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_093_15_08_2026.pdf",
+      "filename": "2026-08-15_INSP_report.pdf",
+      "report_number": "93",
       "downloaded_report": false
     }
   ]
