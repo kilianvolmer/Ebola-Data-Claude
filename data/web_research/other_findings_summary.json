@@ -218,7 +218,8 @@
       "Africanews",
       "Health Policy Watch",
       "ABC News (AP)",
-      "NBC News"
+      "NBC News",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -319,6 +320,15 @@
         "date_published": "2026-08-17",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/africacdc/videos/the-ebo-pep-clinical-trial-has-officially-launched-in-the-democratic-republic-of/1014316054848936/",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
@@ -328,7 +338,7 @@
     "starting_date": null,
     "end_date": "2026-08-17",
     "topic": "response funding pledges and appeals as reported",
-    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement.",
+    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement. Trial-specific financing reported on social media (retrieved 18 August 2026): Africa CDC's Facebook page, announcing the launch of the EBO-PEP post-exposure prophylaxis trial (the retrieved view shows no date), states that Africa CDC is contributing US$1 million directly to that trial and is helping to mobilise a further US$5 million from the DR Congo and South Africa. This is earmarked research financing announced by the funder itself rather than a component of the response appeal figures above, and no disbursement is confirmed in the post.",
     "direction": null,
     "confidence": "high"
   },
@@ -472,7 +482,8 @@
   },
   {
     "source": [
-      "YouTube"
+      "YouTube",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -483,6 +494,15 @@
         "date_published": "2026-05-24",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/anadoluagencyfr/posts/des-habitants-ont-incendi%C3%A9-un-centre-de-traitement-ebola-soutenu-par-m%C3%A9decins-sa/1304791148408084/",
+        "date_published": "2026-05-25",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -492,7 +512,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "discrete arson incident at an MSF treatment centre with patients absconding",
-    "finding_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that a Medecins Sans Frontieres Ebola treatment centre in Mongbwalu, Ituri, was burned down by angry residents - described as the second treatment centre destroyed in one week - and that 18 suspected Ebola patients fled the facility into surrounding communities and could not subsequently be traced by health officials; doctors also fled. The video (roughly 18,700 views at the time of access) attributes some of the tension to funeral restrictions. Recorded here as a discrete incident with an untraced-patient consequence; the community-acceptance angle is recorded separately. The source is a secondary aggregator rather than a first-hand or local outlet, and the specific figure of 18 absconding patients was not corroborated by any other source processed in this run.",
+    "finding_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that a Medecins Sans Frontieres Ebola treatment centre in Mongbwalu, Ituri, was burned down by angry residents - described as the second treatment centre destroyed in one week - and that 18 suspected Ebola patients fled the facility into surrounding communities and could not subsequently be traced by health officials; doctors also fled. The video (roughly 18,700 views at the time of access) attributes some of the tension to funeral restrictions. Recorded here as a discrete incident with an untraced-patient consequence; the community-acceptance angle is recorded separately. The source is a secondary aggregator rather than a first-hand or local outlet, and the specific figure of 18 absconding patients was not corroborated by any other source processed in this run. Corroboration from a wire agency's social account, retrieved 18 August 2026: Anadolu Agency's French-language Facebook page posted on 25 May 2026 (French) that residents had burned an Ebola treatment centre supported by Medecins Sans Frontieres in eastern DR Congo and that 13 suspected patients had fled and remained untraceable, calling it the second attack on Ebola-related health infrastructure within a week. The incident and the untraced-patient consequence are therefore confirmed by a second, independent source, but the number of absconding patients differs (13 versus the 18 given by the aggregator video) and the Anadolu post does not name the locality, so the exact figure remains unresolved.",
     "direction": null,
     "confidence": "low"
   },
@@ -1395,6 +1415,33 @@
     "end_date": null,
     "topic": "notable incident: suspected imported case investigated in Israel",
     "finding_description": "Al Jazeera (11 August 2026) reports that Israel's health ministry was alerted to a possible Ebola case in a person who had arrived from the DRC, that the person was placed in isolation and that test results were expected within about 24 hours. The article does not report the outcome and no other outlet retrieved in this run followed the case up, so it should be treated as an unresolved alert rather than a confirmed exported case.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "EDMO Belux (AFP Afrique fact-check)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Liberia",
+      "Ghana",
+      "Sierra Leone"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "misinformation dynamic: false claims of spread to West Africa and reuse of old images",
+    "finding_description": "MISINFORMATION - the claims below are false and are recorded because they circulated, not because they are true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) reports that posts on TikTok and other platforms falsely asserted the 2026 Bundibugyo outbreak had reached Liberia, Ghana and Sierra Leone, and that old or out-of-context photographs were repeatedly reused to illustrate the current outbreak, feeding fear. No cases were reported in those countries in this outbreak. Recorded here rather than in the acceptance file because the claims concern countries outside the affected zones and carry no direct read on care-seeking or intervention acceptance in DR Congo or Uganda; the fact-check gives no reach figures for the individual posts, so confidence is low.",
     "direction": null,
     "confidence": "low"
   }

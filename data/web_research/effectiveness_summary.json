@@ -765,7 +765,9 @@
     "source": [
       "Radio Okapi",
       "X/Twitter",
-      "YouTube"
+      "YouTube",
+      "Facebook",
+      "U-Report (UNICEF poll)"
     ],
     "source_history": [
       {
@@ -857,6 +859,42 @@
         "date_published": "2026-06-05",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2085261266021478891",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/UNICEFRDC/posts/afin-de-mieux-diffuser-linformation-sur-ebola-et-de-recueillir-les-t%C3%A9moignages-d/1427955539379071/",
+        "date_published": "2026-06-15",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "U-Report (UNICEF poll)",
+        "source_type": "social_media",
+        "url": "https://www.medangel.org/young-community-volunteers-ebola/",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/TazamaFact/status/2059237853725401579",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -869,7 +907,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "risk communication and community engagement (RCCE)",
-    "effectiveness_description": "Radio Okapi (27 July 2026) reported North Kivu civil society criticising humanitarian interventions as short-term and fragmented, lacking a sustainable strategy and structural strengthening of local health systems, and calling for village chiefs, notables and opinion leaders to be brought into the response to rebuild trust; they argued the infection curve is still reversible with an immediate refocus on community engagement and basic health infrastructure. Radio Okapi (20 July 2026) reported CONAFOD-RDC arguing that medical progress will not be enough without genuine community engagement, and urging direct funding to local structures as the only actors able to build lasting trust with populations. Both pieces present current RCCE as insufficient rather than absent. Social-media sources document the specific RCCE activities under way and their limits: DRC's Institut National de Sante Publique posted on X (25 June 2026, French) that its public health emergency operations centre was running a 24-29 June workshop, with US government support via IMA, to update the picture-box communication tools used by community actors, explicitly to improve community adherence. An Al Jazeera English YouTube report of 26 May 2026 said health workers were trying to reduce deep public mistrust by involving families in safe burials, while noting unsafe funerals, misinformation and attacks on treatment centres continued to hamper the response; the report gives no outcome data on whether family involvement improved burial acceptance. A further Al Jazeera English YouTube report from Bunia (2 July 2026) describes counter-misinformation work through community volunteers, local transport workers relaying public-health messages and government billboards urging early treatment-seeking, but frames mistrust and misinformation as still widespread at that date. Two further social posts document high-level RCCE effort and its framing. The WHO Director-General's X account published an open letter on 28 May 2026 addressed to the people of DR Congo and especially of Ituri, opening with greetings in Swahili and Lingala and stating explicitly that he was writing not as an official but as a person - a deliberate trust-building register aimed at affected communities rather than at institutions. Vox Africa's X account reported on 2 June 2026 (French) that during his visit to Bunia the WHO Director-General called for reinforced mobilisation of communities to slow the spread. Both show senior-level RCCE investment in Ituri in late May and early June; neither reports any measured change in community behaviour as a result, so they document input rather than effect. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Additional institutional social-media signal on the RCCE approach retrieved on 11 August 2026. The DRC Ministry of Communication and Media's X account used its 28 June 2026 situation point (French) to carry explicit anti-rumour messaging - urging people to rely exclusively on information issued by the health authorities, stating that \"rumours put lives in danger\", advising immediate consultation at a health centre on sudden fever, intense fatigue, vomiting, diarrhoea or unexplained bleeding, and promoting the free 151 hotline; the same wording recurs in later situation points. The WHO Regional Director for Africa (19 June 2026) set out the intended channel mix as traditional, faith, women's and youth leaders plus local NGOs, and the WHO Director-General posted on 5 June 2026 (English) that the keys to ending the outbreak were government leadership, community ownership, one budget/one plan/one report partnership, and building trust in affected communities. These posts document intent and message content, not reach or behaviour change; none reports audience, recall or any measured shift, and they sit alongside the facility attacks recorded in the acceptance file over the same period.",
+    "effectiveness_description": "Radio Okapi (27 July 2026) reported North Kivu civil society criticising humanitarian interventions as short-term and fragmented, lacking a sustainable strategy and structural strengthening of local health systems, and calling for village chiefs, notables and opinion leaders to be brought into the response to rebuild trust; they argued the infection curve is still reversible with an immediate refocus on community engagement and basic health infrastructure. Radio Okapi (20 July 2026) reported CONAFOD-RDC arguing that medical progress will not be enough without genuine community engagement, and urging direct funding to local structures as the only actors able to build lasting trust with populations. Both pieces present current RCCE as insufficient rather than absent. Social-media sources document the specific RCCE activities under way and their limits: DRC's Institut National de Sante Publique posted on X (25 June 2026, French) that its public health emergency operations centre was running a 24-29 June workshop, with US government support via IMA, to update the picture-box communication tools used by community actors, explicitly to improve community adherence. An Al Jazeera English YouTube report of 26 May 2026 said health workers were trying to reduce deep public mistrust by involving families in safe burials, while noting unsafe funerals, misinformation and attacks on treatment centres continued to hamper the response; the report gives no outcome data on whether family involvement improved burial acceptance. A further Al Jazeera English YouTube report from Bunia (2 July 2026) describes counter-misinformation work through community volunteers, local transport workers relaying public-health messages and government billboards urging early treatment-seeking, but frames mistrust and misinformation as still widespread at that date. Two further social posts document high-level RCCE effort and its framing. The WHO Director-General's X account published an open letter on 28 May 2026 addressed to the people of DR Congo and especially of Ituri, opening with greetings in Swahili and Lingala and stating explicitly that he was writing not as an official but as a person - a deliberate trust-building register aimed at affected communities rather than at institutions. Vox Africa's X account reported on 2 June 2026 (French) that during his visit to Bunia the WHO Director-General called for reinforced mobilisation of communities to slow the spread. Both show senior-level RCCE investment in Ituri in late May and early June; neither reports any measured change in community behaviour as a result, so they document input rather than effect. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Additional institutional social-media signal on the RCCE approach retrieved on 11 August 2026. The DRC Ministry of Communication and Media's X account used its 28 June 2026 situation point (French) to carry explicit anti-rumour messaging - urging people to rely exclusively on information issued by the health authorities, stating that \"rumours put lives in danger\", advising immediate consultation at a health centre on sudden fever, intense fatigue, vomiting, diarrhoea or unexplained bleeding, and promoting the free 151 hotline; the same wording recurs in later situation points. The WHO Regional Director for Africa (19 June 2026) set out the intended channel mix as traditional, faith, women's and youth leaders plus local NGOs, and the WHO Director-General posted on 5 June 2026 (English) that the keys to ending the outbreak were government leadership, community ownership, one budget/one plan/one report partnership, and building trust in affected communities. These posts document intent and message content, not reach or behaviour change; none reports audience, recall or any measured shift, and they sit alongside the facility attacks recorded in the acceptance file over the same period. Additional RCCE coverage and one output measure, from social sources retrieved on 18 August 2026. The DRC Ministry of Communication and Media's X situation point of 4 August 2026 (French) states that risk-communication and community-engagement activities were continuing, with more than 12,000 people sensitised, 36 community radios mobilised, 16 rumours clarified and 96.6 percent of travellers checked at entry and control points; the post attaches no period to the sensitisation figure, so it cannot be read as either a cumulative total or a daily rate. UNICEF's DR Congo Facebook page posted on 15 June 2026 (French) that it was supporting the health ministry by training community relays who work door to door, both to spread information about Ebola and to collect community testimonies, and that 160,000 households had been reached across three provinces at that date (about 212 reactions, 9 comments, 8 shares); one commenter argued that U-Report members are overwhelmingly young and educated and asked for their risk-communication capacity to be built up. A Gavi VaccinesWork account of the same programme (republished 27 July 2026) puts the deployment at more than 1,600 community health workers across three eastern provinces reaching more than 160,000 households, and reports the only output measure found for this work: in Ituri, volunteers deployed across all 36 health zones contributed to more than 650 suspected cases being reported from within communities. That links RCCE activity to case detection, not to reduced transmission. A Congolese fact-checking account also circulated explainer material on X aimed at understanding the epidemic, untangling rumours and setting out the real precautions (the retrieved view did not establish the post date), indicating that local fact-checking outlets are active alongside the official response. Text of the X items is taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -1306,7 +1344,8 @@
     "source": [
       "RTNC",
       "Actualite.cd",
-      "Radio Okapi"
+      "Radio Okapi",
+      "X/Twitter"
     ],
     "source_history": [
       {
@@ -1344,6 +1383,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2085261266021478891",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1356,7 +1404,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "entry and exit point screening scale-up",
-    "effectiveness_description": "RTNC (2 August 2026) reports Dr Theophile Ponde, head of the control pillar for entry and exit points, announcing in Bunia on Saturday 1 August that sanitary control posts are being progressively reinforced at official barriers and along main circulation routes, with placement guided by mapping of the highest-risk zones, and urging the public to cooperate with response teams. Actualite.cd (2 August), reporting on the 95th council of ministers of 31 July, says Health Minister Samuel Roger Kamba announced intensified field surveillance and strengthened health checks at entry points and checkpoints. Neither report gives coverage figures, numbers of people screened, or any evidence that screening has detected cases or reduced spread, so effectiveness cannot be assessed from this reporting. Screening has since been extended to river traffic toward the capital, and one coverage figure has been published. Radio Okapi (10 August 2026, French) reports that a vessel carrying more than 200 passengers was stopped about 65 kilometres from Kinshasa on the Congo River on 6 August after a suspected Ebola-related death on board, and released on 7 August after seven symptomatic passengers all tested negative; Health Minister Roger Kamba, speaking on 9 August, said a permanent screening post has been established at that point, that every boat heading downstream to Kinshasa will now be inspected, and that new health declaration forms record departure times, passenger numbers and health concerns, describing the resulting monitoring as much more robust. Radio Okapi (6 August 2026, French) separately reports the US State Department crediting Washington-funded programmes with 8.6 million screenings to date - a cumulative activity count with no indication of how many cases were detected by screening, so effectiveness still cannot be judged.",
+    "effectiveness_description": "RTNC (2 August 2026) reports Dr Theophile Ponde, head of the control pillar for entry and exit points, announcing in Bunia on Saturday 1 August that sanitary control posts are being progressively reinforced at official barriers and along main circulation routes, with placement guided by mapping of the highest-risk zones, and urging the public to cooperate with response teams. Actualite.cd (2 August), reporting on the 95th council of ministers of 31 July, says Health Minister Samuel Roger Kamba announced intensified field surveillance and strengthened health checks at entry points and checkpoints. Neither report gives coverage figures, numbers of people screened, or any evidence that screening has detected cases or reduced spread, so effectiveness cannot be assessed from this reporting. Screening has since been extended to river traffic toward the capital, and one coverage figure has been published. Radio Okapi (10 August 2026, French) reports that a vessel carrying more than 200 passengers was stopped about 65 kilometres from Kinshasa on the Congo River on 6 August after a suspected Ebola-related death on board, and released on 7 August after seven symptomatic passengers all tested negative; Health Minister Roger Kamba, speaking on 9 August, said a permanent screening post has been established at that point, that every boat heading downstream to Kinshasa will now be inspected, and that new health declaration forms record departure times, passenger numbers and health concerns, describing the resulting monitoring as much more robust. Radio Okapi (6 August 2026, French) separately reports the US State Department crediting Washington-funded programmes with 8.6 million screenings to date - a cumulative activity count with no indication of how many cases were detected by screening, so effectiveness still cannot be judged. Institutional social-media datapoint retrieved on 18 August 2026: the DRC Ministry of Communication and Media's X situation point of 4 August 2026 (French) states that 96.6 percent of travellers were checked at entry and control points. The post does not say how many points were operating, over what period the figure is computed, what share of routes they cover, or whether any case was detected through screening, so a high stated coverage rate cannot be read as effectiveness; it also sits alongside civil-society complaints, reported elsewhere, that checks on the Mahagi-Kisangani axes are inadequate. Post text taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -1973,5 +2021,41 @@
     "effectiveness_description": "TIME (22 July 2026) reports that where response teams brought community leaders into planning and decision-making, resistance diminished and cooperation increased, citing Kigonze camp near Bunia as its example, and quotes an expert saying that one day of interrupted operations has a large effect on how the disease spreads. The evidence is qualitative and drawn from interviews rather than from measured coverage or incidence, and the same article reports dozens of attacks on facilities and teams elsewhere, so the finding is a local indication that engagement can work rather than a national assessment.",
     "direction": "partially_working",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter",
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/DrTedros/status/2077049638251540981",
+        "date_published": "2026-07-14",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/africacdc/videos/the-ebo-pep-clinical-trial-has-officially-launched-in-the-democratic-republic-of/1014316054848936/",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-07-14",
+    "end_date": null,
+    "topic": "EBO-PEP post-exposure prophylaxis trial in high-risk contacts",
+    "effectiveness_description": "The WHO Director-General's X account announced on 14 July 2026 (English) the launch of EBO-PEP, described as the first clinical trial evaluating post-exposure prophylaxis with the oral antiviral obeldesivir for Ebola disease caused by Bundibugyo virus, saying that if it proves effective among high-risk contacts after exposure it could mark a major step forward in prevention. Africa CDC's Facebook page separately posted (the retrieved view shows no date) that the trial had officially launched in the DR Congo and Uganda, that it targets people with high-risk exposure, that post-exposure prophylaxis could be an important new tool to protect health workers, families and communities, and that the trial is led by INRB Kinshasa with ANRS MIE/Inserm and ALIMA, with Africa CDC contributing US$1 million directly and helping mobilise a further US$5 million from the DR Congo and South Africa. Neither post reports enrolment to date, a target sample size, refusal rates or any consent or acceptance data, and no efficacy data exist. This is distinct from the PARTNERS therapeutic trial recorded separately: EBO-PEP recruits asymptomatic contacts rather than confirmed patients, so its throughput depends on contact-tracing performance and on contacts' willingness to take a prophylactic drug - both of which are recorded elsewhere in these files as weak points and neither of which is measured in these posts. Text of the X post is taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
+    "direction": "too_early",
+    "confidence": "med"
   }
 ]
