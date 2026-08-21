@@ -5,34 +5,34 @@
     "local_dir": "data/raw/DRC_numerical_data_github_csvs",
     "files": {
       "insp_sitrep__national_cumulative_confirmed_cases__daily.csv": {
-        "sha": "63c00b1099fb8a35b583ca342ee6071658470bd2",
+        "sha": "5b459d8468d9b7b28ed9aabc73701d02a9794355",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "column": "national_cumulative_confirmed_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-15",
-        "latest_value": 4945
+        "latest_date": "2026-08-17",
+        "latest_value": 5105
       },
       "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv": {
-        "sha": "4e83015a0030034a7d0d5020405c6c530ddd1490",
+        "sha": "e5895949c41b2edea3991c5675319842706455a6",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "column": "national_cumulative_confirmed_deaths",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-15",
-        "latest_value": 2325
+        "latest_date": "2026-08-17",
+        "latest_value": 2420
       },
       "insp_sitrep__national_cumulative_recovered_cases__daily.csv": {
-        "sha": "01288eb01e95b2ea7a9339884aeb44384336ea26",
+        "sha": "75432ab3485e0b810ee6ed4c6ad3c19bf2442a5c",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "column": "national_cumulative_recovered_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-15",
-        "latest_value": 1040
+        "latest_date": "2026-08-17",
+        "latest_value": 1091
       },
       "insp_sitrep__national_cumulative_suspected_cases__daily.csv": {
         "sha": "79ff379febdf2e0d2928bce06f9befbaed4e81b6",
@@ -55,14 +55,14 @@
         "latest_value": 91
       },
       "insp_sitrep__national_suspected_cases_in_isolation__daily.csv": {
-        "sha": "f060b8c1fdb806fcc61a199b173d97a4fdbecd95",
+        "sha": "2ebd3adb9f8f8fe85e0c5d589eca9f7f24952568",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "column": "national_suspected_cases_in_isolation",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-08-15",
-        "latest_value": 730
+        "latest_date": "2026-08-17",
+        "latest_value": 782
       },
       "insp_sitrep__national_suspected_cases_under_investigation__daily.csv": {
         "sha": "fdd79476434c245a5adfd78e659f170e309c08c7",
@@ -94,22 +94,26 @@
   "insp_fallback": {
     "needed": true,
     "nom": "DRC",
-    "date": "2026-08-15",
-    "values": {},
+    "date": "2026-08-18",
+    "values": {
+      "national_cumulative_confirmed_cases": "5208",
+      "national_cumulative_recovered_cases": "2476"
+    },
     "missing_columns": [
+      "national_cumulative_confirmed_deaths",
       "national_cumulative_suspected_cases",
       "national_cumulative_suspected_deaths",
+      "national_suspected_cases_in_isolation",
       "national_suspected_cases_under_investigation"
     ],
     "grid_indicators_found": [
       "national_cumulative_confirmed_cases",
-      "national_cumulative_confirmed_deaths",
       "national_cumulative_recovered_cases"
     ],
-    "post_url": "https://insp.cd/sitrep-n093-mvebdb-15-08-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_093_15_08_2026.pdf",
-    "filename": "2026-08-15_INSP_report.pdf",
-    "report_number": "93",
+    "post_url": "https://insp.cd/sitrep-n096-mvebdb-18-08-2026/",
+    "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/96.pdf",
+    "filename": "2026-08-18_INSP_report.pdf",
+    "report_number": "96",
     "downloaded_report": false
   },
   "insp_gap_fallbacks": [
@@ -356,6 +360,56 @@
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_092_14_08_2026.pdf",
       "filename": "2026-08-14_INSP_report.pdf",
       "report_number": "92",
+      "downloaded_report": false
+    },
+    {
+      "needed": true,
+      "nom": "DRC",
+      "date": "2026-08-18",
+      "values": {
+        "national_cumulative_confirmed_cases": "5208",
+        "national_cumulative_recovered_cases": "2476"
+      },
+      "missing_columns": [
+        "national_cumulative_confirmed_deaths",
+        "national_cumulative_suspected_cases",
+        "national_cumulative_suspected_deaths",
+        "national_suspected_cases_in_isolation",
+        "national_suspected_cases_under_investigation"
+      ],
+      "grid_indicators_found": [
+        "national_cumulative_confirmed_cases",
+        "national_cumulative_recovered_cases"
+      ],
+      "post_url": "https://insp.cd/sitrep-n096-mvebdb-18-08-2026/",
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/96.pdf",
+      "filename": "2026-08-18_INSP_report.pdf",
+      "report_number": "96",
+      "downloaded_report": false
+    },
+    {
+      "needed": true,
+      "nom": "DRC",
+      "date": "2026-08-16",
+      "values": {
+        "national_cumulative_confirmed_cases": "5021",
+        "national_cumulative_recovered_cases": "1061"
+      },
+      "missing_columns": [
+        "national_cumulative_confirmed_deaths",
+        "national_cumulative_suspected_cases",
+        "national_cumulative_suspected_deaths",
+        "national_suspected_cases_in_isolation",
+        "national_suspected_cases_under_investigation"
+      ],
+      "grid_indicators_found": [
+        "national_cumulative_confirmed_cases",
+        "national_cumulative_recovered_cases"
+      ],
+      "post_url": "https://insp.cd/sitrep-n094-mvebdb-16-08-2026/",
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/94.pdf",
+      "filename": "2026-08-16_INSP_report.pdf",
+      "report_number": "94",
       "downloaded_report": false
     }
   ]
