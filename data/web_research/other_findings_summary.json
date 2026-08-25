@@ -15,7 +15,8 @@
       "EconomieMatin",
       "The Irish Times",
       "The Canadian Press News (AP)",
-      "Arab News (Reuters)"
+      "Arab News (Reuters)",
+      "X/Twitter"
     ],
     "source_history": [
       {
@@ -188,6 +189,15 @@
         "date_published": "2026-08-04",
         "date_accessed": "2026-08-25",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2091135769242935636",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -197,9 +207,9 @@
       "Tshopo"
     ],
     "starting_date": "2026-07-21",
-    "end_date": "2026-08-15",
+    "end_date": "2026-08-20",
     "topic": "reporting discrepancy: contact-tracing coverage",
-    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved. The spread widened again in mid-August. Radio Okapi (11 August 2026) reported 84.6 percent of contacts under monitoring; Outlook India (14 August 2026) reported national coverage above 85 percent but Haut-Uele at 58 percent; EconomieMatin (3 August 2026) reported only about 13,000 of an estimated 130,000 contacts under follow-up, roughly a tenth. On the detection axis, Associated Press copy carried by ABC News (15 August 2026) again gives 60 to 70 percent of new cases arising outside monitored contacts while the Irish Times (4 August 2026) gives over 80 percent. Both axes remain unreconciled by any outlet, and the coverage percentages and the detection percentages continue to point in opposite directions about whether tracing is functioning. The gap widened again in the third and fourth weeks of August 2026 and now spans a factor of five on the same metric family. Associated Press copy carried by The Canadian Press News (21 August 2026) puts the contact-tracing rate at 16 percent of expected contacts and says less than 10 percent of cases are coming from known contacts against a stated 90-95 percent control benchmark, while Al Jazeera (24 August 2026) reports tracing improving sharply from 30 percent in June to more than 85 percent. Reuters copy carried by Arab News (4 August 2026) sits between them with about 17,000 contacts under monitoring and roughly 80 percent receiving daily check-ups. Neither the AP nor the Al Jazeera version acknowledges the other figure, and neither states its denominator explicitly. Flagged as unresolved.",
+    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved. The spread widened again in mid-August. Radio Okapi (11 August 2026) reported 84.6 percent of contacts under monitoring; Outlook India (14 August 2026) reported national coverage above 85 percent but Haut-Uele at 58 percent; EconomieMatin (3 August 2026) reported only about 13,000 of an estimated 130,000 contacts under follow-up, roughly a tenth. On the detection axis, Associated Press copy carried by ABC News (15 August 2026) again gives 60 to 70 percent of new cases arising outside monitored contacts while the Irish Times (4 August 2026) gives over 80 percent. Both axes remain unreconciled by any outlet, and the coverage percentages and the detection percentages continue to point in opposite directions about whether tracing is functioning. The gap widened again in the third and fourth weeks of August 2026 and now spans a factor of five on the same metric family. Associated Press copy carried by The Canadian Press News (21 August 2026) puts the contact-tracing rate at 16 percent of expected contacts and says less than 10 percent of cases are coming from known contacts against a stated 90-95 percent control benchmark, while Al Jazeera (24 August 2026) reports tracing improving sharply from 30 percent in June to more than 85 percent. Reuters copy carried by Arab News (4 August 2026) sits between them with about 17,000 contacts under monitoring and roughly 80 percent receiving daily check-ups. Neither the AP nor the Al Jazeera version acknowledges the other figure, and neither states its denominator explicitly. Flagged as unresolved. The divergence widened again on 20 August 2026, when the DRC Ministry of Communication and Media posted on X (French) that contact-tracing follow-up had reached 85.5 percent, above the national target of 85 percent - a figure computed on contacts already registered, and not comparable with the far lower coverage reported by international outlets against an estimate of contacts that should have been traced.",
     "direction": null,
     "confidence": "high"
   },
@@ -1536,7 +1546,8 @@
     "source": [
       "Al Jazeera",
       "Deutsche Welle (via allAfrica)",
-      "Euronews"
+      "Euronews",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -1565,6 +1576,15 @@
         "date_published": "2026-08-24",
         "date_accessed": "2026-08-25",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/RFI/posts/-cent-uni%C3%A8me-jour-de-l%C3%A9pid%C3%A9mie-debola-en-r%C3%A9publique-d%C3%A9mocratique-du-congo-la-cro/1566404868862335/",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1576,7 +1596,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "reporting discrepancy: number of attacks on Ebola responders",
-    "finding_description": "Three outlets published attack tallies within four days that differ by more than a factor of two and use different scopes and windows. Al Jazeera (21 August 2026), citing UN Senior Ebola Coordinator Julien Harneis, reported more than 260 attacks on health workers in the past six months with eight health workers killed - a window longer than the 15 May 2026 outbreak declaration. Deutsche Welle via allAfrica (21 August 2026, French) quoted Africa CDC's Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave 12 volunteers injured in 11 violent incidents since 15 May, which appears to count only Red Cross incidents. Earlier reporting in this dataset had UN OCHA at 76 security incidents since 15 May as of 8 July. The counts are not reconciled by any outlet and the underlying definitions of an attack are not stated. Flagged rather than resolved.",
+    "finding_description": "Three outlets published attack tallies within four days that differ by more than a factor of two and use different scopes and windows. Al Jazeera (21 August 2026), citing UN Senior Ebola Coordinator Julien Harneis, reported more than 260 attacks on health workers in the past six months with eight health workers killed - a window longer than the 15 May 2026 outbreak declaration. Deutsche Welle via allAfrica (21 August 2026, French) quoted Africa CDC's Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave 12 volunteers injured in 11 violent incidents since 15 May, which appears to count only Red Cross incidents. Earlier reporting in this dataset had UN OCHA at 76 security incidents since 15 May as of 8 July. The counts are not reconciled by any outlet and the underlying definitions of an attack are not stated. Flagged rather than resolved. A further divergence on 24 August 2026: RFI's Facebook post that day (French) reported the Red Cross saying nine of its volunteers had been injured, with ambulances attacked and intervention equipment destroyed, while Euronews on the same date reported six response workers injured in attacks 'last week'. The two figures may use different windows (cumulative versus the preceding week) or different categories of worker; neither post states the window explicitly.",
     "direction": null,
     "confidence": "high"
   },
@@ -1842,5 +1862,56 @@
     "finding_description": "Associated Press copy carried by ABC News (19 August 2026) reports that artisanal gold mining continues through the outbreak in Ituri because it is the main source of income, with workers at the Iga-Barriere site earning about US$2 a day, and cites a 2024 OECD report estimating about 2 million people working in artisanal and small-scale mining across DR Congo and a UNICEF estimate that 15 percent of Congolese children aged 5 to 17 are in child labour; an eleven-year-old was among those working at the site. Africanews (23 August 2026), reporting from the same area and nearby villages including Ngatsupka and Ladile, says many of the miners are internally displaced people who fled decades of conflict and quotes one, Esperance Acheni Nyango, saying earning even 10,000 francs (about US$4.36) so the children can eat helps. Both outlets present mining income as the reason people keep working despite the epidemic.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/actualiteCD/posts/vrai-ou-faux-non-tshisekedi-na-pas-d%C3%A9cr%C3%A9t%C3%A9-la-fermeture-des-%C3%A9coles-pour-deux-ans/1400353892125837/",
+        "date_published": "2026-05-23",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "misinformation dynamic: false claim of a two-year school closure",
+    "finding_description": "MISINFORMATION - the claim below is false. The Congolese outlet Actualite.cd published a 'Vrai ou Faux' fact-check on its Facebook page on 23 May 2026 (French), credited to the Kinshasa fact-checking initiative Lokuta Mabe, rebutting a claim circulating on social media that President Felix Tshisekedi had decreed the closure of schools for two years. The post drew 139 reactions, 21 comments and 4 shares, with the visible comment agreeing that no such statement had been made. The item is recorded as an information-environment observation rather than an acceptance signal: school measures are a live policy question in the outbreak zones - a differentiated reopening with distance learning in 18 high-risk health zones is planned from 1 September 2026 - and fabricated closure decrees circulating alongside the real policy raise the risk of confusion about what schools are actually required to do.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/TV5MONDEINFO/status/2060325615836844042",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Russia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unverified claims about a Russian vaccine against the Bundibugyo strain",
+    "finding_description": "UNVERIFIED CLAIM - recorded as an information-environment item, not as established fact. TV5MONDE Info posted on X (French) that Russia says it has developed a vaccine that could be effective against the Bundibugyo variant. The post itself is hedged ('could be'), and no published animal or human efficacy data against Bundibugyo virus was cited. The claim has been picked up widely enough in francophone coverage aimed at Congolese audiences to prompt fact-checking treatment, and it matters for forecasting because an expectation that a fully protective vaccine already exists elsewhere can undercut the framing of the Ervebo rollout - which is explicitly partial and trial-based - and feed the 'we are being given the second-best product' reading. Confidence is low: this rests on a single retrievable social post plus search-surfaced secondary coverage that could not be opened.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
