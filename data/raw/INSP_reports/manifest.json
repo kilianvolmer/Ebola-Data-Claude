@@ -664,6 +664,27 @@
       "report_date": "2026-08-25",
       "report_number": "103",
       "downloaded_at": "2026-08-27T00:17:57.054492+00:00"
+    },
+    "https://insp.cd/sitrep-n106-mvebdb-28-08-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_106_28_08_2026.pdf",
+      "filename": "2026-08-28_INSP_report.pdf",
+      "report_date": "2026-08-28",
+      "report_number": "106",
+      "downloaded_at": "2026-08-30T00:18:31.650515+00:00"
+    },
+    "https://insp.cd/sitrep-n105-mvebdb-27-08-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_105_27_08_2026.pdf",
+      "filename": "2026-08-27_INSP_report.pdf",
+      "report_date": "2026-08-27",
+      "report_number": "105",
+      "downloaded_at": "2026-08-30T00:18:38.626552+00:00"
+    },
+    "https://insp.cd/sitrep-n104-mvebdb-26-08-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/08/SitRep_MVEBDB_104_26_08_2026.pdf",
+      "filename": "2026-08-26_INSP_report.pdf",
+      "report_date": "2026-08-26",
+      "report_number": "104",
+      "downloaded_at": "2026-08-30T00:19:03.701903+00:00"
     }
   },
   "outdated_posts": {
