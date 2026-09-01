@@ -1782,5 +1782,197 @@
     "url": "https://x.com/TV5MONDEINFO/status/2060325615836844042",
     "date_published": null,
     "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/26/world-health-organization-says-ebola-outbreak-in-uganda-is-over",
+    "date_published": "2026-08-26",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/28/ebola-spreads-to-two-new-zones-in-drc-60-areas-now-affected",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/28/drc-begins-vaccinating-front-line-healthcare-workers-against-ebola",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/31/over-6000-ebola-cases-confirmed-in-drc-as-death-toll-nears-3000",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PBS News (AP)",
+    "url": "https://www.pbs.org/newshour/health/congo-begins-ebola-vaccinations-to-fight-countrys-worst-outbreak-in-history-health-minister-says",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Yahoo News (Reuters)",
+    "url": "https://www.yahoo.com/news/world/articles/congo-starts-ebola-vaccinations-health-094251398.html",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-resistance-communautaire-complique-la-riposte-contre-ebola-en-ituri",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/sante/la-societe-civile-et-leaders-communautaires-de-beni-formes-la-riposte",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/29/actualite/education/butembo-les-eleves-reclament-des-mesures-sanitaires-renforcees-avant",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/28/actualite/sante/ituri-la-monusco-deploie-une-base-operationnelle-mobile-niania-pour",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/28/emissions/linvite-du-jour/ebola-en-rdc-le-conseiller-scientifique-britannique-evalue-la",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/27/actualite/sante/antonio-guterres-mobilise-la-communaute-internationale-contre-ebola-en",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/31/actualite/education/la-rentree-scolaire-sous-surveillance-face-lepidemie-debola-en-ituri",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/26/actualite/education/maintien-de-la-rentree-scolaire-malgre-ebola-en-ituri-les-acteurs",
+    "date_published": "2026-08-26",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/31/actualite/economie/la-dgibunia-veut-renforcer-la-mobilisation-des-recettes-malgre-la",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/29/ebola-ituri-resistance-communautaire/",
+    "date_published": "2026-08-29",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Independent (Uganda)",
+    "url": "https://www.independent.co.ug/uganda-finally-gets-ebola-clearance-from-who/",
+    "date_published": "2026-08-30",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Medical Xpress (AFP)",
+    "url": "https://medicalxpress.com/news/2026-08-declares-uganda-ebola-free.html",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/health/2026/08/27/who-declares-uganda-ebola-free-after-42-days-without-new-cases",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "AfricaNews RDC",
+    "url": "https://www.africanewsrdc.net/actu/ebola-vpm-shabani-matraque-violences-equipes-structures-sanitaires/",
+    "date_published": "2026-08-26",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Journal de Kinshasa",
+    "url": "https://www.journaldekinshasa.com/ebola-rdc-point-situation-29-aout-2026-6041-cas-82-pourcent-suivi-contacts/",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Local 10 News (AP)",
+    "url": "https://www.local10.com/health/2026/08/31/congo-authorities-report-more-than-6000-confirmed-ebola-cases-and-nearly-3000-deaths/",
+    "date_published": "2026-08-31",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Deutsche Welle (via allAfrica)",
+    "url": "https://fr.allafrica.com/stories/202608280135.html",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/parents-teachers-congo-urge-delay-school-resumption-ebola-136006688",
+    "date_published": "2026-08-27",
+    "date_accessed": "2026-09-01"
   }
 ]
