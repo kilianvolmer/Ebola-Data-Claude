@@ -2419,7 +2419,8 @@
       "X/Twitter",
       "Facebook",
       "Yahoo News (Reuters)",
-      "Deutsche Welle (via allAfrica)"
+      "Deutsche Welle (via allAfrica)",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -2538,6 +2539,24 @@
         "date_published": "2026-08-27",
         "date_accessed": "2026-09-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=vaccination",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Kisangani",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2548,7 +2567,7 @@
     "starting_date": "2026-08-20",
     "end_date": "2026-08-28",
     "topic": "Ervebo allocation and delivery for frontline vaccination and a phase 3 trial",
-    "effectiveness_description": "An operational vaccination step, distinct from the earlier evidence discussion about repurposing Ervebo. Associated Press copy carried by PBS News (20 August 2026) and Al Jazeera (20 August 2026) report that the International Coordinating Group on Vaccine Provision approved the immediate release of 70,000 doses of Merck's Ervebo from the global stockpile at the DR Congo government's request, with 20,000 doses earmarked for a phase 3 trial of the vaccine's effect against Bundibugyo virus and 50,000 for frontline and health workers; Al Jazeera adds that Gavi allocated US$7 million for the shipment and a further US$6 million for vaccination in high-risk areas. Al Jazeera (22 August 2026) reports the first 16,250 doses arriving in Kinshasa on the Friday evening with more expected the following week. Congo Quotidien (22 August 2026, French) describes a two-track deployment - a research phase covering 20,000 doses and a compassionate-use phase for 50,000 - says 2,000 doses had already been sent to Tshopo province, credits Gavi with logistical, financial and cold-chain support, and reports officials stressing that vaccination is only part of the response and that contact monitoring, patient isolation and hygiene practices remain essential. No doses had been reported administered in any of these articles, and the vaccine's protection against Bundibugyo is not established. Social-media confirmation of the same steps: WHO's DRC country office posted the allocation on X in French, flagged as urgent, saying the DRC would receive Ervebo doses from the global stockpile for use in the current Bundibugyo outbreak; the UN humanitarian coordinator for DR Congo posted on X that the allocation gives hope in the affected areas and in particular for frontline health workers, adding that over 160 health workers have been affected by Ebola and 40 have died; and the arrival of 16,250 doses on the Friday was carried on X by Portuguese public broadcaster RTP and on Facebook by a Swiss radio page (23 August 2026). Public engagement on the delivery posts was very low - the Swiss page's post drew 2 reactions and a single, dismissive comment - so these posts document the logistics, not community reception. Update: vaccination actually began on 27 August 2026. Associated Press copy carried by PBS News (27 August 2026) reports Health Minister Roger Kamba launching the campaign in Kisangani, capital of Tshopo province, with more than 50,000 of the 70,000 approved doses received, health workers and other front-line responders plus people who have been in contact with patients as the priority groups, planned coverage of 14 health zones across Tshopo, Bas-Uele and Haut-Uele, and 20,000 doses reserved for a study of whether Ervebo protects against Bundibugyo virus. Reuters copy carried by Yahoo News (28 August 2026) describes the same design and notes that vaccine candidates aimed specifically at Bundibugyo are in development at the University of Oxford and IAVI. Al Jazeera (28 August 2026) quotes Kamba describing a ring approach covering the provinces around Ituri and moving inward toward the centre of the outbreak, and repeats that the vaccine's effect against Bundibugyo has not been determined. Deutsche Welle copy carried by allAfrica (27 August 2026, French) reports 2,000 doses designated for Tshopo and Bas-Uele and distributed in Kisangani, and quotes an MSF emergency manager saying vaccinating health workers is meant to stop health facilities becoming transmission sites. None of the reports gives a number of people actually vaccinated, and the campaign starts in provinces on the periphery of the outbreak rather than in the Ituri epicentre, so it is still too early to read any effect.",
+    "effectiveness_description": "An operational vaccination step, distinct from the earlier evidence discussion about repurposing Ervebo. Associated Press copy carried by PBS News (20 August 2026) and Al Jazeera (20 August 2026) report that the International Coordinating Group on Vaccine Provision approved the immediate release of 70,000 doses of Merck's Ervebo from the global stockpile at the DR Congo government's request, with 20,000 doses earmarked for a phase 3 trial of the vaccine's effect against Bundibugyo virus and 50,000 for frontline and health workers; Al Jazeera adds that Gavi allocated US$7 million for the shipment and a further US$6 million for vaccination in high-risk areas. Al Jazeera (22 August 2026) reports the first 16,250 doses arriving in Kinshasa on the Friday evening with more expected the following week. Congo Quotidien (22 August 2026, French) describes a two-track deployment - a research phase covering 20,000 doses and a compassionate-use phase for 50,000 - says 2,000 doses had already been sent to Tshopo province, credits Gavi with logistical, financial and cold-chain support, and reports officials stressing that vaccination is only part of the response and that contact monitoring, patient isolation and hygiene practices remain essential. No doses had been reported administered in any of these articles, and the vaccine's protection against Bundibugyo is not established. Social-media confirmation of the same steps: WHO's DRC country office posted the allocation on X in French, flagged as urgent, saying the DRC would receive Ervebo doses from the global stockpile for use in the current Bundibugyo outbreak; the UN humanitarian coordinator for DR Congo posted on X that the allocation gives hope in the affected areas and in particular for frontline health workers, adding that over 160 health workers have been affected by Ebola and 40 have died; and the arrival of 16,250 doses on the Friday was carried on X by Portuguese public broadcaster RTP and on Facebook by a Swiss radio page (23 August 2026). Public engagement on the delivery posts was very low - the Swiss page's post drew 2 reactions and a single, dismissive comment - so these posts document the logistics, not community reception. Update: vaccination actually began on 27 August 2026. Associated Press copy carried by PBS News (27 August 2026) reports Health Minister Roger Kamba launching the campaign in Kisangani, capital of Tshopo province, with more than 50,000 of the 70,000 approved doses received, health workers and other front-line responders plus people who have been in contact with patients as the priority groups, planned coverage of 14 health zones across Tshopo, Bas-Uele and Haut-Uele, and 20,000 doses reserved for a study of whether Ervebo protects against Bundibugyo virus. Reuters copy carried by Yahoo News (28 August 2026) describes the same design and notes that vaccine candidates aimed specifically at Bundibugyo are in development at the University of Oxford and IAVI. Al Jazeera (28 August 2026) quotes Kamba describing a ring approach covering the provinces around Ituri and moving inward toward the centre of the outbreak, and repeats that the vaccine's effect against Bundibugyo has not been determined. Deutsche Welle copy carried by allAfrica (27 August 2026, French) reports 2,000 doses designated for Tshopo and Bas-Uele and distributed in Kisangani, and quotes an MSF emergency manager saying vaccinating health workers is meant to stop health facilities becoming transmission sites. None of the reports gives a number of people actually vaccinated, and the campaign starts in provinces on the periphery of the outbreak rather than in the Ituri epicentre, so it is still too early to read any effect. Operational update from a public Telegram news-aggregator channel: on 28 August 2026 it reported the launch of the national Ebola vaccination campaign, on 29 August that the campaign was beginning in Kisangani, and on 30 August that the first vaccinations had actually been administered there. Vaccination has therefore moved from allocation and delivery to administration, starting in Tshopo rather than in the Ituri and North Kivu epicentres, and starting with frontline responders and health workers. It remains too early for any effectiveness read: Ervebo is not licensed against the Bundibugyo virus driving this outbreak, the phase 3 trial that is meant to answer that question has not reported, and no coverage figures for the affected health zones were given.",
     "direction": "too_early",
     "confidence": "high"
   },
@@ -2556,7 +2575,8 @@
     "source": [
       "Radio Okapi",
       "Actualite.cd",
-      "X/Twitter"
+      "X/Twitter",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -2612,6 +2632,15 @@
         "date_published": "2026-08-29",
         "date_accessed": "2026-09-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=rentr%C3%A9e",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2626,7 +2655,7 @@
     "starting_date": "2026-09-01",
     "end_date": null,
     "topic": "differentiated school reopening and low-tech distance learning",
-    "effectiveness_description": "Radio Okapi (19 August 2026, French) reports that Education Minister Raissa Malu, Health Minister Roger Kamba and Communications Minister Patrick Muyaya jointly announced on Tuesday 18 August 2026 that distance learning will be used in 18 health zones classified as high risk for Ebola from the 2026-2027 school year, with teaching material prepared and distributed every four weeks in printed form and broadcast by local and community radio. Officials described a zone classification in which the aim is to stop orange zones becoming red and green zones becoming orange, and added measures limiting large gatherings in at-risk areas and keeping sick people away from school, with the stated objective of maintaining access to education while reducing transmission risk. Actualite.cd (18 August 2026, French) reports the same joint health-education arrangement for affected health zones, described as a mechanism to strengthen prevention and surveillance in schools. The national school year is reported as starting 1 September 2026. No evidence of effect is available; the measure had not started at the time of reporting. The Congolese business outlet Zoom Eco carried the same announcement on X (French), stating that the 2026-2027 school year will be 'differentiated' in at-risk zones and that Education Minister Raissa Malu is relying on 'light distance learning' in 18 high-risk health zones in order to avoid aggravating the epidemiological situation. No public reaction from parents or teachers was retrievable on that post. Update at the restart. Radio Okapi (26 August 2026, French) reports the Ituri provincial education division confirming that schools reopen on 1 September as planned, training school actors on strict application of prevention measures, and saying distance-learning material is ready and can be switched on immediately when cases are detected in schools. Radio Okapi (31 August 2026, French) sets out the arrangements on the eve of the restart: handwashing points and temperature-taking equipment installed with humanitarian partners, an alert system to refer suspected cases to health services, and a trigger for distance learning at the level of the individual school where illness is found rather than blanket closure by area, with Bunia, Nizi, Irumu 2 and Mambasa 3 sub-divisions listed as high risk; provincial education director Yvon Mouke is quoted saying schools must open first and distance learning is activated only once illness is identified in a school. Radio Okapi (29 August 2026, French) reports that in Butembo, North Kivu, a pupils' committee says more than 100 schools still have unusable or unsanitary latrines and inadequate water, with 70 to 100 pupils per classroom - that is, the physical preconditions for the prevention measures are not uniformly in place. Still no evidence of effect; the arrangements had not been tested at the time of reporting, and the school-level rather than zone-level trigger means detection depends on the school alert system working.",
+    "effectiveness_description": "Radio Okapi (19 August 2026, French) reports that Education Minister Raissa Malu, Health Minister Roger Kamba and Communications Minister Patrick Muyaya jointly announced on Tuesday 18 August 2026 that distance learning will be used in 18 health zones classified as high risk for Ebola from the 2026-2027 school year, with teaching material prepared and distributed every four weeks in printed form and broadcast by local and community radio. Officials described a zone classification in which the aim is to stop orange zones becoming red and green zones becoming orange, and added measures limiting large gatherings in at-risk areas and keeping sick people away from school, with the stated objective of maintaining access to education while reducing transmission risk. Actualite.cd (18 August 2026, French) reports the same joint health-education arrangement for affected health zones, described as a mechanism to strengthen prevention and surveillance in schools. The national school year is reported as starting 1 September 2026. No evidence of effect is available; the measure had not started at the time of reporting. The Congolese business outlet Zoom Eco carried the same announcement on X (French), stating that the 2026-2027 school year will be 'differentiated' in at-risk zones and that Education Minister Raissa Malu is relying on 'light distance learning' in 18 high-risk health zones in order to avoid aggravating the epidemiological situation. No public reaction from parents or teachers was retrievable on that post. Update at the restart. Radio Okapi (26 August 2026, French) reports the Ituri provincial education division confirming that schools reopen on 1 September as planned, training school actors on strict application of prevention measures, and saying distance-learning material is ready and can be switched on immediately when cases are detected in schools. Radio Okapi (31 August 2026, French) sets out the arrangements on the eve of the restart: handwashing points and temperature-taking equipment installed with humanitarian partners, an alert system to refer suspected cases to health services, and a trigger for distance learning at the level of the individual school where illness is found rather than blanket closure by area, with Bunia, Nizi, Irumu 2 and Mambasa 3 sub-divisions listed as high risk; provincial education director Yvon Mouke is quoted saying schools must open first and distance learning is activated only once illness is identified in a school. Radio Okapi (29 August 2026, French) reports that in Butembo, North Kivu, a pupils' committee says more than 100 schools still have unusable or unsanitary latrines and inadequate water, with 70 to 100 pupils per classroom - that is, the physical preconditions for the prevention measures are not uniformly in place. Still no evidence of effect; the arrangements had not been tested at the time of reporting, and the school-level rather than zone-level trigger means detection depends on the school alert system working. Implementation update from a public Telegram news-aggregator channel covering 26-31 August 2026: Ituri education authorities ran sensitisation sessions with school stakeholders to proceed with the 1 September reopening despite active transmission; teachers' union representatives in North Kivu demanded sanitary measures against Ebola before classes resume in affected zones; preparations in Goma were described as modest three days before the reopening; and on 31 August the channel reported Ituri schools reopening 'under surveillance'. The differentiated policy therefore started against contested readiness in the two worst-affected provinces, which is a risk to its execution rather than evidence about its effect.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -2755,6 +2784,91 @@
     "end_date": "2026-08-31",
     "topic": "armed protection of Ebola response operations",
     "effectiveness_description": "Two protection measures were reported in the last week of August 2026, neither with evidence of effect. Radio Okapi (28 August 2026, French) reports MONUSCO deploying a mobile operational base staffed by Bangladeshi peacekeepers at Niania, Mambasa territory, Ituri, about a week earlier, to secure treatment centres, health personnel and humanitarian teams; peacekeepers run joint patrols with the Congolese army, escort humanitarian convoys and protect medical staff. The report says the PK51 treatment centre had been the target of several attacks attributed to local residents, that ADF fighters remain active in the area, that a similar base was deployed to Mongbwalu in Djugu territory three months earlier, and that the Niania health area has recorded more than 200 confirmed cases and 123 deaths. AfricaNews RDC (26 August 2026, French) reports Deputy Prime Minister and Interior Minister Jacquemain Shabani Lukoo convening the governors of the six affected provinces on 24 August and ordering a total mobilisation of the administration and security forces, with police instructed to protect health workers, hospitals, ambulances and medical supplies while respecting human rights; the outlet reports 13 major incidents documented since May 2026 with no arrest or conviction so far. Against that, Associated Press copy carried by Local 10 News (31 August 2026) reports a burial team attacked at Mambasa on Saturday 29 August, five days after the ministerial instruction, with one member injured and the team forced to flee. No outlet reports whether protected operations have increased in number or reach, so the measures cannot yet be judged.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=communautaire",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Nia-Nia",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Nia-Nia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-25",
+    "topic": "reported fall in community deaths at Nia-Nia (Mambasa, Ituri)",
+    "effectiveness_description": "A public Telegram news-aggregator channel for DR Congo reported on 25 August 2026 a decrease in Ebola community deaths at Nia-Nia in Mambasa territory, Ituri, presented as progress in the response there. Context from the same channel: a 27 July 2026 item recorded that private health facilities in Nia-Nia had gone to minimum service during the outbreak, a measure the response coordination disapproved of. The Nia-Nia area is one where response activity had earlier been interrupted, so a fall in deaths occurring outside treatment structures is the most direct available proxy for the response regaining access. Strong caveats: this is a single headline-level item with no denominator, no time series, no case-definition detail and no independent confirmation, and community-death counts are themselves sensitive to how much surveillance is present, so a fall can reflect either genuine improvement or reduced detection.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Bunia",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=MONUSCO",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=communautaire",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Nia-Nia",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-08-27",
+    "end_date": "2026-08-29",
+    "topic": "late-August surge in training, community engagement and security escort for the response",
+    "effectiveness_description": "A public Telegram news-aggregator channel for DR Congo carried four capacity-building items in three days at the end of August 2026: 27 August, the CORACOPI media body training journalists in Ituri on Ebola prevention and coverage; 28 August, MONUSCO deploying a mobile operational base at Niania to secure response activities (the channel spells the locality Niania; the Ebola-affected Nia-Nia is in Mambasa territory, Ituri, and the geography tag reflects that reading with some uncertainty); 29 August, 175 health providers drawn from 15 health facilities in Bunia trained by International Medical Corps; and 29 August, civil society organisations and community leaders in Beni trained on response protocols and prevention. Taken together this is a documented inputs surge aimed squarely at the two failure modes recorded elsewhere in this file - community mistrust and insecurity blocking access - but the channel reports activity only, with no coverage, retention or transmission outcome, so no effectiveness claim can be made yet.",
     "direction": "too_early",
     "confidence": "low"
   }

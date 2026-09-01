@@ -270,7 +270,8 @@
       "NBC News",
       "Facebook",
       "PressAfrik (RFI)",
-      "L'Observateur Paalga (via allAfrica)"
+      "L'Observateur Paalga (via allAfrica)",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -443,6 +444,15 @@
         "date_published": "2026-08-28",
         "date_accessed": "2026-09-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=ONU",
+        "date_published": "2026-08-28",
+        "date_accessed": "2026-09-01",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -452,7 +462,7 @@
     "starting_date": null,
     "end_date": "2026-08-28",
     "topic": "response funding pledges and appeals as reported",
-    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement. Trial-specific financing reported on social media (retrieved 18 August 2026): Africa CDC's Facebook page, announcing the launch of the EBO-PEP post-exposure prophylaxis trial (the retrieved view shows no date), states that Africa CDC is contributing US$1 million directly to that trial and is helping to mobilise a further US$5 million from the DR Congo and South Africa. This is earmarked research financing announced by the funder itself rather than a component of the response appeal figures above, and no disbursement is confirmed in the post. Late-August reporting adds a runway warning and two more mutually inconsistent pledge totals. Al Jazeera (21 August 2026), reporting UN Senior Ebola Coordinator Julien Harneis, says the existing pool of money will run out within weeks without additional allocations. RFI copy carried by PressAfrik (23 August 2026, French) reports international pledges totalling about US$1 billion of which roughly US$700 million has been inventoried by Africa CDC partners, while L'Observateur Paalga via allAfrica (23 August 2026, French) gives international commitments of about US$1.5 billion with US$700 million pledged via Africa CDC, and both describe disbursement held up by bureaucratic delay and donor conditions, with Africa CDC's Jean Kaseya saying a government acts rather than complains. The US$1 billion and US$1.5 billion totals are not reconciled by either outlet. Separately, Al Jazeera (20 August 2026) reports Gavi allocating US$7 million for the Ervebo shipment and a further US$6 million for vaccination in high-risk areas. Update, end of August 2026. Radio Okapi (27 August 2026, French) and Associated Press copy carried by ABC News (27 August 2026) report UN Secretary-General Antonio Guterres saying at a New York press conference on 27 August that an additional US$1.1 billion is urgently needed and that the US$2.13 billion humanitarian response plan for the affected areas is only 48 percent funded; Radio Okapi adds that the UN has mobilised more than US$80 million through common funds, that available resources would last weeks rather than months, that about 500 new infections are being reported weekly and that more than 12 million people in the affected areas need humanitarian assistance. AP attributes the 48 percent funding level largely to a major United States contribution. Separately, Radio Okapi (28 August 2026, French) reports about US$29 million of United Kingdom support covering emergency operations, field logistics, technical assistance to health teams and vaccine development and deployment, and a four-day assessment mission to Ituri on 24-26 August by Professor John Edmunds, chief scientific adviser to the UK Foreign, Commonwealth and Development Office; the written article carries none of the mission's findings, which were in an audio interview. As with earlier pledges, none of these reports confirms disbursement.",
+    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement. Trial-specific financing reported on social media (retrieved 18 August 2026): Africa CDC's Facebook page, announcing the launch of the EBO-PEP post-exposure prophylaxis trial (the retrieved view shows no date), states that Africa CDC is contributing US$1 million directly to that trial and is helping to mobilise a further US$5 million from the DR Congo and South Africa. This is earmarked research financing announced by the funder itself rather than a component of the response appeal figures above, and no disbursement is confirmed in the post. Late-August reporting adds a runway warning and two more mutually inconsistent pledge totals. Al Jazeera (21 August 2026), reporting UN Senior Ebola Coordinator Julien Harneis, says the existing pool of money will run out within weeks without additional allocations. RFI copy carried by PressAfrik (23 August 2026, French) reports international pledges totalling about US$1 billion of which roughly US$700 million has been inventoried by Africa CDC partners, while L'Observateur Paalga via allAfrica (23 August 2026, French) gives international commitments of about US$1.5 billion with US$700 million pledged via Africa CDC, and both describe disbursement held up by bureaucratic delay and donor conditions, with Africa CDC's Jean Kaseya saying a government acts rather than complains. The US$1 billion and US$1.5 billion totals are not reconciled by either outlet. Separately, Al Jazeera (20 August 2026) reports Gavi allocating US$7 million for the Ervebo shipment and a further US$6 million for vaccination in high-risk areas. Update, end of August 2026. Radio Okapi (27 August 2026, French) and Associated Press copy carried by ABC News (27 August 2026) report UN Secretary-General Antonio Guterres saying at a New York press conference on 27 August that an additional US$1.1 billion is urgently needed and that the US$2.13 billion humanitarian response plan for the affected areas is only 48 percent funded; Radio Okapi adds that the UN has mobilised more than US$80 million through common funds, that available resources would last weeks rather than months, that about 500 new infections are being reported weekly and that more than 12 million people in the affected areas need humanitarian assistance. AP attributes the 48 percent funding level largely to a major United States contribution. Separately, Radio Okapi (28 August 2026, French) reports about US$29 million of United Kingdom support covering emergency operations, field logistics, technical assistance to health teams and vaccine development and deployment, and a four-day assessment mission to Ituri on 24-26 August by Professor John Edmunds, chief scientific adviser to the UK Foreign, Commonwealth and Development Office; the written article carries none of the mission's findings, which were in an audio interview. As with earlier pledges, none of these reports confirms disbursement. Further appeal as reported: a public Telegram news-aggregator channel for DR Congo posted on 28 August 2026 that the United Nations had launched a request for 1.1 billion US dollars to contain the epidemic and support response operations in DR Congo. The channel item is headline-level, relaying external coverage; it gives no breakdown of the appeal, no time horizon and no indication of funds actually committed, so it is recorded as an appeal announced, not as money received.",
     "direction": null,
     "confidence": "high"
   },
@@ -962,7 +972,8 @@
       "Xinhua",
       "Euronews",
       "Medical Xpress (AFP)",
-      "The Independent (Uganda)"
+      "The Independent (Uganda)",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -1027,6 +1038,15 @@
         "date_published": "2026-08-31",
         "date_accessed": "2026-09-01",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/nbstelevision/posts/uganda-has-officially-ended-its-2026-ebola-outbreak-after-going-42-days-without-/1557524656412355/",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1035,7 +1055,7 @@
     "starting_date": "2026-06-16",
     "end_date": "2026-08-31",
     "topic": "discrepancy over the basis of Uganda's end-of-outbreak declaration",
-    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved. Further divergence, end of August 2026, now over the date of the WHO declaration itself. Al Jazeera (26 August 2026) reports WHO declaring Uganda Ebola-free on 26 August. Euronews (27 August 2026) and AFP copy carried by Medical Xpress (27 August 2026) both put it on Thursday 27 August, AFP quoting WHO saying Uganda had reached 42 days since the last confirmed imported case was discharged on 16 July 2026 - arithmetic that lands on 27 August. The Independent (Uganda) (30 August 2026) also gives 27 August. Al Jazeera's own later story (31 August 2026) says Uganda was declared free of the virus on 28 August. Three declaration dates are therefore in circulation, two of them from the same outlet. All outlets agree WHO's declaration came about a month after Uganda's health ministry declared the outbreak over on 28 July: Al Jazeera quotes ministry permanent secretary Diana Atwine saying WHO had to wait because that is the process, while The Independent reports the ministry having argued in July that genomic sequencing, digital surveillance and contact tracing already gave sufficient certainty. Case totals also differ in detail - Al Jazeera and AFP give 20 cases and two deaths, The Independent gives 20 confirmed cases (15 imported, five local), 18 recoveries and two deaths. Flagged, not resolved.",
+    "finding_description": "Two outlets reporting Uganda's 28 July 2026 declaration give incompatible accounts of the 42-day rule. Al Jazeera (28 July) says the mandatory 42-day monitoring period was completed, counted from 16 June 2026, when the last patient who contracted the virus locally was discharged, and quotes Health Minister Chris Baryomunsi saying no new cases were detected in that interval. Xinhua (28 July) says the last patient was discharged on 16 July after testing negative and that, although WHO normally requires 42 days after the last discharge, Uganda's health ministry justified an early declaration on the basis that the outbreak was fully characterised epidemiologically and transmission had been interrupted. Previously screened reporting from Matooke Republic (16 July) said a 42-day countdown from the 16 July discharge would end around 27 August 2026. The three accounts cannot all be right about the countdown start date, and the choice of start date determines whether the declaration was on time or early. Flagged, not resolved. Further divergence, end of August 2026, now over the date of the WHO declaration itself. Al Jazeera (26 August 2026) reports WHO declaring Uganda Ebola-free on 26 August. Euronews (27 August 2026) and AFP copy carried by Medical Xpress (27 August 2026) both put it on Thursday 27 August, AFP quoting WHO saying Uganda had reached 42 days since the last confirmed imported case was discharged on 16 July 2026 - arithmetic that lands on 27 August. The Independent (Uganda) (30 August 2026) also gives 27 August. Al Jazeera's own later story (31 August 2026) says Uganda was declared free of the virus on 28 August. Three declaration dates are therefore in circulation, two of them from the same outlet. All outlets agree WHO's declaration came about a month after Uganda's health ministry declared the outbreak over on 28 July: Al Jazeera quotes ministry permanent secretary Diana Atwine saying WHO had to wait because that is the process, while The Independent reports the ministry having argued in July that genomic sequencing, digital surveillance and contact tracing already gave sufficient certainty. Case totals also differ in detail - Al Jazeera and AFP give 20 cases and two deaths, The Independent gives 20 confirmed cases (15 imported, five local), 18 recoveries and two deaths. Flagged, not resolved. Resolution of the discrepancy: the Facebook page of a Ugandan television broadcaster subsequently posted that Uganda had officially ended its 2026 Ebola outbreak after going 42 days without a new case - the standard international interval that the earlier national declaration had not observed. The two announcements are therefore best read as an early national declaration followed by a later confirmation on the full 42-day basis, rather than as contradictory claims. The Facebook post carried no visible date.",
     "direction": null,
     "confidence": "med"
   },
@@ -2165,5 +2185,75 @@
     "finding_description": "AfricaNews RDC (26 August 2026, French) reports Deputy Prime Minister and Interior Minister Jacquemain Shabani Lukoo holding an emergency meeting on 24 August 2026 with the governors of the six Ebola-affected provinces, ordering a total mobilisation of the administration and the security forces and instructing the police to protect health workers, hospitals, ambulances and medical supplies while respecting human rights. The outlet reports 13 major incidents documented since May 2026, with Butembo (North Kivu) and Ituri as the main hotspots and no arrest or conviction to date, and lists the recurring motives given by communities: disputes over how a death occurred, insistence on traditional rather than secured burials, and the rumour that Ebola has become a business. It quotes WHO's Thierno Balde saying response teams are confronted by communities almost every day. Caveat: the piece is partly commentary - it argues that security measures have become indispensable because engagement-only approaches failed - and it is the only outlet retrieved for this ministerial instruction.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Balobaki Check (fact-check of social posts)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Balobaki Check (fact-check of social posts)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/aucun-confinement-na-ete-decrete-en-rdc-a-la-suite-du-virus-ebola-institut-national-de-sante-publique/",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Balobaki Check (fact-check of social posts)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/?s=Ebola",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "misinformation dynamic: false claim that a lockdown had been ordered over Ebola",
+    "finding_description": "A Congolese fact-checking outlet documented a TikTok post asserting an urgent nationwide confinement to limit the spread of Ebola, which circulated as a claim that a lockdown had been decreed. The outlet reports the video reached 9,042 views, 1,109 likes, 53 comments and 2 shares, and rates the claim FALSE: no lockdown was ordered in response to the outbreak, and the National Public Health Institute and the Ministry of Health refuted it in an official statement issued on X on 13 June 2026. The finding is recorded here as a misinformation dynamic - a short-form video platform generating a false belief about a restriction, requiring a formal government rebuttal on another platform - and not as a description of the restrictions themselves. It parallels the previously recorded false claim of a two-year school closure, suggesting a recurring pattern in which invented or exaggerated NPIs spread faster than the official measures. The outlet's own publication date could not be established reliably (article page and site index disagreed), so date_published is left null.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/nbstelevision/posts/uganda-has-officially-ended-its-2026-ebola-outbreak-after-going-42-days-without-/1557524656412355/",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/GlobalSouthWorld/videos/uganda-and-the-who-have-urged-countries-to-lift-ebola-related-travel-restriction/2066613464241900/",
+        "date_published": null,
+        "date_accessed": "2026-09-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Democratic Republic of the Congo",
+      "United States"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "diplomacy: 42-day confirmation of the end of Uganda's outbreak and calls to lift travel restrictions",
+    "finding_description": "Two public Facebook posts document the closing of Uganda's outbreak and the travel-restriction dispute that followed it. The page of a Ugandan television broadcaster posted that Uganda had officially ended its 2026 Ebola outbreak after 42 consecutive days without a new case. A pan-African news page posted a video reporting that Uganda and WHO were urging countries to lift Ebola-related travel restrictions, stating that blanket travel bans and border closures have no scientific backing, while stressing that continued surveillance and strengthened cooperation with DR Congo remain vital; the post is framed around the United States retaining a Level 4 travel alert for Uganda while the DRC outbreak continues. Neither post displayed a visible publication date or a visible comment thread in the retrieved page, so no dating and no public reaction are recorded. The item is logged as a diplomatic and governance development around the response, distinct from the epidemiological declaration itself.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
