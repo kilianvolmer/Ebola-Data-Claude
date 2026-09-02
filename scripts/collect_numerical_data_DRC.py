@@ -26,7 +26,6 @@ import argparse
 import csv
 import io
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -39,7 +38,6 @@ from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Iterable
-from urllib.parse import urlparse
 
 import requests
 
@@ -58,7 +56,6 @@ GITHUB_PROCESSED_RAW_BASE_URL = (
     "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/"
     "data/insp_sitrep/processed/"
 )
-GITHUB_AUTH_HOSTS = {"api.github.com", "raw.githubusercontent.com", "github.com"}
 DEFAULT_GITHUB_OUT_DIR = "data/raw/DRC_numerical_data_github_csvs"
 DEFAULT_COMBINED_OUT = "data/processed/DRC_numerical_data_daily.csv"
 DEFAULT_METADATA = "data/processed/DRC_numerical_data_daily_metadata.json"
@@ -68,6 +65,17 @@ MISSING_VALUE_MARKERS = {"", "NA", "N/A", "ND", "NULL"}
 USER_AGENT = "Mozilla/5.0 (compatible; INSPNationalIndicatorUpdater/1.0; data archival)"
 REQUEST_TIMEOUT = 60
 POLITE_DELAY = 1.0
+STRICT_CUMULATIVE_COLUMNS = {
+    "national_cumulative_confirmed_cases",
+    "national_cumulative_confirmed_deaths",
+    "national_cumulative_recovered_cases",
+}
+PARSER_PREFERRED_DATES = {
+    # Same-date GitHub rows were found to disagree with cached INSP SitReps.
+    # GitHub remains authoritative for all other dates unless added here.
+    "2026-08-08",
+    "2026-08-25",
+}
 
 
 @dataclass
@@ -141,26 +149,14 @@ def save_json(path: Path, data: dict) -> None:
     atomic_write_text(path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
-def github_auth_headers(url: str) -> dict[str, str]:
-    """Bearer auth for GitHub hosts only, so the token never reaches insp.cd.
-
-    The session is shared with the INSP website scrape, so the header is attached
-    per request instead of in make_session().
-    """
-    token = os.environ.get("GITHUB_TOKEN")
-    if token and urlparse(url).hostname in GITHUB_AUTH_HOSTS:
-        return {"Authorization": f"Bearer {token}"}
-    return {}
-
-
 def request_json(session: requests.Session, url: str) -> list | dict:
-    response = session.get(url, timeout=REQUEST_TIMEOUT, headers=github_auth_headers(url))
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     response.raise_for_status()
     return response.json()
 
 
 def request_bytes(session: requests.Session, url: str) -> bytes:
-    response = session.get(url, timeout=REQUEST_TIMEOUT, headers=github_auth_headers(url))
+    response = session.get(url, timeout=REQUEST_TIMEOUT)
     response.raise_for_status()
     return response.content
 
@@ -298,6 +294,7 @@ def fetch_national_csv(
     force: bool,
     dry_run: bool,
     used_directory_cache: bool,
+    allow_local_cache_on_error: bool,
 ) -> CsvState:
     previous = metadata.get("github", {}).get("files", {}).get(source.filename, {})
     needs_download = force or (
@@ -313,7 +310,28 @@ def fetch_national_csv(
     elif needs_download:
         if not source.raw_url:
             raise RuntimeError(f"No raw URL available for {source.filename}")
-        raw_bytes = request_bytes(session, source.raw_url)
+        try:
+            raw_bytes = request_bytes(session, source.raw_url)
+        except requests.RequestException as exc:
+            if not allow_local_cache_on_error or not source.out_path.exists():
+                raise RuntimeError(
+                    f"GitHub raw CSV request failed for {source.filename}: {exc}"
+                ) from exc
+            print(
+                "GitHub raw CSV request failed for "
+                f"{source.filename}; using local cache: {exc}",
+                file=sys.stderr,
+            )
+            raw_bytes = source.out_path.read_bytes()
+            rows, column = parse_indicator_csv(raw_bytes, source.filename)
+            return CsvState(
+                source=source,
+                rows=rows,
+                column=column,
+                latest_row=latest_csv_row(rows),
+                downloaded=False,
+                used_local_cache=True,
+            )
         rows, column = parse_indicator_csv(raw_bytes, source.filename)
         if not dry_run:
             atomic_write_bytes(source.out_path, raw_bytes)
@@ -366,6 +384,7 @@ def fetch_national_csvs(
             force=force,
             dry_run=dry_run,
             used_directory_cache=used_directory_cache,
+            allow_local_cache_on_error=allow_local_cache_on_error,
         )
         for source in sources
     ]
@@ -482,6 +501,15 @@ def normalise_label(line: str) -> str:
     return re.sub(r"\s+", " ", strip_accents(line)).upper().strip()
 
 
+def compact_label(line: str) -> str:
+    """Like normalise_label, but with all whitespace removed for OCR-spaced text."""
+    return re.sub(r"\s+", "", normalise_label(line))
+
+
+def is_indicators_key_heading(line: str) -> bool:
+    return "INDICATEURSCLES" in compact_label(line)
+
+
 # Labels of the first-page "INDICATEURS CLES" summary grid, each mapped to the
 # CSV-backed national column it feeds and any token that must NOT appear (so
 # "CAS CONFIRMES" never matches the "DECES CONFIRMES" box). Every value in this
@@ -522,20 +550,23 @@ def grid_label_for(normal: str) -> str | None:
 def grid_block_lines(text: str) -> list[str]:
     """Return the lines of the first-page 'INDICATEURS CLES' summary grid.
 
-    The block runs from the 'CAS CONFIRMES' header down to the first footnote
-    ('* ...'), reconciliation note, or narrative section header, so later tables
-    and prose can never contribute stray number matches.
+    Older INSP reports have a reading-order-friendly "INDICATEURS CLES" block.
+    Newer reports use a multi-column "CUMUL DES ..." grid, which must be parsed
+    from layout-preserving text instead. Restricting this helper to the first
+    page and the explicit older heading prevents narrative/province tables from
+    contributing stray number matches.
     """
-    lines = text.splitlines()
+    first_page = text.split("\f", 1)[0]
+    lines = first_page.splitlines()
     start = None
     for index, line in enumerate(lines):
         normal = normalise_label(line)
-        if "CAS CONFIRMES" in normal and "DECES" not in normal:
+        if is_indicators_key_heading(line):
             start = index
             break
     if start is None:
         return []
-    end = min(start + 50, len(lines))
+    end = min(start + 80, len(lines))
     for index in range(start + 1, end):
         normal = normalise_label(lines[index])
         if (
@@ -543,10 +574,244 @@ def grid_block_lines(text: str) -> list[str]:
             or "NOTE DE RECONCILIATION" in normal
             or "FAITS SAILLANTS" in normal
             or "CUMUL NATIONAL AU" in normal
+            or normal.startswith("1 FAITS SAILLANTS")
         ):
             end = index
             break
     return lines[start:end]
+
+
+PERCENT_RE = re.compile(r"\(?\d+(?:[,.]\d+)?\s*%\)?\d*")
+INTEGER_TOKEN_RE = re.compile(
+    r"(?<![\d,./])(?:\d{1,3}(?:[  ]\d{3})+|\d+)(?![\d,./])"
+)
+
+
+def integer_tokens(line: str) -> list[int]:
+    """Return integer-looking tokens after removing percentages."""
+    without_percents = PERCENT_RE.sub(" ", line)
+    values: list[int] = []
+    for match in INTEGER_TOKEN_RE.finditer(without_percents):
+        try:
+            values.append(parse_int(match.group(0)))
+        except ValueError:
+            continue
+    return values
+
+
+def layout_grid_block(text: str) -> list[str]:
+    """Return the first-page headline grid from layout-preserving PDF text."""
+    first_page = text.split("\f", 1)[0]
+    lines = first_page.splitlines()
+    start = None
+    for index, line in enumerate(lines):
+        normal = normalise_label(line)
+        if normal.startswith("1. FAITS SAILLANTS") or normal.startswith("1 FAITS SAILLANTS"):
+            break
+        lookahead = " ".join(normalise_label(item) for item in lines[index:index + 6])
+        if is_indicators_key_heading(line) or (
+            "CUMUL DES" in normal
+            and "CAS" in lookahead
+            and "DECES" in lookahead
+        ):
+            start = index
+            break
+    if start is None:
+        return []
+
+    end = min(start + 35, len(lines))
+    for index in range(start + 1, end):
+        normal = normalise_label(lines[index])
+        if "PROVINCES TOUCHEES" in normal or normal.startswith("1 FAITS SAILLANTS"):
+            end = index
+            break
+    return lines[start:end]
+
+
+def extract_value_row_grid_indicators(text: str) -> dict[str, int]:
+    """Extract early layouts where values are printed above their labels."""
+    first_page = text.split("\f", 1)[0]
+    lines = first_page.splitlines()
+    for index, line in enumerate(lines):
+        normal = normalise_label(line)
+        if normal.startswith("1. FAITS SAILLANTS") or normal.startswith("1 FAITS SAILLANTS"):
+            break
+        ints = integer_tokens(line)
+        if len(ints) < 4:
+            continue
+        label_text = " ".join(normalise_label(item) for item in lines[index + 1:index + 6])
+        if (
+            "CUMUL CAS CONFIRMES" in label_text
+            and "CUMUL DECES" in label_text
+            and "PATIENTS EN" in label_text
+            and "GUERIS" in label_text
+        ):
+            return {
+                "national_cumulative_confirmed_cases": ints[0],
+                "national_cumulative_confirmed_deaths": ints[1],
+                "national_suspected_cases_in_isolation": ints[2],
+                "national_cumulative_recovered_cases": ints[3],
+            }
+    return {}
+
+
+def extract_layout_grid_indicators(text: str) -> dict[str, int]:
+    """Extract headline indicators from the layout-preserving summary grid."""
+    row_values = extract_value_row_grid_indicators(text)
+    if row_values:
+        return row_values
+
+    block = layout_grid_block(text)
+    if not block:
+        return {}
+
+    values: dict[str, int] = {}
+    normals = [normalise_label(line) for line in block]
+
+    first_count_line = None
+    for index, line in enumerate(block[1:], start=1):
+        ints = integer_tokens(line)
+        if len(ints) >= 2 and max(ints[:2]) >= 100:
+            first_count_line = index
+            values["national_cumulative_confirmed_cases"] = ints[0]
+            values["national_cumulative_confirmed_deaths"] = ints[1]
+            break
+
+    if first_count_line is not None:
+        for line in block[first_count_line:first_count_line + 3]:
+            if "%" not in line:
+                continue
+            ints = integer_tokens(line)
+            if len(ints) >= 2:
+                values["national_suspected_cases_in_isolation"] = ints[-2]
+                values["national_cumulative_recovered_cases"] = ints[-1]
+                break
+            if len(ints) == 1 and "GUERIS" in " ".join(normals):
+                values["national_cumulative_recovered_cases"] = ints[0]
+
+    for index, normal in enumerate(normals):
+        if "CAS SUSPECTS" not in normal:
+            continue
+        for line in block[index:index + 4]:
+            ints = integer_tokens(line)
+            if ints:
+                values["national_cumulative_suspected_cases"] = ints[0]
+                break
+        break
+
+    contacts_text = "\n".join(block)
+    match = CONTACTS_SEEN_RE.search(strip_accents(contacts_text))
+    if match:
+        try:
+            values["national_suspected_cases_under_investigation"] = parse_int(match.group(1))
+        except ValueError:
+            pass
+
+    return {
+        column: value
+        for column, value in values.items()
+        if 0 <= value <= MAX_PLAUSIBLE_VALUE
+    }
+
+
+def extract_narrative_cumulative_counts(text: str) -> dict[str, int]:
+    """Extract the page-1 prose statement of national cumulative cases/deaths."""
+    first_page = text.split("\f", 1)[0]
+    normal = re.sub(r"\s+", " ", strip_accents(first_page).lower())
+    matches = re.finditer(
+        r"(\d[\d  ]*)\s+cas confirmes?\s+dont\s+(\d[\d  ]*)\s+deces",
+        normal,
+    )
+    pairs: list[tuple[int, int]] = []
+    for match in matches:
+        try:
+            cases = parse_int(match.group(1))
+            deaths = parse_int(match.group(2))
+        except ValueError:
+            continue
+        if cases >= deaths and cases <= MAX_PLAUSIBLE_VALUE:
+            pairs.append((cases, deaths))
+    if not pairs:
+        return {}
+    cases, deaths = max(pairs, key=lambda item: item[0])
+    return {
+        "national_cumulative_confirmed_cases": cases,
+        "national_cumulative_confirmed_deaths": deaths,
+    }
+
+
+def extract_plain_modern_grid_indicators(text: str) -> dict[str, int]:
+    """Extract values that are clearer in reading-order text for modern grids."""
+    first_page = text.split("\f", 1)[0]
+    lines = first_page.splitlines()
+    start = None
+    for index, line in enumerate(lines):
+        normal = normalise_label(line)
+        lookahead = " ".join(normalise_label(item) for item in lines[index:index + 6])
+        if "CUMUL" in normal and "DES CAS" in lookahead:
+            start = index
+            break
+    if start is None:
+        return {}
+
+    end = min(start + 40, len(lines))
+    for index in range(start + 1, end):
+        normal = normalise_label(lines[index])
+        if "PROVINCES TOUCHEES" in normal or normal.startswith("1 FAITS SAILLANTS"):
+            end = index
+            break
+    block = lines[start:end]
+    normals = [normalise_label(line) for line in block]
+
+    def next_value(index: int, stop_tokens: tuple[str, ...] = ()) -> int | None:
+        for line, normal in zip(block[index + 1:], normals[index + 1:]):
+            if stop_tokens and any(token in normal for token in stop_tokens):
+                return None
+            if "%" in line:
+                continue
+            match = LEADING_INTEGER_RE.match(line.strip())
+            if not match:
+                continue
+            try:
+                return parse_int(match.group(0))
+            except ValueError:
+                continue
+        return None
+
+    values: dict[str, int] = {}
+    for index, normal in enumerate(normals):
+        if "DES CAS" in normal or (normal == "CAS" and index and "CUMUL" in normals[index - 1]):
+            value = next_value(index, ("DECES", "LETALITE", "GUERIS", "ISOLEMENT"))
+            if value is not None:
+                values["national_cumulative_confirmed_cases"] = value
+            break
+
+    for index, normal in enumerate(normals):
+        if "DECES" in normal:
+            value = next_value(index, ("PATIENT", "GUERIS", "TAUX DE SUIVI"))
+            if value is not None:
+                values["national_cumulative_confirmed_deaths"] = value
+            break
+
+    for index, normal in enumerate(normals):
+        if "ISOLEMENT" in normal:
+            value = next_value(index, ("TAUX DE SUIVI",))
+            if value is not None:
+                values["national_suspected_cases_in_isolation"] = value
+            break
+
+    for index, normal in enumerate(normals):
+        if "GUERIS" in normal:
+            value = next_value(index, ("TAUX DE SUIVI",))
+            if value is not None:
+                values["national_cumulative_recovered_cases"] = value
+            break
+
+    return {
+        column: value
+        for column, value in values.items()
+        if 0 <= value <= MAX_PLAUSIBLE_VALUE
+    }
 
 
 def extract_grid_indicators(text: str) -> dict[str, int]:
@@ -604,6 +869,52 @@ def extract_report_indicators(text: str, columns: set[str]) -> dict[str, int]:
     """
     extracted = extract_grid_indicators(text)
     return {column: value for column, value in extracted.items() if column in columns}
+
+
+def has_modern_cumul_grid(text: str) -> bool:
+    block = layout_grid_block(text)
+    if not block:
+        return False
+    normal = " ".join(normalise_label(line) for line in block)
+    return not any(is_indicators_key_heading(line) for line in block) and "CUMUL DES" in normal
+
+
+def extract_report_indicators_from_pdf(pdf_path: Path, columns: set[str]) -> dict[str, int]:
+    """Extract CSV-backed report indicators using the parser for the PDF layout."""
+    layout_text = extract_pdf_text(pdf_path, layout=True)
+    layout_values = extract_layout_grid_indicators(layout_text)
+    if has_modern_cumul_grid(layout_text):
+        plain_text = extract_pdf_text(pdf_path, layout=False)
+        plain_values = extract_plain_modern_grid_indicators(plain_text)
+        narrative_values = extract_narrative_cumulative_counts(plain_text)
+        layout_values.update(narrative_values)
+        for column, value in plain_values.items():
+            if column not in layout_values:
+                layout_values[column] = value
+        cases = layout_values.get("national_cumulative_confirmed_cases")
+        isolation = layout_values.get("national_suspected_cases_in_isolation")
+        if (
+            cases is not None
+            and isolation is not None
+            and isolation >= cases
+            and "national_suspected_cases_in_isolation" in plain_values
+        ):
+            layout_values["national_suspected_cases_in_isolation"] = plain_values[
+                "national_suspected_cases_in_isolation"
+            ]
+        return {
+            column: value
+            for column, value in layout_values.items()
+            if column in columns
+        }
+
+    plain_values = extract_report_indicators(
+        extract_pdf_text(pdf_path, layout=False),
+        columns,
+    )
+    merged = dict(layout_values)
+    merged.update(plain_values)
+    return {column: value for column, value in merged.items() if column in columns}
 
 
 def load_insp_manifest(path: Path) -> dict:
@@ -818,9 +1129,7 @@ def maybe_extract_insp_fallback(
                 "missing_columns": [],
             }
 
-        # The grid parser needs plain reading-order (non -layout) text.
-        grid_text = extract_pdf_text(report.local_path, layout=False)
-        extracted = extract_report_indicators(grid_text, columns)
+        extracted = extract_report_indicators_from_pdf(report.local_path, columns)
         values = {
             column: str(extracted[column])
             for column in needed_columns
@@ -905,8 +1214,7 @@ def extract_gap_fallbacks_from_manifest(
             )
             continue
         try:
-            grid_text = extract_pdf_text(local_path, layout=False)
-            extracted = extract_report_indicators(grid_text, columns)
+            extracted = extract_report_indicators_from_pdf(local_path, columns)
             if not extracted:
                 print(
                     f"INSP gap {report_date_str}: no indicators found in {filename}",
@@ -936,6 +1244,122 @@ def extract_gap_fallbacks_from_manifest(
     return fallbacks
 
 
+def extract_existing_date_insp_audit(
+    manifest_path: Path,
+    existing_rows: list[dict[str, str]],
+    columns: set[str],
+    out_dir: Path,
+) -> tuple[list[dict], list[dict]]:
+    """Compare same-date GitHub rows with cached INSP parser values.
+
+    GitHub values remain the default. Dates in PARSER_PREFERRED_DATES are returned
+    as override fallbacks; all disagreements are returned for metadata logging.
+    """
+    manifest = load_insp_manifest(manifest_path)
+    rows_by_date = {
+        row["date"]: row
+        for row in existing_rows
+        if row.get("nom") == "DRC" and row.get("date")
+    }
+    parser_preferred: list[dict] = []
+    conflicts: list[dict] = []
+
+    for post_url, info in manifest.get("posts", {}).items():
+        report_date_str = info.get("report_date")
+        if not report_date_str or report_date_str not in rows_by_date:
+            continue
+        try:
+            parse_iso_date(report_date_str)
+        except ValueError:
+            continue
+        filename = info.get("filename")
+        if not filename:
+            continue
+        local_path = out_dir / filename
+        if not local_path.exists():
+            print(
+                f"INSP audit {report_date_str}: local PDF not found ({filename});"
+                " run collect_INSP_reports.py to download missing PDFs",
+                file=sys.stderr,
+            )
+            continue
+
+        try:
+            extracted = extract_report_indicators_from_pdf(local_path, columns)
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP audit {report_date_str}: could not extract from {filename}: {exc}",
+                file=sys.stderr,
+            )
+            continue
+        if not extracted:
+            continue
+
+        row = rows_by_date[report_date_str]
+        differences = []
+        for column in sorted(extracted):
+            github_value = row.get(column, "")
+            if not github_value:
+                continue
+            try:
+                github_int = parse_int(github_value)
+            except ValueError:
+                continue
+            parser_int = extracted[column]
+            if github_int == parser_int:
+                continue
+            differences.append(
+                {
+                    "column": column,
+                    "github_value": str(github_int),
+                    "parser_value": str(parser_int),
+                    "resolution": (
+                        "parser_preferred_override"
+                        if report_date_str in PARSER_PREFERRED_DATES
+                        else "github_retained"
+                    ),
+                }
+            )
+
+        if not differences:
+            continue
+
+        conflict = {
+            "date": report_date_str,
+            "preferred_source": (
+                "parser" if report_date_str in PARSER_PREFERRED_DATES else "github"
+            ),
+            "differences": differences,
+            "post_url": post_url,
+            "pdf_url": info.get("pdf_url", ""),
+            "filename": filename,
+            "report_number": info.get("report_number"),
+        }
+        conflicts.append(conflict)
+
+        if report_date_str in PARSER_PREFERRED_DATES:
+            parser_preferred.append(
+                {
+                    "needed": True,
+                    "nom": "DRC",
+                    "date": report_date_str,
+                    "values": {col: str(val) for col, val in extracted.items()},
+                    "missing_columns": [col for col in sorted(columns) if col not in extracted],
+                    "grid_indicators_found": sorted(extracted),
+                    "post_url": post_url,
+                    "pdf_url": info.get("pdf_url", ""),
+                    "filename": filename,
+                    "report_number": info.get("report_number"),
+                    "downloaded_report": False,
+                    "reason": "parser preferred for known GitHub/INSP same-date conflict",
+                }
+            )
+
+    conflicts.sort(key=lambda item: (item["date"], item.get("report_number") or ""))
+    parser_preferred.sort(key=lambda item: item["date"])
+    return parser_preferred, conflicts
+
+
 def build_wide_rows(states: list[CsvState]) -> tuple[list[dict[str, str]], list[str]]:
     columns = ID_COLUMNS + [state.column for state in states]
     by_key: dict[tuple[str, str], dict[str, str]] = {}
@@ -956,6 +1380,7 @@ def apply_fallback_to_wide_rows(
     rows: list[dict[str, str]],
     columns: list[str],
     fallback: dict,
+    overwrite: bool = False,
 ) -> bool:
     if not fallback.get("needed") or not fallback.get("values"):
         return False
@@ -972,11 +1397,55 @@ def apply_fallback_to_wide_rows(
 
     changed = False
     for column, value in fallback["values"].items():
-        if column in columns and not target.get(column):
+        if column in columns and (overwrite or not target.get(column)):
+            if target.get(column) == value:
+                continue
+            if not fallback_value_is_plausible(rows, fallback, column, value):
+                print(
+                    "INSP fallback rejected implausible value: "
+                    f"{fallback['date']} {column}={value}",
+                    file=sys.stderr,
+                )
+                continue
             target[column] = value
             changed = True
     rows.sort(key=lambda row: (row["date"], row["nom"]))
     return changed
+
+
+def fallback_value_is_plausible(
+    rows: list[dict[str, str]],
+    fallback: dict,
+    column: str,
+    value: str,
+) -> bool:
+    if column not in STRICT_CUMULATIVE_COLUMNS:
+        return True
+    try:
+        target_date = parse_iso_date(fallback["date"])
+        target_value = parse_int(value)
+    except (KeyError, ValueError):
+        return False
+
+    prev_values: list[int] = []
+    next_values: list[int] = []
+    for row in rows:
+        if row.get("nom") != fallback.get("nom") or not row.get(column):
+            continue
+        try:
+            row_date = parse_iso_date(row["date"])
+            row_value = parse_int(row[column])
+        except (KeyError, ValueError):
+            continue
+        if row_date < target_date:
+            prev_values.append(row_value)
+        elif row_date > target_date:
+            next_values.append(row_value)
+
+    return (
+        (not prev_values or target_value >= max(prev_values))
+        and (not next_values or target_value <= min(next_values))
+    )
 
 
 def render_csv(rows: list[dict[str, str]], columns: list[str]) -> str:
@@ -994,11 +1463,15 @@ def write_combined_csv(
     combined_path: Path,
     dry_run: bool,
     extra_fallbacks: list[dict] | None = None,
+    parser_preferred_fallbacks: list[dict] | None = None,
 ) -> tuple[bool, list[str], list[dict[str, str]]]:
     rows, columns = build_wide_rows(states)
     fallback_changed = apply_fallback_to_wide_rows(rows, columns, fallback)
     for extra in extra_fallbacks or []:
         if apply_fallback_to_wide_rows(rows, columns, extra):
+            fallback_changed = True
+    for parser_preferred in parser_preferred_fallbacks or []:
+        if apply_fallback_to_wide_rows(rows, columns, parser_preferred, overwrite=True):
             fallback_changed = True
     if not dry_run:
         atomic_write_text(combined_path, render_csv(rows, columns))
@@ -1018,6 +1491,8 @@ def update_metadata(
     fallback_changed: bool,
     dry_run: bool,
     gap_fallbacks: list[dict] | None = None,
+    parser_preferred_fallbacks: list[dict] | None = None,
+    github_parser_conflicts: list[dict] | None = None,
 ) -> None:
     metadata["github"] = {
         "api_url": github_api_url,
@@ -1044,6 +1519,9 @@ def update_metadata(
     }
     metadata["insp_fallback"] = fallback
     metadata["insp_gap_fallbacks"] = gap_fallbacks or []
+    metadata["parser_preferred_dates"] = sorted(PARSER_PREFERRED_DATES)
+    metadata["insp_parser_preferred_overrides"] = parser_preferred_fallbacks or []
+    metadata["github_parser_conflicts"] = github_parser_conflicts or []
     if not dry_run:
         save_json(metadata_path, metadata)
 
@@ -1120,6 +1598,8 @@ def main() -> int:
 
     fallback: dict = {"needed": False, "values": {}, "missing_columns": []}
     gap_fallbacks: list[dict] = []
+    parser_preferred_fallbacks: list[dict] = []
+    github_parser_conflicts: list[dict] = []
     if not args.skip_insp:
         try:
             fallback = maybe_extract_insp_fallback(
@@ -1158,8 +1638,29 @@ def main() -> int:
             )
             traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
 
+        try:
+            parser_preferred_fallbacks, github_parser_conflicts = (
+                extract_existing_date_insp_audit(
+                    manifest_path=insp_manifest,
+                    existing_rows=prelim_rows,
+                    columns=set(latest_dates_by_column),
+                    out_dir=insp_out,
+                )
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(
+                f"INSP/GitHub same-date audit skipped due to error: {exc}",
+                file=sys.stderr,
+            )
+            traceback.print_exception(type(exc), exc, exc.__traceback__, file=sys.stderr)
+
     fallback_changed, columns, rows = write_combined_csv(
-        states, fallback, combined_out, args.dry_run, extra_fallbacks=gap_fallbacks
+        states,
+        fallback,
+        combined_out,
+        args.dry_run,
+        extra_fallbacks=gap_fallbacks,
+        parser_preferred_fallbacks=parser_preferred_fallbacks,
     )
     update_metadata(
         metadata_path,
@@ -1174,6 +1675,8 @@ def main() -> int:
         fallback_changed,
         args.dry_run,
         gap_fallbacks=gap_fallbacks,
+        parser_preferred_fallbacks=parser_preferred_fallbacks,
+        github_parser_conflicts=github_parser_conflicts,
     )
 
     downloaded_count = sum(1 for state in states if state.downloaded)
@@ -1212,6 +1715,20 @@ def main() -> int:
                 print("    missing in report: " + ", ".join(gf["missing_columns"]))
     elif not args.skip_insp:
         print("INSP gap fallbacks: none found")
+
+    if args.skip_insp:
+        print("INSP/GitHub same-date audit: skipped")
+    elif github_parser_conflicts:
+        print(f"INSP/GitHub same-date conflicts: {len(github_parser_conflicts)} date(s)")
+        for conflict in github_parser_conflicts:
+            print(
+                f"  {conflict['date']} from "
+                f"{conflict.get('filename') or conflict['post_url']}; "
+                f"preferred={conflict['preferred_source']}; "
+                f"{len(conflict['differences'])} differing field(s)"
+            )
+    else:
+        print("INSP/GitHub same-date conflicts: none")
 
     print(
         f"Combined national CSV: {combined_out} "
