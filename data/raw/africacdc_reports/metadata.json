@@ -673,6 +673,39 @@
       "filename": "2026-08-28_bundibugyo_sitrep.pdf",
       "downloaded": true,
       "downloaded_at": "2026-09-01T00:17:44.607194+00:00"
+    },
+    "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-august-29-2026": {
+      "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-august-29-2026",
+      "report_date": "2026-08-29",
+      "title": "Bundibugyo Virus Disease Outbreak Situational Report August 29, 2026 — Africa Health Knowledge Hub",
+      "sitrep_no": null,
+      "found": true,
+      "pdf_url": "https://khub.africacdc.org/storage/uploads/publications/sm2eZrGEGhG8Lkv03loIp6Vl6HMY6g9qILhfaoed.pdf",
+      "filename": "2026-08-29_bundibugyo_sitrep.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-09-03T00:17:17.568287+00:00"
+    },
+    "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-august-30-2026": {
+      "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-august-30-2026",
+      "report_date": "2026-08-30",
+      "title": "Bundibugyo Virus Disease Outbreak Situational Report August 30, 2026 — Africa Health Knowledge Hub",
+      "sitrep_no": null,
+      "found": true,
+      "pdf_url": "https://khub.africacdc.org/storage/uploads/publications/V2p0Mr64AcxaACaGVsdJkfY24RgY2WRHgBBmQVCN.pdf",
+      "filename": "2026-08-30_bundibugyo_sitrep.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-09-03T00:17:20.737604+00:00"
+    },
+    "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-september-1-2026": {
+      "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-september-1-2026",
+      "report_date": "2026-09-01",
+      "title": "Bundibugyo Virus Disease Outbreak Situational Report September 1, 2026 — Africa Health Knowledge Hub",
+      "sitrep_no": null,
+      "found": true,
+      "pdf_url": "https://khub.africacdc.org/storage/uploads/publications/u7EXw4HVSruhyXvYg92HZyrQ5mUhZrAUdkENlWAt.pdf",
+      "filename": "2026-09-01_bundibugyo_sitrep.pdf",
+      "downloaded": true,
+      "downloaded_at": "2026-09-03T00:17:30.412687+00:00"
     }
   }
 }
