@@ -769,6 +769,20 @@
       "report_date": "2026-09-09",
       "report_number": "118",
       "downloaded_at": "2026-09-12T00:19:07.665061+00:00"
+    },
+    "https://insp.cd/sitrep-n121-mvebdb-12-09-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/09/SitRep_MVEBDB_121_12_09_2026.pdf",
+      "filename": "2026-09-12_INSP_report.pdf",
+      "report_date": "2026-09-12",
+      "report_number": "121",
+      "downloaded_at": "2026-09-15T00:18:53.651115+00:00"
+    },
+    "https://insp.cd/sitrep-n120-mvebdb-11-09-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/09/SitRep_MVEBDB_120_11_09_2026.pdf",
+      "filename": "2026-09-11_INSP_report.pdf",
+      "report_date": "2026-09-11",
+      "report_number": "120",
+      "downloaded_at": "2026-09-15T00:19:01.532656+00:00"
     }
   },
   "outdated_posts": {
