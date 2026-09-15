@@ -3128,7 +3128,8 @@
  {
   "source": [
    "Radio Okapi",
-   "Congo Quotidien"
+   "Congo Quotidien",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -3148,6 +3149,24 @@
     "date_published": "2026-09-14",
     "date_accessed": "2026-09-15",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Bule",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Ebola",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
    }
   ],
   "geography": [
@@ -3160,13 +3179,14 @@
   "starting_date": null,
   "end_date": "2026-09-14",
   "topic": "community deaths and accusations against response teams at Bule (Ituri)",
-  "acceptance_description": "Radio Okapi and Congo Quotidien (both 14 September 2026, French) report that several deaths occur in the community each day in the Bule health zone of Djugu territory, Ituri, and that response teams struggle to secure the bodies, take the required samples and organise dignified and safe burials. Both outlets say health staff report being accused by some residents and that response teams have been attacked, which the reporting links to distrust and to the difficulty of controlling transmission locally. Neither outlet quantifies the number of community deaths, refusals or incidents at Bule, and neither reports a date for the attacks described, so this is a qualitative mid-September signal for a locality not previously logged in this file. The two accounts are closely worded and appear to rest on the same local health-authority briefing rather than on independent observation.",
+  "acceptance_description": "Radio Okapi and Congo Quotidien (both 14 September 2026, French) report that several deaths occur in the community each day in the Bule health zone of Djugu territory, Ituri, and that response teams struggle to secure the bodies, take the required samples and organise dignified and safe burials. Both outlets say health staff report being accused by some residents and that response teams have been attacked, which the reporting links to distrust and to the difficulty of controlling transmission locally. Neither outlet quantifies the number of community deaths, refusals or incidents at Bule, and neither reports a date for the attacks described, so this is a qualitative mid-September signal for a locality not previously logged in this file. The two accounts are closely worded and appear to rest on the same local health-authority briefing rather than on independent observation. CORROBORATION (Telegram, public DR Congo news-aggregator channel, 14 September 2026, French): the same Bule/Fataki development was relayed independently on social media, headlined that community deaths are 'again' complicating the Ebola response there, with response teams reported to be struggling to secure bodies, obtain post-mortem samples and organise safe and dignified burials. The social relay adds no new figures.",
   "direction": "falling_acceptance",
   "confidence": "med"
  },
  {
   "source": [
-   "Radio Okapi"
+   "Radio Okapi",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -3174,6 +3194,24 @@
     "source": "Radio Okapi",
     "source_type": "news_outlet",
     "url": "https://www.radiookapi.net/2026/09/13/actualite/sante/ebola-louganda-impose-une-quarantaine-de-21-jours-aux-eleves-en",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Ouganda",
+    "date_published": "2026-09-13",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=%C3%A9l%C3%A8ves",
     "date_published": "2026-09-13",
     "date_accessed": "2026-09-15",
     "language": "fr"
@@ -3186,13 +3224,14 @@
   "starting_date": null,
   "end_date": "2026-09-13",
   "topic": "anti-stigma and compliance framing of Uganda's 21-day quarantine for pupils from DR Congo",
-  "acceptance_description": "Radio Okapi (13 September 2026, French) reports that Uganda's education ministry now requires pupils arriving from DR Congo to complete 21 days of supervised quarantine, with a final medical assessment and a written health-service certificate before any school may admit them, and bars pupils who cross the DRC-Uganda border daily from attending Ugandan schools while transmission remains active. Two acceptance-relevant features of the directive are reported: schools are told to preserve the enrolled places of quarantined pupils, and authorities insist on confidentiality and non-discrimination to avoid stigmatising them; non-compliance is framed as a serious breach of public-health measures. The outlet reports no reaction from parents, schools or Congolese officials and no data on how many pupils are affected or comply, so the record captures an anticipated stigma risk and the measure designed against it, not observed acceptance.",
+  "acceptance_description": "Radio Okapi (13 September 2026, French) reports that Uganda's education ministry now requires pupils arriving from DR Congo to complete 21 days of supervised quarantine, with a final medical assessment and a written health-service certificate before any school may admit them, and bars pupils who cross the DRC-Uganda border daily from attending Ugandan schools while transmission remains active. Two acceptance-relevant features of the directive are reported: schools are told to preserve the enrolled places of quarantined pupils, and authorities insist on confidentiality and non-discrimination to avoid stigmatising them; non-compliance is framed as a serious breach of public-health measures. The outlet reports no reaction from parents, schools or Congolese officials and no data on how many pupils are affected or comply, so the record captures an anticipated stigma risk and the measure designed against it, not observed acceptance. CORROBORATION (Telegram, public DR Congo news-aggregator channel, 13 September 2026, French): the 21-day quarantine for pupils arriving from DR Congo was also relayed on social media, with a very low view count and no accompanying community reaction; no compliance, enrolment or informal-crossing data is attached to the social relay.",
   "direction": "n/a",
   "confidence": "low"
  },
  {
   "source": [
-   "Congo Quotidien"
+   "Congo Quotidien",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -3200,6 +3239,24 @@
     "source": "Congo Quotidien",
     "source_type": "news_outlet",
     "url": "https://www.congoquotidien.com/2026/09/11/ebola-bunia-ecoles-ituri/",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Ebola",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=%C3%A9l%C3%A8ves",
     "date_published": "2026-09-11",
     "date_accessed": "2026-09-15",
     "language": "fr"
@@ -3214,7 +3271,7 @@
   "starting_date": null,
   "end_date": "2026-09-11",
   "topic": "reassuring parents and teachers after confirmed Ebola cases inside Bunia schools",
-  "acceptance_description": "Congo Quotidien (11 September 2026, French) reports four confirmed Ebola cases in two Bunia schools: three pupils at Complexe Scolaire Ebenezer (two second-year primary pupils, one of whom died, and one eighth-year pupil, the latter two from the same family, suggesting household transmission) and one second-year primary pupil at Ecole Primaire Maranatha, a school relocated to Bunia from Nizi in Djugu territory; a secondary pupil also died during the holidays, outside the school setting. Classes were kept open and provincial health-division staff were posted to the affected schools, with the divisional official Yvon Abwasey Mouke quoted saying their presence is intended to reassure parents and teaching staff. The outlet reports no parental or teacher reaction to the in-school cases and no attendance data, so what is recorded is an official reassurance effort at a moment of heightened risk to acceptance, not a measured shift in confidence.",
+  "acceptance_description": "Congo Quotidien (11 September 2026, French) reports four confirmed Ebola cases in two Bunia schools: three pupils at Complexe Scolaire Ebenezer (two second-year primary pupils, one of whom died, and one eighth-year pupil, the latter two from the same family, suggesting household transmission) and one second-year primary pupil at Ecole Primaire Maranatha, a school relocated to Bunia from Nizi in Djugu territory; a secondary pupil also died during the holidays, outside the school setting. Classes were kept open and provincial health-division staff were posted to the affected schools, with the divisional official Yvon Abwasey Mouke quoted saying their presence is intended to reassure parents and teaching staff. The outlet reports no parental or teacher reaction to the in-school cases and no attendance data, so what is recorded is an official reassurance effort at a moment of heightened risk to acceptance, not a measured shift in confidence. CORROBORATION (Telegram, public DR Congo news-aggregator channel, 11 September 2026, French): the same day the channel relayed both the four pupil infections including one death and, separately, that classes were continuing in the affected Ituri schools. The juxtaposition on social media is the signal - schools kept open after in-school transmission, ten days after a reopening that other records describe as sparsely attended - but the relays carry no post-infection attendance figures and no direct parent reaction.",
   "direction": "mixed",
   "confidence": "low"
  },
@@ -3280,115 +3337,6 @@
   "acceptance_description": "Radio Okapi (13 September 2026, French) reports from the Plaine de Savo displacement site in Djugu territory, Ituri, where three Ebola cases were confirmed, that handwashing devices remain insufficient for a site holding more than 70,000 displaced people living five to ten to a shelter; a displaced-persons' committee leader says there are not enough water containers or buckets for handwashing and that people manage with what they have. This records a material obstacle to complying with the handwashing measures being promoted, rather than refusal of them: the outlet reports no resistance to the response at the site and quotes the committee calling on authorities and humanitarian partners to strengthen support. Congo Quotidien (13 September 2026, French) carries the same confirmation of three cases and transfer to Fataki hospital without the handwashing detail. Single-source for the compliance obstacle.",
   "direction": "mixed",
   "confidence": "low"
- },
- {
-  "source": [
-   "Telegram"
-  ],
-  "source_history": [
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Bule",
-    "date_published": "2026-09-14",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   },
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Ebola",
-    "date_published": "2026-09-14",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   }
-  ],
-  "geography": [
-   "Democratic Republic of the Congo",
-   "Ituri",
-   "Djugu",
-   "Fataki",
-   "Bule"
-  ],
-  "starting_date": null,
-  "end_date": "2026-09-14",
-  "topic": "community deaths and burial obstruction at Bule (new Ituri locality, mid-September)",
-  "acceptance_description": "A public Telegram news-aggregator channel covering DR Congo relayed a Radio Okapi report on 14 September 2026 (French) headlined that community deaths are 'again complicating' the Ebola response at Bule, in the Fataki health zone of Djugu territory, Ituri. Per the relayed report, several deaths are occurring in the community each day and response teams are having difficulty securing the bodies, taking the post-mortem samples needed for confirmation, and organising safe and dignified burials. This flags Bule/Fataki as a locality where deaths outside the formal system and family-controlled burials persist, distinct from the Bunia, Rwampara, Mambasa and Haut-Uele episodes already recorded. Signal comes from a single aggregator channel relaying one outlet; no counts of refused burials or of community deaths are given in the relayed text.",
-  "direction": "falling_acceptance",
-  "confidence": "med"
- },
- {
-  "source": [
-   "Telegram"
-  ],
-  "source_history": [
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Ouganda",
-    "date_published": "2026-09-13",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   },
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=%C3%A9l%C3%A8ves",
-    "date_published": "2026-09-13",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   }
-  ],
-  "geography": [
-   "Uganda",
-   "Democratic Republic of the Congo"
-  ],
-  "starting_date": "2026-09-13",
-  "end_date": null,
-  "topic": "Uganda's 21-day quarantine for pupils arriving from DR Congo (screening/quarantine compliance)",
-  "acceptance_description": "A public Telegram news-aggregator channel covering DR Congo relayed on 13 September 2026 (French, sourced to Radio Okapi) that Uganda is imposing a 21-day quarantine on pupils arriving from DR Congo, ahead of the Ugandan third school term. The relayed post reports the measure only; it gives no information on how many pupils are affected, whether families comply, or whether pupils are instead crossing informally. The channel post showed a very low view count, so this is a measure announcement with no observable acceptance signal attached. Recorded here as a new compliance test at the Uganda-DR Congo border affecting a school-age population that regularly crosses; direction is left as not applicable because no behavioural response has been observed yet.",
-  "direction": "n/a",
-  "confidence": "med"
- },
- {
-  "source": [
-   "Telegram"
-  ],
-  "source_history": [
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Ebola",
-    "date_published": "2026-09-11",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   },
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=%C3%A9l%C3%A8ves",
-    "date_published": "2026-09-11",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   }
-  ],
-  "geography": [
-   "Democratic Republic of the Congo",
-   "Ituri",
-   "Bunia"
-  ],
-  "starting_date": "2026-09-11",
-  "end_date": null,
-  "topic": "pupil infections in Bunia schools with classes kept open (September episode)",
-  "acceptance_description": "A public Telegram news-aggregator channel covering DR Congo relayed on 11 September 2026 (French, sourced to Radio Okapi) that four pupils in Bunia, Ituri, were infected with Ebola, one of whom died, and - in a separate post the same day - that classes are continuing in the Ituri schools where cases occurred. The juxtaposition is the signal: the authorities are keeping schools open after in-school infections, ten days after a reopening that other records in this file describe as sparsely attended because parents feared contagion. The relayed posts carry no attendance figures after the infections were announced and no direct parent reaction, so whether this hardens or softens parental willingness to send children is not yet observable. This is a later and more specific episode than the 1 September reopening records and is kept separate from them.",
-  "direction": "mixed",
-  "confidence": "med"
  },
  {
   "source": [

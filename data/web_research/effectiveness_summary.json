@@ -3395,7 +3395,8 @@
  {
   "source": [
    "Radio Okapi",
-   "Congo Quotidien"
+   "Congo Quotidien",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -3415,6 +3416,15 @@
     "date_published": "2026-09-14",
     "date_accessed": "2026-09-15",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Damas",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
    }
   ],
   "geography": [
@@ -3426,7 +3436,7 @@
   "starting_date": "2026-09-13",
   "end_date": "2026-09-14",
   "topic": "responder pay: full suspension of the response in Damas health zone (September episode)",
-  "effectiveness_description": "Radio Okapi (14 September 2026, French) reports that doctors, nurses, hygienists and community health workers in the Damas health zone of Djugu territory, Ituri, suspended Ebola response activities from Monday, which the outlet dates 13 September 2026, demanding payment of three months of risk bonuses and allowances and a regular supply of personal protective equipment, and making resumption conditional on those demands in a letter to health authorities. The activities halted are patient care, upkeep of the treatment site, contact tracing, safe and dignified burials and prevention awareness work. A worker representative attributes the stoppage to promises on regularising their rights not being kept. Radio Okapi says the response coordination had not yet responded publicly, and notes that drivers and ambulance operators had stopped work for four days the previous week over the same three months of arrears. Congo Quotidien (14 September 2026, French) carries the same account in its daily briefing and states that the suspension interrupts patient care, contact tracing and safe burials, raising transmission risk for the population. Neither outlet says how many workers are involved, how many patients or contacts are affected, or whether the stoppage has since ended. This is a distinct September episode; the July and August pay stoppages are recorded separately in this file.",
+  "effectiveness_description": "Radio Okapi (14 September 2026, French) reports that doctors, nurses, hygienists and community health workers in the Damas health zone of Djugu territory, Ituri, suspended Ebola response activities from Monday, which the outlet dates 13 September 2026, demanding payment of three months of risk bonuses and allowances and a regular supply of personal protective equipment, and making resumption conditional on those demands in a letter to health authorities. The activities halted are patient care, upkeep of the treatment site, contact tracing, safe and dignified burials and prevention awareness work. A worker representative attributes the stoppage to promises on regularising their rights not being kept. Radio Okapi says the response coordination had not yet responded publicly, and notes that drivers and ambulance operators had stopped work for four days the previous week over the same three months of arrears. Congo Quotidien (14 September 2026, French) carries the same account in its daily briefing and states that the suspension interrupts patient care, contact tracing and safe burials, raising transmission risk for the population. Neither outlet says how many workers are involved, how many patients or contacts are affected, or whether the stoppage has since ended. This is a distinct September episode; the July and August pay stoppages are recorded separately in this file. CORROBORATION (Telegram, public DR Congo news-aggregator channel, 14 September 2026, French): the suspension in Damas was also relayed on social media, dating the stoppage from Monday 13 September, attributing it to doctors, nurses, hygienists and community relays demanding three months of unpaid hazard bonuses and benefits plus regular PPE supply, with resumption made conditional on those demands in a letter to health authorities, and noting that response vehicle and ambulance drivers in the area had already staged a four-day stoppage the previous week.",
   "direction": "not_working",
   "confidence": "med"
  },
@@ -3464,7 +3474,8 @@
    "Radio Okapi",
    "Actualite.cd",
    "20 minutes (AFP)",
-   "Congo Quotidien"
+   "Congo Quotidien",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -3502,6 +3513,15 @@
     "date_published": "2026-09-13",
     "date_accessed": "2026-09-15",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Ebola",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15",
+    "language": "fr"
    }
   ],
   "geography": [
@@ -3515,7 +3535,7 @@
   "starting_date": "2026-09-10",
   "end_date": "2026-09-13",
   "topic": "official claim that the peak is past and the epidemic 'under control', with countervailing indicators",
-  "effectiveness_description": "Following a technical evaluation held in Kinshasa on 10 September 2026, the Congolese response team and government declared the epidemic under control. Radio Okapi (11 September 2026, French) reports the assessment that the epidemic curve has passed its peak and is descending, with daily confirmed cases and deaths falling and transmission reduced including in former epicentres, and quotes the virologist Placide Mbala saying the curve is in its descending phase while urging caution that several more weeks are needed to see the actual effects of the measures taken. Actualite.cd (12 September 2026, French) reports the government spokesperson placing the peak at the start of the third week of August 2026 and saying all parameters point to a fall, citing ten of the 61 affected health zones with no new case for at least 21 days and a slowdown in the Nia-Nia, Nizi and Mongbwalu health zones of Ituri. Agence France-Presse copy carried by 20 minutes (13 September 2026, French) reports the same peak claim and the same ten-zone figure. Congo Quotidien (13 September 2026, French) reports Prime Minister Judith Suminwa Tuluka calling at the cabinet council for reinforced vigilance and for teams to redouble efforts to hold the downward trend. The same reporting carries countervailing indicators: Actualite.cd lists continuing localised flare-ups at Beni, Isiro, Komanda, Butembo and Mangala, North Kivu treatment centres at 141.4 percent occupancy, and a first case in a seventh province. The claim is an official assessment relayed by several outlets rather than an independent evaluation, and the outlets themselves attach caveats; recorded as a claimed turning point that had not been independently confirmed at the time of writing.",
+  "effectiveness_description": "Following a technical evaluation held in Kinshasa on 10 September 2026, the Congolese response team and government declared the epidemic under control. Radio Okapi (11 September 2026, French) reports the assessment that the epidemic curve has passed its peak and is descending, with daily confirmed cases and deaths falling and transmission reduced including in former epicentres, and quotes the virologist Placide Mbala saying the curve is in its descending phase while urging caution that several more weeks are needed to see the actual effects of the measures taken. Actualite.cd (12 September 2026, French) reports the government spokesperson placing the peak at the start of the third week of August 2026 and saying all parameters point to a fall, citing ten of the 61 affected health zones with no new case for at least 21 days and a slowdown in the Nia-Nia, Nizi and Mongbwalu health zones of Ituri. Agence France-Presse copy carried by 20 minutes (13 September 2026, French) reports the same peak claim and the same ten-zone figure. Congo Quotidien (13 September 2026, French) reports Prime Minister Judith Suminwa Tuluka calling at the cabinet council for reinforced vigilance and for teams to redouble efforts to hold the downward trend. The same reporting carries countervailing indicators: Actualite.cd lists continuing localised flare-ups at Beni, Isiro, Komanda, Butembo and Mangala, North Kivu treatment centres at 141.4 percent occupancy, and a first case in a seventh province. The claim is an official assessment relayed by several outlets rather than an independent evaluation, and the outlets themselves attach caveats; recorded as a claimed turning point that had not been independently confirmed at the time of writing. CORROBORATION (Telegram, public DR Congo news-aggregator channel, 11 September 2026, French): the 'sous controle' framing was relayed on social media on 11 September, attributed first to the response team and then to the Minister of Health, alongside mention of 'une tendance a la baisse'. On the same channel and the same day, posts also relayed the outbreak reaching a seventh province with a confirmed case and death in the Gbulu health zone of Sud-Ubangi, and the epidemic passing 7,000 cases - so on social media the control claim circulated side by side with evidence of continued geographic extension.",
   "direction": "mixed",
   "confidence": "med"
  },
@@ -3845,34 +3865,6 @@
  },
  {
   "source": [
-   "Telegram"
-  ],
-  "source_history": [
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Damas",
-    "date_published": "2026-09-14",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   }
-  ],
-  "geography": [
-   "Democratic Republic of the Congo",
-   "Ituri",
-   "Djugu",
-   "Damas"
-  ],
-  "starting_date": "2026-09-13",
-  "end_date": null,
-  "topic": "responder pay: Ebola response suspended in Damas health zone (mid-September episode)",
-  "effectiveness_description": "A public Telegram news-aggregator channel covering DR Congo relayed a Radio Okapi report on 14 September 2026 (French) that Ebola response activities have been suspended in the Damas health zone, Djugu territory, Ituri. The suspension began on Monday 13 September: doctors, nurses, hygienists and community relays stopped work over three months of unpaid hazard bonuses and benefits and over irregular supply of personal protective equipment, and in a letter to health authorities made resumption conditional on those demands being met. The relayed account adds that drivers of response vehicles and ambulances in the area had already staged a four-day stoppage the previous week. This is a distinct September episode in an additional health zone, following the earlier pay-related stoppages recorded for Bunia, Mongbwalu, Nizi, Kasenyi and Kisangani, and it means a health zone in the epicentre province has no functioning response while the dispute lasts. No figure is given for how many staff are involved or for the activities lost.",
-  "direction": "not_working",
-  "confidence": "med"
- },
- {
-  "source": [
    "Radio Moto (community radio, Butembo)"
   ],
   "source_history": [
@@ -3897,31 +3889,6 @@
   "topic": "infection prevention and control failures among health workers in Katwa health zone",
   "effectiveness_description": "Radio Moto, a community radio outlet in Butembo, reported (14 September 2026, French) that 16 care providers in Katwa health zone have been infected with Ebola since the outbreak began in May 2026 and that three of them have died. A doctor quoted in the report attributes the infections to the point of first contact rather than to treatment-centre practice: patients arrive without anyone knowing whether they have Ebola, malaria or typhoid, staff receive and treat them, and contamination happens there. His recommended fix is that health workers treat every patient as a suspect case and assess risk to decide between standard and enhanced personal protective equipment; the report says facilities are being equipped with protective material and staff given prevention training. The outlet also gives zone-level context as reported - Katwa with 487 confirmed cases, 333 deaths and 78 recoveries, and Butembo with 228 confirmed cases, 157 deaths, 18 recoveries and 39 active cases - which is cited here only to situate the health-worker infections. This extends the health-worker IPC failure signal, previously recorded for Bunia in Ituri, into North Kivu, and locates the failure at triage rather than in isolation units. Single outlet.",
   "direction": "not_working",
-  "confidence": "med"
- },
- {
-  "source": [
-   "Telegram"
-  ],
-  "source_history": [
-   {
-    "agent": "social",
-    "source": "Telegram",
-    "source_type": "social_media",
-    "url": "https://t.me/s/congonet24?q=Ebola",
-    "date_published": "2026-09-11",
-    "date_accessed": "2026-09-15",
-    "language": "fr"
-   }
-  ],
-  "geography": [
-   "Democratic Republic of the Congo"
-  ],
-  "starting_date": "2026-09-11",
-  "end_date": null,
-  "topic": "official claim that the epidemic is 'under control' with a declining curve",
-  "effectiveness_description": "A public Telegram news-aggregator channel covering DR Congo relayed several posts on 11 September 2026 (French) in which the response team and then the Minister of Health describe the 17th Ebola epidemic as 'desormais sous controle' (now under control), with authorities noting 'une tendance a la baisse' in the epidemic's progression. The same day's posts on the same channel simultaneously relayed that the outbreak had reached a seventh province, with a governor confirming a case and a death in the Gbulu health zone of Sud-Ubangi, and that the epidemic had passed 7,000 cases - so the 'under control' claim was issued alongside evidence of continued geographic extension. Recorded as an official effectiveness assessment whose direction cannot be independently judged from this source: the relayed posts give no case-trend series, and the claim sits uneasily beside the same channel's mid-September relays of suspended response activities in Damas and obstructed burials at Bule. Treated as a claim to be tested rather than as a verified turning point.",
-  "direction": "mixed",
   "confidence": "med"
  },
  {
