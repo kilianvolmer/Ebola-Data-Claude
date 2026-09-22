@@ -3200,5 +3200,32 @@
     "finding_description": "Outlets covering the 19 September Ervebo launch in Bunia give incompatible accounts of the programme's size, apparently by converting dose allocations into people and by merging the compassionate-use campaign with the research study. Al Jazeera (20 September 2026) describes 50,000 health and frontline workers receiving Ervebo with 20,000 enrolled in a one-year clinical trial run by WHO and MSF. Associated Press copy carried by PBS News (19 September) and TimesLIVE (20 September) instead describes a campaign targeting 20,000 frontline workers across Ituri and North Kivu over six to nine months, and separately restates the approved 70,000-dose stockpile release as 50,000 doses for frontline and health workers and 20,000 doses for clinical trials - dose figures, not people. Xinhua copy in The Peninsula Qatar (20 September) describes the BRAVO study as aiming to vaccinate about 20,000 frontline workers in Ituri and North Kivu with nine to twelve months of follow-up. So 50,000 appears as a number of people in one outlet and a number of doses in another, 20,000 appears as the trial arm in some accounts and as the entire frontline target in others, and the follow-up period is given as six to nine or nine to twelve months depending on the outlet. A separate, smaller divergence concerns coverage already achieved: Al Jazeera (16 September) reports more than 3,000 vaccinated while Xinhua (20 September) reports 3,771 as of 17 September, which may simply be four days apart. Anyone using announced vaccination targets as an input should note that the headline numbers are not measuring the same thing. Flagged, not resolved.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Ebola",
+        "date_published": null,
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kinshasa",
+      "United States"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-21",
+    "topic": "diplomacy: the president's UN General Assembly trip dropped over Ebola-linked travel restrictions",
+    "finding_description": "A public Congolese Telegram news-aggregator channel carried on 21 September 2026 (French) an item reporting that President Felix Tshisekedi had given up travelling to the United Nations General Assembly because of Ebola-related travel restrictions. The item is headline-level and the channel relays Congolese radio and news copy rather than reporting independently; it gives no detail on which restrictions applied, who would represent the country, or whether other factors contributed. Recorded as the social-media trace of a governance and diplomatic consequence of the outbreak, distinct from the separately recorded reports of third-country travel restrictions running counter to WHO advice. No case, death or intervention data is implied, and the characterisation of the cause is the channel's, not an independent finding.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

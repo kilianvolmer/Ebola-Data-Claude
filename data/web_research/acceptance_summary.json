@@ -615,7 +615,8 @@
       "Deutsche Welle (via allAfrica)",
       "Euronews",
       "AfricaNews RDC",
-      "Radio Okapi"
+      "Radio Okapi",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -716,6 +717,15 @@
         "date_published": "2026-08-27",
         "date_accessed": "2026-09-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/bbcnewsafrique/videos/la-propagation-de-fausses-informations-sur-ebola-en-rdc-tant-au-sein-des-communa/1353672140286657/",
+        "date_published": null,
+        "date_accessed": "2026-09-22",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -726,7 +736,7 @@
     "starting_date": "2026-05-15",
     "end_date": "2026-08-27",
     "topic": "violence against Ebola responders (aggregate tally)",
-    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks. Update from later reporting: Associated Press copy carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) reports at least 12 attacks on health facilities since mid-May. That tally is much smaller than OCHA's 76 security incidents because it counts attacks on facilities rather than all security incidents affecting response teams and aid workers; the two figures are not directly comparable and no outlet reconciles them. Independent social-media corroboration of the pattern rather than the tally: Reuters Africa's X account posted on 15 June 2026 that one month after cases were confirmed in eastern Congo the true scale of the outbreak remained unknown, with major data gaps and persistent, sometimes violent, community resistance hampering the response, according to health workers and officials. No incident count is given in the post. Post text taken from search-result extracts (X returned HTTP 402 to direct fetching). Provenance of the AP '12 attacks' figure: PBS News (18 July 2026) carries the earliest AP version found, attributing 'at least 12 attacks' during the outbreak to Pierre Akilimali, incident manager for the Ebola response, speaking at a press briefing, and describing them as angry mobs storming treatment centres and targeting response teams in the field. The same figure was still being reported on 3-4 August, so it appears not to have been updated over roughly two weeks rather than to reflect a halt in incidents. TIME (22 July 2026) reports dozens of attacks against medical facilities and response teams since the outbreak began in May and says health workers have been held captive in some zones. Its 'dozens' sits between the AP count of facility attacks and the OCHA count of security incidents, but the magazine gives no tally of its own, so the aggregate remains unreconciled. Update, third week of August 2026: three outlets published aggregate attack tallies on the same days that do not reconcile. Al Jazeera (21 August 2026), reporting UN Senior Ebola Coordinator Julien Harneis, said more than 260 attacks on health workers had been reported in the past six months and eight health workers had been killed - a six-month window that is longer than the 15 May declaration period. Deutsche Welle, carried by allAfrica (21 August 2026, French), quoted Africa CDC Ebola response coordinator Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave a much narrower Red Cross-only count: 12 volunteers injured in 11 violent incidents since the outbreak was declared on 15 May. The three counts appear to use different scopes (all health workers and facilities, versus Red Cross volunteers only) and different time windows; no outlet reconciles them. Update, last week of August 2026: two further and again unreconciled figures. AfricaNews RDC (26 August 2026, French) reports 13 major incidents against response teams and health structures documented since May 2026, with no arrest or conviction to date, hotspots in Butembo (North Kivu) and Ituri, and incidents including attacks on morgues, arson of at least four health structures in Butembo, vandalised vehicles, assaults on health workers, patients absconding, and one case in which a police officer was lynched to death; it quotes WHO's Thierno Balde saying communities confront response teams almost every day. That count of 13 is an order of magnitude below the 'more than 100' and 'more than 260' figures published by other outlets on 21 August, and the scope behind each count is again not stated. Separately, Radio Okapi (27 August 2026, French) reports UN Secretary-General Antonio Guterres saying more than 40 health professionals have lost their lives, with treatment centres and ambulances attacked; the wording does not say whether those deaths were caused by violence or by infection, so it cannot be compared with the eight health workers Al Jazeera reported killed on 21 August.",
+    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks. Update from later reporting: Associated Press copy carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) reports at least 12 attacks on health facilities since mid-May. That tally is much smaller than OCHA's 76 security incidents because it counts attacks on facilities rather than all security incidents affecting response teams and aid workers; the two figures are not directly comparable and no outlet reconciles them. Independent social-media corroboration of the pattern rather than the tally: Reuters Africa's X account posted on 15 June 2026 that one month after cases were confirmed in eastern Congo the true scale of the outbreak remained unknown, with major data gaps and persistent, sometimes violent, community resistance hampering the response, according to health workers and officials. No incident count is given in the post. Post text taken from search-result extracts (X returned HTTP 402 to direct fetching). Provenance of the AP '12 attacks' figure: PBS News (18 July 2026) carries the earliest AP version found, attributing 'at least 12 attacks' during the outbreak to Pierre Akilimali, incident manager for the Ebola response, speaking at a press briefing, and describing them as angry mobs storming treatment centres and targeting response teams in the field. The same figure was still being reported on 3-4 August, so it appears not to have been updated over roughly two weeks rather than to reflect a halt in incidents. TIME (22 July 2026) reports dozens of attacks against medical facilities and response teams since the outbreak began in May and says health workers have been held captive in some zones. Its 'dozens' sits between the AP count of facility attacks and the OCHA count of security incidents, but the magazine gives no tally of its own, so the aggregate remains unreconciled. Update, third week of August 2026: three outlets published aggregate attack tallies on the same days that do not reconcile. Al Jazeera (21 August 2026), reporting UN Senior Ebola Coordinator Julien Harneis, said more than 260 attacks on health workers had been reported in the past six months and eight health workers had been killed - a six-month window that is longer than the 15 May declaration period. Deutsche Welle, carried by allAfrica (21 August 2026, French), quoted Africa CDC Ebola response coordinator Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave a much narrower Red Cross-only count: 12 volunteers injured in 11 violent incidents since the outbreak was declared on 15 May. The three counts appear to use different scopes (all health workers and facilities, versus Red Cross volunteers only) and different time windows; no outlet reconciles them. Update, last week of August 2026: two further and again unreconciled figures. AfricaNews RDC (26 August 2026, French) reports 13 major incidents against response teams and health structures documented since May 2026, with no arrest or conviction to date, hotspots in Butembo (North Kivu) and Ituri, and incidents including attacks on morgues, arson of at least four health structures in Butembo, vandalised vehicles, assaults on health workers, patients absconding, and one case in which a police officer was lynched to death; it quotes WHO's Thierno Balde saying communities confront response teams almost every day. That count of 13 is an order of magnitude below the 'more than 100' and 'more than 260' figures published by other outlets on 21 August, and the scope behind each count is again not stated. Separately, Radio Okapi (27 August 2026, French) reports UN Secretary-General Antonio Guterres saying more than 40 health professionals have lost their lives, with treatment centres and ambulances attacked; the wording does not say whether those deaths were caused by violence or by infection, so it cannot be compared with the eight health workers Al Jazeera reported killed on 21 August. A further tally, produced by open-source verification and relayed on social media. The Facebook page of BBC News Afrique published a video post (French; no publication date was displayed on the page, so none is recorded) stating that false claims about Ebola in DR Congo - that it does not exist, that it is witchcraft, or that it is a money-making scheme - are fuelling violence against health workers and health facilities, and that BBC Verify identified 15 incidents in the country over one month, of which four were fully verified. The verified cases are described as centring on claims that the disease was fabricated, that patients die in treatment centres, and that bodies should be given traditional burials despite the infection risk. The post refers to more than 1,000 confirmed cases in DR Congo, which would place it around late June or July 2026, but this is an inference and no date is recorded. Two cautions: the count uses a narrower denominator than the others here, since it counts only incidents the broadcaster could verify from footage and open sources, and no outlet reconciles it with OCHA's 76 security incidents, AP's 12 attacks on facilities or the later 100-plus and 260-plus figures; and secondary coverage of the same BBC Verify work surfaced in search results cites different numbers (12 cases of community resistance, seven verified from social-media footage). Those secondary pages were not read directly, so the discrepancy is noted and left unresolved.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -1798,7 +1808,8 @@
   {
     "source": [
       "EDMO Belux (AFP Afrique fact-check)",
-      "Facebook"
+      "Facebook",
+      "Instagram"
     ],
     "source_history": [
       {
@@ -1818,6 +1829,15 @@
         "date_published": "2026-08-24",
         "date_accessed": "2026-08-25",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Instagram",
+        "source_type": "social_media",
+        "url": "https://www.instagram.com/p/DcyVGfwCd31/",
+        "date_published": "2026-09-02",
+        "date_accessed": "2026-09-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1826,7 +1846,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "'the virus was introduced deliberately to attract funding' conspiracy (MISINFORMATION)",
-    "acceptance_description": "MISINFORMATION - the claims below are false and are recorded because they are circulating, not because they are true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) records conspiracy claims circulating on social media and in communities alleging that the authorities or NGOs deliberately introduced the virus in order to secure foreign funding, and quotes a commenter asserting that what is called Ebola is in fact arsenic poisoning. These are stronger variants of the 'the epidemic is a business' cynicism recorded separately from comment threads in Tshopo, and they attribute intent to the responders rather than only self-interest, which is the framing most closely associated elsewhere in this file with refusal of evacuation and with violence against facilities. No reach figures are given for these particular claims and no geography narrower than the country is specified, so confidence is low. A later variant of the same family of claims appeared in the comment thread under RFI's Facebook post of 24 August 2026 (French) on the 101st day of the outbreak: commenters speculated that the response is being deliberately sabotaged and tied the outbreak to geopolitical interest in DR Congo's natural resources. This resource-focused framing is close to, but not identical with, the funding-motive claim; it is unevidenced and is recorded because it is circulating.",
+    "acceptance_description": "MISINFORMATION - the claims below are false and are recorded because they are circulating, not because they are true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) records conspiracy claims circulating on social media and in communities alleging that the authorities or NGOs deliberately introduced the virus in order to secure foreign funding, and quotes a commenter asserting that what is called Ebola is in fact arsenic poisoning. These are stronger variants of the 'the epidemic is a business' cynicism recorded separately from comment threads in Tshopo, and they attribute intent to the responders rather than only self-interest, which is the framing most closely associated elsewhere in this file with refusal of evacuation and with violence against facilities. No reach figures are given for these particular claims and no geography narrower than the country is specified, so confidence is low. A later variant of the same family of claims appeared in the comment thread under RFI's Facebook post of 24 August 2026 (French) on the 101st day of the outbreak: commenters speculated that the response is being deliberately sabotaged and tied the outbreak to geopolitical interest in DR Congo's natural resources. This resource-focused framing is close to, but not identical with, the funding-motive claim; it is unevidenced and is recorded because it is circulating. September 2026 datapoint, and a further variant of the poisoning claim. The Instagram account of an international news outlet (Firstpost, India) posted on 2 September 2026 (English) that the outbreak had killed more than 3,000 people out of over 6,100 confirmed cases and was spreading faster than efforts to track it. In the visible comment thread a commenter asserted that it is not Ebola but poisoning resulting from mining. That claim is false and is recorded because it is circulating; it is the mining-specific form of the 'it is really poisoning' variant previously logged from an AFP Afrique fact-check. Qualifier: this is the comment section of a non-African international outlet, so the commenters are unlikely to be residents of affected zones, and it is a single comment rather than a measured trend. Commenters are private individuals and are referred to by role only.",
     "direction": "falling_acceptance",
     "confidence": "low"
   },
@@ -2228,7 +2248,8 @@
   },
   {
     "source": [
-      "Facebook"
+      "Facebook",
+      "Instagram"
     ],
     "source_history": [
       {
@@ -2248,6 +2269,15 @@
         "date_published": "2026-05-21",
         "date_accessed": "2026-09-08",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Instagram",
+        "source_type": "social_media",
+        "url": "https://www.instagram.com/p/DcyVGfwCd31/",
+        "date_published": "2026-09-02",
+        "date_accessed": "2026-09-22",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2256,7 +2286,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "apprehension about clinical trials in comment threads",
-    "acceptance_description": "A France 24 Afrique Facebook post of 11 August 2026 (French) reporting that WHO is calling for a clinical trial of the Ervebo vaccine drew a very small public reaction - 12 reactions, 3 comments, 1 share. Two of the three comments came from the same account: one asked, in effect, 'a clinical trial on humans?', and the other argued that the trial will be complicated because the population does not understand the barrier measures for the epidemic. This is a single low-engagement thread and is logged as a weak, early indicator rather than a trend: it suggests that framing the Ervebo rollout publicly as a trial may invite 'we are being experimented on' readings, and that perceived low public understanding is itself cited by commenters as an obstacle. No comment in this thread expressed outright refusal. An earlier and more articulate version of the same apprehension appears under a Facebook post by the Congolese outlet Actualite.cd of 21 May 2026 (French) relaying a Save the Children warning that the crisis will worsen without collective effort. A commenter presenting himself as a physician with a public-health qualification argued that response messaging should be recentred on hygiene, isolation and contact tracing rather than on vaccines, asserting that 15 of the 16 previous Congolese Ebola outbreaks were ended without vaccination, and warned that vaccine-forward communication feeds perceptions of 'pharmaceutical manipulation' and of an 'epidemic economy'. The historical assertion is the commenter's own and is not verified here. The significance for forecasting is that scepticism about a vaccine-centred strategy is being voiced by an apparently clinically trained local commenter, not only by lay accounts, which makes it more likely to be echoed. Single comment on one thread; confidence stays low.",
+    "acceptance_description": "A France 24 Afrique Facebook post of 11 August 2026 (French) reporting that WHO is calling for a clinical trial of the Ervebo vaccine drew a very small public reaction - 12 reactions, 3 comments, 1 share. Two of the three comments came from the same account: one asked, in effect, 'a clinical trial on humans?', and the other argued that the trial will be complicated because the population does not understand the barrier measures for the epidemic. This is a single low-engagement thread and is logged as a weak, early indicator rather than a trend: it suggests that framing the Ervebo rollout publicly as a trial may invite 'we are being experimented on' readings, and that perceived low public understanding is itself cited by commenters as an obstacle. No comment in this thread expressed outright refusal. An earlier and more articulate version of the same apprehension appears under a Facebook post by the Congolese outlet Actualite.cd of 21 May 2026 (French) relaying a Save the Children warning that the crisis will worsen without collective effort. A commenter presenting himself as a physician with a public-health qualification argued that response messaging should be recentred on hygiene, isolation and contact tracing rather than on vaccines, asserting that 15 of the 16 previous Congolese Ebola outbreaks were ended without vaccination, and warned that vaccine-forward communication feeds perceptions of 'pharmaceutical manipulation' and of an 'epidemic economy'. The historical assertion is the commenter's own and is not verified here. The significance for forecasting is that scepticism about a vaccine-centred strategy is being voiced by an apparently clinically trained local commenter, not only by lay accounts, which makes it more likely to be echoed. Single comment on one thread; confidence stays low. Further low-level datapoint, 2 September 2026. Under the Instagram post of an international news outlet (Firstpost, India, English) reporting that the outbreak had passed 3,000 deaths, a commenter asserted that these people are being used for medical testing; the comment showed 30 likes, the highest engagement visible in that thread, alongside prayers and expressions of concern. The claim is unevidenced and is recorded because it circulates. It matters for forecasting because the Ervebo rollout that reached the epicentre on 19 September 2026 is explicitly framed as a research protocol, which is the framing this narrative attaches to. Weighting qualifier: the thread belongs to a non-African outlet whose commenters are unlikely to be residents of Ituri or North Kivu, so it is weak evidence about acceptance inside the affected zones; confidence stays low.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -3542,7 +3572,9 @@
   },
   {
     "source": [
-      "Radio Okapi"
+      "Radio Okapi",
+      "Radio Moto (community radio, Butembo)",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -3551,6 +3583,24 @@
         "source_type": "news_outlet",
         "url": "https://www.radiookapi.net/2026/09/15/actualite/sante/lepidemie-debola-en-regression-en-ituri-le-dr-jean-jacques-muyembe",
         "date_published": "2026-09-15",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/16/rdc-ebola-connait-une-regression-des-cas-en-ituri/",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Ebola",
+        "date_published": null,
         "date_accessed": "2026-09-22",
         "language": "fr"
       }
@@ -3563,8 +3613,74 @@
     "starting_date": null,
     "end_date": "2026-09-14",
     "topic": "responder claim of improved community adherence and fewer attacks on facilities in Ituri (mid-September)",
-    "acceptance_description": "Radio Okapi (15 September 2026, French), reporting a press conference given in Bunia on 14 September by Dr Jean-Jacques Muyembe, says he attributed an improvement in Ituri's epidemiological indicators partly to community engagement, to earlier case detection and to a reduction in violence against medical facilities, and that the conditions seen during the most difficult periods of the response are no longer present. The report refers to improved community adherence and to faster referral, and says Muyembe called for new public funding and partner support so that gains are consolidated and the epidemic does not resurge. Heavy qualifiers apply: this is the response leadership's own characterisation, relayed by one outlet; no community members are quoted, and no acceptance metric - refusal counts, burial-team incidents, contact-tracing consent or presentation delay - is given to support it. It runs alongside continuing reports of community deaths and of resistance elsewhere in the same province, and is recorded as a responder self-report rather than as measured acceptance.",
+    "acceptance_description": "Radio Okapi (15 September 2026, French), reporting a press conference given in Bunia on 14 September by Dr Jean-Jacques Muyembe, says he attributed an improvement in Ituri's epidemiological indicators partly to community engagement, to earlier case detection and to a reduction in violence against medical facilities, and that the conditions seen during the most difficult periods of the response are no longer present. The report refers to improved community adherence and to faster referral, and says Muyembe called for new public funding and partner support so that gains are consolidated and the epidemic does not resurge. Heavy qualifiers apply: this is the response leadership's own characterisation, relayed by one outlet; no community members are quoted, and no acceptance metric - refusal counts, burial-team incidents, contact-tracing consent or presentation delay - is given to support it. It runs alongside continuing reports of community deaths and of resistance elsewhere in the same province, and is recorded as a responder self-report rather than as measured acceptance. CORROBORATION from community radio and a public Telegram channel, with added detail. Radio Moto (Butembo, 16 September 2026, French) reports Dr Jean-Jacques Muyembe, director-general of the INRB, saying that indicators favour the hope that the epidemic is in regression in Ituri, and attributes the improvement to better community adherence to response measures, earlier case detection, rapid referral of close contacts and a decrease in attacks on medical teams and health facilities. The same piece reports him warning that vigilance must continue, particularly in neighbouring North Kivu where circulation remains active, and calling for sustained funding for ambulances, health-worker pay and epidemiological surveillance. A public Congolese Telegram news-aggregator channel relayed the same message on 15 and 16 September, including a statement attributed to Muyembe that the positivity rate stood between 20 and 25 percent on 100 samples. These are relays of the same press conference rather than independent observations, so they add reach and detail but not independent confirmation, and no community members are quoted in either; confidence stays low.",
     "direction": "rising_acceptance",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)",
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/20/ituri-lancement-de-la-campagne-de-vaccination-contre-ebola-souche-bundibugyo-a-bunia/",
+        "date_published": "2026-09-20",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Ervebo",
+        "date_published": null,
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Mongbwalu",
+      "North Kivu"
+    ],
+    "starting_date": "2026-09-19",
+    "end_date": "2026-09-21",
+    "topic": "provincial governor publicly takes the first Ervebo dose at the epicentre launch (Bunia, 19 September)",
+    "acceptance_description": "Radio Moto, a community radio outlet covering Butembo, reported on 20 September 2026 (French) on the launch, held the previous day at the Ituri provincial laboratory in Bunia, of Ervebo vaccination against the Bundibugyo strain. It reports that the military governor of Ituri, General-Major Kasongo Mulumba Gaby, received the first dose himself, and quotes him describing vaccination as an important step in responding to the epidemic while stressing that immunisation should complement and not replace barrier measures. The ceremony is reported to have been attended by provincial authorities, health partners, medical personnel and Ebola survivors. The outlet says the first phase targets frontline health providers in the Bunia and Mongwalu health zones only, under the BRAVO research protocol, and that of the 70,000 Ervebo doses received 50,000 are allocated to health professionals and 20,000 to clinical research. A public Congolese Telegram news-aggregator channel relayed the same sequence, carrying on 16 September that Ervebo doses were available in Ituri and on 21 September that the vaccine was being administered to response agents in the province. The forecast-relevant element is leadership modelling aimed at the wider population - a serving provincial official taking the first dose in public and saying so - rather than observed population uptake. Heavy qualifiers: the eligible group is occupationally exposed frontline workers, not the general public; neither source reports uptake, refusal or consent-withdrawal figures; Radio Moto records no community hesitancy, rumour or opposition around the launch, which is an absence of reporting rather than evidence of acceptance; and Ervebo is licensed against Zaire ebolavirus with its efficacy against Bundibugyo in humans still unproven, a framing that earlier records in this file show is itself a driver of suspicion.",
+    "direction": "rising_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/16/butembo-msf-sensibilise-le-parlement-des-jeunes-sur-la-necessite-de-simpliquer-dans-la-riposte-contre-ebola/",
+        "date_published": "2026-09-16",
+        "date_accessed": "2026-09-22",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo"
+    ],
+    "starting_date": "2026-09-16",
+    "end_date": "2026-09-16",
+    "topic": "MSF briefs Butembo's Youth Parliament; resistance and treatment-centre myths named as the main obstacles (16 September)",
+    "acceptance_description": "Radio Moto, a community radio outlet in Butembo, reported on 16 September 2026 (French) that Medecins Sans Frontieres held a session that day with Butembo's Youth Parliament at a city conference centre to enlist young leaders in the Ebola response. The facilitators are reported to have presented the town's epidemiological situation and to have named two major obstacles: persistent community resistance and widespread misinformation about the disease. The Youth Parliament's president is quoted saying, in translation from French, that there are myths in the community whereas the reality is different, describing specifically the misconceptions circulating about how patients are handled inside treatment centres, and stating that treatment centres in fact provide protective clothing and preserve patients' dignity. He is reported as planning field visits so that young leaders can see conditions for themselves and then persuade resistant peers that the disease is real; participants committed to engaging their peers and devising strategies to convert sceptics. Recorded as a mid-September datapoint showing that an operational NGO still described resistance and treatment-centre myths as the principal obstacles in Butembo, alongside a further instance of the youth-mobilisation counter-signal previously recorded for Beni, Butembo and Bulengera in late August. Single outlet reporting one meeting of invited youth leaders; no attendance numbers, no measured change in community attitudes, and no evidence yet of effect.",
+    "direction": "mixed",
+    "confidence": "med"
   }
 ]
