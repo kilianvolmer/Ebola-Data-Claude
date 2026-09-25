@@ -238,53 +238,83 @@ def latest_csv_row(rows: Iterable[dict[str, str]]) -> dict[str, str]:
     return max(rows, key=lambda row: parse_iso_date(row["date"]))
 
 
+def cached_national_sources(out_dir: Path) -> list[NationalCsvSource]:
+    """Every national daily CSV already sitting in the local cache directory."""
+    return [
+        NationalCsvSource(filename=path.name, raw_url=None, out_path=path, sha=None)
+        for path in sorted(out_dir.glob("insp_sitrep__national_*__daily.csv"))
+        if NATIONAL_CSV_RE.match(path.name)
+    ]
+
+
 def discover_national_sources(
     session: requests.Session,
     github_api_url: str,
     raw_base_url: str,
     out_dir: Path,
-    allow_local_cache_on_error: bool,
 ) -> tuple[list[NationalCsvSource], bool]:
+    """List the national CSVs to merge, from GitHub or from the local cache.
+
+    Returns (sources, used_directory_cache). GitHub is treated as unusable -- and
+    the local cache is used instead -- for every failure mode, not just a dropped
+    connection: a refused/timed-out request, an HTTP error (404, 5xx, a 403 rate
+    limit), a body that is not valid JSON (a captive portal or proxy error page),
+    a JSON payload that is not a file list (a GitHub error object), and a listing
+    that contains no national daily CSV at all (a moved or restructured repo).
+    Only a failure with no local cache to fall back on is fatal.
+    """
+    reason: str | None = None
     try:
         data = request_json(session, github_api_url)
-    except requests.RequestException as exc:
-        if not allow_local_cache_on_error:
-            raise RuntimeError(
-                "GitHub processed directory request failed; cannot discover "
-                f"national CSVs: {exc}"
-            ) from exc
-        local_files = sorted(out_dir.glob("insp_sitrep__national_*__daily.csv"))
-        if not local_files:
-            raise RuntimeError(
-                "GitHub processed directory request failed and no local national "
-                f"CSV cache exists in {out_dir}: {exc}"
-            ) from exc
-        return [
-            NationalCsvSource(filename=path.name, raw_url=None, out_path=path, sha=None)
-            for path in local_files
-            if NATIONAL_CSV_RE.match(path.name)
-        ], True
-
-    if not isinstance(data, list):
-        raise RuntimeError(f"GitHub processed directory response was not a file list: {data!r}")
+    except Exception as exc:  # noqa: BLE001 - any failure falls back to the cache
+        # Deliberately broad: requests can surface connection/HTTP/SSL/JSON errors,
+        # and an unexpected exception type must not be more fatal than a timeout.
+        data = None
+        reason = f"request failed: {exc or exc.__class__.__name__}"
 
     sources: list[NationalCsvSource] = []
-    for item in sorted(data, key=lambda entry: entry.get("name", "")):
-        filename = item.get("name", "")
-        if item.get("type") != "file" or not NATIONAL_CSV_RE.match(filename):
-            continue
-        sources.append(
-            NationalCsvSource(
-                filename=filename,
-                raw_url=item.get("download_url") or raw_url_for_filename(raw_base_url, filename),
-                out_path=out_dir / filename,
-                sha=item.get("sha"),
-            )
-        )
+    if reason is None:
+        if not isinstance(data, list):
+            reason = f"response was not a file list: {data!r}"
+        else:
+            for item in sorted(
+                (entry for entry in data if isinstance(entry, dict)),
+                key=lambda entry: entry.get("name", ""),
+            ):
+                filename = item.get("name", "")
+                if item.get("type") != "file" or not NATIONAL_CSV_RE.match(filename):
+                    continue
+                sources.append(
+                    NationalCsvSource(
+                        filename=filename,
+                        raw_url=(
+                            item.get("download_url")
+                            or raw_url_for_filename(raw_base_url, filename)
+                        ),
+                        out_path=out_dir / filename,
+                        sha=item.get("sha"),
+                    )
+                )
+            if not sources:
+                reason = "listing contained no national daily CSV files"
 
-    if not sources:
-        raise RuntimeError(f"No national daily CSV files found at {github_api_url}")
-    return sources, False
+    if reason is None:
+        return sources, False
+
+    # GitHub could not be reached usefully. Never block the run: log it and carry
+    # on from the local CSV cache so the INSP SitRep fallback still happens.
+    print(
+        f"GitHub processed directory unusable ({github_api_url}) - {reason}; "
+        "falling back to the local national CSV cache",
+        file=sys.stderr,
+    )
+    cached = cached_national_sources(out_dir)
+    if not cached:
+        raise RuntimeError(
+            f"GitHub processed directory unusable ({reason}) and no local national "
+            f"CSV cache exists in {out_dir}"
+        )
+    return cached, True
 
 
 def fetch_national_csv(
@@ -294,7 +324,6 @@ def fetch_national_csv(
     force: bool,
     dry_run: bool,
     used_directory_cache: bool,
-    allow_local_cache_on_error: bool,
 ) -> CsvState:
     previous = metadata.get("github", {}).get("files", {}).get(source.filename, {})
     needs_download = force or (
@@ -313,15 +342,16 @@ def fetch_national_csv(
         try:
             raw_bytes = request_bytes(session, source.raw_url)
         except requests.RequestException as exc:
-            if not allow_local_cache_on_error or not source.out_path.exists():
-                raise RuntimeError(
-                    f"GitHub raw CSV request failed for {source.filename}: {exc}"
-                ) from exc
+            if not source.out_path.exists():
+                raise
             print(
-                "GitHub raw CSV request failed for "
-                f"{source.filename}; using local cache: {exc}",
+                f"GitHub download of {source.filename} failed: {exc}; "
+                "falling back to the local cached copy",
                 file=sys.stderr,
             )
+            # Record the sha the cached bytes actually have, so metadata stays
+            # honest and the next run downloads the file again.
+            source.sha = previous.get("sha")
             raw_bytes = source.out_path.read_bytes()
             rows, column = parse_indicator_csv(raw_bytes, source.filename)
             return CsvState(
@@ -366,7 +396,6 @@ def fetch_national_csvs(
     metadata: dict,
     force: bool,
     dry_run: bool,
-    allow_local_cache_on_error: bool,
 ) -> list[CsvState]:
     out_dir.mkdir(parents=True, exist_ok=True)
     sources, used_directory_cache = discover_national_sources(
@@ -374,8 +403,7 @@ def fetch_national_csvs(
         github_api_url=github_api_url,
         raw_base_url=raw_base_url,
         out_dir=out_dir,
-        allow_local_cache_on_error=allow_local_cache_on_error,
-    )
+        )
     return [
         fetch_national_csv(
             session=session,
@@ -384,7 +412,6 @@ def fetch_national_csvs(
             force=force,
             dry_run=dry_run,
             used_directory_cache=used_directory_cache,
-            allow_local_cache_on_error=allow_local_cache_on_error,
         )
         for source in sources
     ]
@@ -1538,14 +1565,6 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--insp-out", default="data/raw/INSP_reports")
     parser.add_argument("--insp-manifest", default=None)
     parser.add_argument("--force-github", action="store_true")
-    parser.add_argument(
-        "--allow-local-cache-on-github-error",
-        action="store_true",
-        help=(
-            "Use existing local national CSV caches when GitHub metadata cannot "
-            "be fetched. By default, this is an error so scheduled workflows fail."
-        ),
-    )
     parser.add_argument("--skip-insp", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     return parser
@@ -1585,7 +1604,6 @@ def main() -> int:
         metadata=metadata,
         force=args.force_github,
         dry_run=args.dry_run,
-        allow_local_cache_on_error=args.allow_local_cache_on_github_error,
     )
 
     latest_dates_by_column = {
