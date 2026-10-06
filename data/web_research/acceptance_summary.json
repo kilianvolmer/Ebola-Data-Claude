@@ -3129,6 +3129,33 @@
         "date_published": "2026-09-27",
         "date_accessed": "2026-09-29",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/04/butembo-declare-non-cas-ebola-un-homme-de-30-ans-quitte-le-cte-katwa/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/05/butembo-3-vainqueurs-debola-decharges-du-cte-katwa/",
+        "date_published": "2026-10-05",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/02/beni-2-gueris-debola-decharges-du-cte-de-mutwanga/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -3144,7 +3171,7 @@
     "starting_date": null,
     "end_date": "2026-09-26",
     "topic": "recovered patients discharged in Beni used to encourage early care-seeking",
-    "acceptance_description": "Radio Okapi (1 September 2026, French) reports that five recovered patients - two children, two women and a health worker - left Ebola treatment centres in Beni, North Kivu, on 31 August 2026, bringing to eleven the number discharged as cured from the town's two treatment centres since the outbreak began in May 2026. Dr Jeremie Muhindo, who heads Beni's Ebola response commission, is reported saying the recoveries should reassure the population because the disease can be survived if patients present early. One discharged patient is quoted thanking the staff and another saying the main message is that people should accept the disease exists and come for treatment. This is a messaging and role-model signal rather than measured behaviour change: the article gives no admission, presentation-delay or stigma data, and eleven discharges over roughly three and a half months is small relative to the town's caseload. Nothing is reported about how survivors were received back in their communities. UPDATE - the same discharge-as-message practice is reported from two further sites in mid-September 2026, widening it beyond Beni. Actualite.cd (16 September 2026, French, bylined from Goma) reports two women declared cured leaving the Katwa Ebola treatment centre in Butembo, North Kivu, on 12 September and being authorised to return to their families, and a recovered trainee doctor discharged on 9 September urging colleagues to respect barrier measures and use protective equipment carefully; the outlet summarises the survivors' message as early treatment being the assurance of recovery, and separately notes 21 recoveries across treatment centres as of 8 September. Radio Okapi (20 September 2026, French) reports 15 patients cured at the Logo treatment centre in Mahagi territory, Ituri, with two women discharged on the Tuesday, and quotes Dr Thomas Eneko of the Logo general reference hospital asking the population to respect health-authority instructions in order to break transmission chains and to accept temporary isolation while investigations are carried out. As with the Beni item these remain messaging and role-model signals: no outlet reports admission timing, presentation delay, refusal rates or how the survivors were received back in their communities, and the numbers are small relative to the caseload. LATE-SEPTEMBER ADDITIONS, NORTH KIVU. MediaCongo (24 September 2026, French) reports that Kahindo Manzekele Devotte, cured at the Kitatumba treatment centre in Butembo about two weeks earlier, chose to stay on at the centre as a volunteer supporting other patients and the medical teams, and urges people to consult early, saying she would not have recovered had she delayed. Radio Moto (26 September 2026, French) reports 12 people leaving the Katwa treatment centre in Butembo alive that day - 11 cured and one suspected case who tested negative, including five children - after three discharges the previous day, and quotes a recovered patient asking the community not to be afraid and to go to hospital quickly when unwell, saying delay causes deaths. These remain messaging and role-model signals from single outlets: neither reports presentation delay, refusal rates, or how survivors are received back in their communities, and neither addresses stigma. FURTHER SITE, LUBERO TERRITORY (added 29 September 2026). Radio Moto (27 September 2026, French) reports three people declared cured of Ebola - two young men and one young woman - leaving the Mambowa general reference hospital in the Biena health zone, Lubero territory, North Kivu, on 26 September after more than two weeks of treatment. The hospital director, Dr Kipisa Dimitrio, is quoted saying the disease kills but that mortality can be reduced if people seek care promptly. The discharged patients are quoted urging people to come to hospital quickly when they feel ill, and - a new element relative to the earlier discharge items - explicitly rebutting the rumour that nurses kill patients, one of them saying that many rumours claim nurses kill people and that he saw nothing of the kind. The item also states that Ebola care, including diagnostic testing, is provided free of charge, and gives Biena's cumulative figures as 17 confirmed cases, 10 deaths, 4 still in care and 3 recovered. As with the earlier entries this is messaging and role-model signal rather than measured behaviour change: no presentation-delay, refusal or stigma data is given, and nothing is reported about how the three survivors were received back in their communities.",
+    "acceptance_description": "Radio Okapi (1 September 2026, French) reports that five recovered patients - two children, two women and a health worker - left Ebola treatment centres in Beni, North Kivu, on 31 August 2026, bringing to eleven the number discharged as cured from the town's two treatment centres since the outbreak began in May 2026. Dr Jeremie Muhindo, who heads Beni's Ebola response commission, is reported saying the recoveries should reassure the population because the disease can be survived if patients present early. One discharged patient is quoted thanking the staff and another saying the main message is that people should accept the disease exists and come for treatment. This is a messaging and role-model signal rather than measured behaviour change: the article gives no admission, presentation-delay or stigma data, and eleven discharges over roughly three and a half months is small relative to the town's caseload. Nothing is reported about how survivors were received back in their communities. UPDATE - the same discharge-as-message practice is reported from two further sites in mid-September 2026, widening it beyond Beni. Actualite.cd (16 September 2026, French, bylined from Goma) reports two women declared cured leaving the Katwa Ebola treatment centre in Butembo, North Kivu, on 12 September and being authorised to return to their families, and a recovered trainee doctor discharged on 9 September urging colleagues to respect barrier measures and use protective equipment carefully; the outlet summarises the survivors' message as early treatment being the assurance of recovery, and separately notes 21 recoveries across treatment centres as of 8 September. Radio Okapi (20 September 2026, French) reports 15 patients cured at the Logo treatment centre in Mahagi territory, Ituri, with two women discharged on the Tuesday, and quotes Dr Thomas Eneko of the Logo general reference hospital asking the population to respect health-authority instructions in order to break transmission chains and to accept temporary isolation while investigations are carried out. As with the Beni item these remain messaging and role-model signals: no outlet reports admission timing, presentation delay, refusal rates or how the survivors were received back in their communities, and the numbers are small relative to the caseload. LATE-SEPTEMBER ADDITIONS, NORTH KIVU. MediaCongo (24 September 2026, French) reports that Kahindo Manzekele Devotte, cured at the Kitatumba treatment centre in Butembo about two weeks earlier, chose to stay on at the centre as a volunteer supporting other patients and the medical teams, and urges people to consult early, saying she would not have recovered had she delayed. Radio Moto (26 September 2026, French) reports 12 people leaving the Katwa treatment centre in Butembo alive that day - 11 cured and one suspected case who tested negative, including five children - after three discharges the previous day, and quotes a recovered patient asking the community not to be afraid and to go to hospital quickly when unwell, saying delay causes deaths. These remain messaging and role-model signals from single outlets: neither reports presentation delay, refusal rates, or how survivors are received back in their communities, and neither addresses stigma. FURTHER SITE, LUBERO TERRITORY (added 29 September 2026). Radio Moto (27 September 2026, French) reports three people declared cured of Ebola - two young men and one young woman - leaving the Mambowa general reference hospital in the Biena health zone, Lubero territory, North Kivu, on 26 September after more than two weeks of treatment. The hospital director, Dr Kipisa Dimitrio, is quoted saying the disease kills but that mortality can be reduced if people seek care promptly. The discharged patients are quoted urging people to come to hospital quickly when they feel ill, and - a new element relative to the earlier discharge items - explicitly rebutting the rumour that nurses kill patients, one of them saying that many rumours claim nurses kill people and that he saw nothing of the kind. The item also states that Ebola care, including diagnostic testing, is provided free of charge, and gives Biena's cumulative figures as 17 confirmed cases, 10 deaths, 4 still in care and 3 recovered. As with the earlier entries this is messaging and role-model signal rather than measured behaviour change: no presentation-delay, refusal or stigma data is given, and nothing is reported about how the three survivors were received back in their communities. CONTINUATION INTO EARLY OCTOBER (added 6 October 2026). Radio Moto kept reporting the same discharge-testimony format from North Kivu treatment centres in the first week of October, and two of the items broaden it beyond early care-seeking. On 4 October (French) it reported a 30-year-old man leaving the CTE at Katwa, Butembo, after being declared a non-case: he urged people to go for care as soon as symptoms appear because coming to hospital quickly gives a chance of recovery, said treatment centres function like ordinary hospitals, asked patients to cooperate with staff during care, and explicitly told people not to believe the rumours circulating about Ebola and about treatment centres - a direct counter to the 'treatment-centre-as-death-house' belief, voiced by someone who turned out not to have the disease. On 5 October (French) it reported three women leaving the same centre, one a recovered 50-year-old confirmed case and two ruled out as non-cases, with the recovered patient saying that waiting a day at home when symptoms appear risks your life while coming for care in time is choosing recovery. On 2 October (French) it reported two women declared cured and discharged from the CTE at Mutwanga general reference hospital in Beni territory, where the zone's chief medical officer stressed the importance of reintegrating survivors into their communities and one survivor spoke of her joy at going home - the stigma-and-reintegration angle rather than the care-seeking angle; the zone's reported burden was 15 confirmed cases with 2 recovered, 6 under care and 4 deaths. The pattern is now a sustained communications strategy across at least Katwa, Mutwanga, Lubero and Beni rather than isolated events, but it remains responder-mediated messaging reported by one community radio; no measure of its effect on presentation times or on survivor acceptance was found.",
     "direction": "rising_acceptance",
     "confidence": "low"
   },
@@ -4075,6 +4102,285 @@
     "topic": "comment-thread scepticism about a provincial ban on bringing bodies into Kisangani",
     "acceptance_description": "A post dated 9 July 2026 (French) on the public Facebook page of a Congolese online news outlet announced that, under an Ebola alert in Kisangani, the governor of Tshopo had banned the entry of all dead bodies into the city. The visible public comment thread is small and is dominated by scepticism rather than by support or by denial of the disease: one commenter said the decision came far too late and should have been taken from the first day; another approved the measure but immediately questioned the state of the city's control points; several responded with derision, laughing emojis or the remark that in Congo things do not work that way, implying they did not expect the ban to be enforced; one comment was a general insult aimed at politicians. No commenter disputed that Ebola exists. The forecast-relevant read is narrow but specific: the resistance expressed here is to the credibility and enforceability of an official movement restriction, and to the timing of government action, not to the public-health logic of the restriction itself - a different failure mode from the denial and responder-hostility narratives recorded elsewhere in this file. Qualifiers: a handful of comments on one post, no engagement figures beyond what was visible, commenters are self-selected and may not live in Tshopo, and the post predates the late-September period covered by this run. Commenters are referred to by role only and are not identified.",
     "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/01/ituri-une-rumeur-autour-de-la-vaccination-contre-ebola-perturbe-les-cours-dans-2-ecoles-au-pk1/",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Nia-Nia",
+      "Babonde",
+      "Haut-Uele",
+      "Isiro"
+    ],
+    "starting_date": "2026-09-15",
+    "end_date": "2026-10-01",
+    "topic": "school vaccination rumour emptying classrooms (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION - the claim below is false and is recorded because it circulated and changed behaviour. Radio Moto, the Butembo community radio, reported on 1 October 2026 (French) that a rumour that schools were vaccinating children against Ebola disrupted classes that day at PK1 on the Isiro axis in Ituri: panicked parents rushed to three schools - two primary schools in the Nia-Nia neighbourhood and a school complex in the Babonde area - to take their children home. The director of one of the primary schools denied the claim, said no vaccination had been organised, urged parents to stay calm and bring children back, and noted the school has handwashing kits and keeps direct contact with parents about pupils' health; most other schools in the area operated normally that day. This was not an isolated episode: a Congolese online outlet (Congo Press) reported on 15 September 2026 (French) an almost identical panic in Isiro, Haut-Uele, where parents rushed around 11am to withdraw children from several schools after a rumour of a secret Ebola vaccination campaign conducted without parental consent, with one teacher-training school keeping pupils inside to avoid a crush; the provincial government spokesperson told parents not to panic and said any vaccination would be officially announced and parents notified, and the rumour is reported to have started when response teams doing awareness work and distributing prevention kits in a school were taken for the start of a vaccination campaign. Forecast relevance: two independent episodes two weeks apart in two provinces show the frontline-worker vaccination campaign is being misread at community level as covert mass vaccination of children, and that the misreading is triggered by ordinary school-based awareness activity. Qualifiers: neither report gives the number of pupils withdrawn, how long absences lasted, or whether attendance recovered; the Isiro report also mentions unverified claims of people seen near schools with fuel and matches, which authorities did not confirm.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/30/butembo-ebola-en-voie-detre-maitrisee-dans-la-ville/",
+        "date_published": "2026-09-30",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Katwa",
+      "Kihinga",
+      "Mizebere",
+      "Muyisa",
+      "Vulindi",
+      "Malende",
+      "Ngengere",
+      "Vuvatsi"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-30",
+    "topic": "resistance narrowing to named peripheral health areas of Butembo",
+    "acceptance_description": "Radio Moto (30 September 2026, French) reports a press conference at the UNICEF office in Butembo at which the chief medical officers of the Katwa and Butembo health zones said the Bundibugyo epidemic is on the way to being brought under control in Butembo city. Dr Mukoko Kambale Jean, of Katwa, named three health areas that had passed 40 days without a new case: Kihinga (40 days), Mizebere (40 days) and Muyisa (41 days). Mizebere is notable because it was named in the record of the late-July to mid-August wave of resistance to burials and patient evacuation in Butembo and Beni. Against that, Dr Esdras Masingo said resistance in certain areas continues to obstruct response activities and named four peripheral health areas - Vulindi, Malende, Ngengere and Vuvatsi - as still recording confirmed cases; all 16 health areas of the Butembo zone had reported cases since the start of the outbreak. Both officials urged residents to go to hospital as soon as they feel unwell so they can be treated in time. The reading is a geographic narrowing rather than a general recovery: acceptance appears to be improving in parts of the urban core while a residual belt of named peripheral areas sustains both resistance and transmission. Qualifiers: a single community-radio item reporting officials' own assessment, no measured acceptance indicator, and no description of what form the residual resistance takes.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/02/beni-ebola-la-societe-civile-de-bapakombe-pendekali-preoccupee-par-la-situation-sanitaire-dans-plusieurs-villages/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Mabalako",
+      "Bapakombe-Pendekali",
+      "Baswagha-Madiwe"
+    ],
+    "starting_date": null,
+    "end_date": "2026-10-02",
+    "topic": "civil society says community awareness is far below the 2018 outbreak (Mabalako)",
+    "acceptance_description": "Radio Moto (2 October 2026, French) interviews the president of the civil-society body of Bapakombe-Pendekali, a locality in the Baswagha-Madiwe grouping of Beni territory, North Kivu, who says the population is not sufficiently informed about Ebola and that - in his words - communication is very low compared with the 2018 outbreak in the same area. He reports community deaths in several villages of the grouping and bodies being handled improperly before Ebola confirmation, and asks the health ministry to intensify community sensitisation and to reinforce the teams carrying out dignified and secure burials. The Mabalako health zone, which covers the locality, was reported with more than 30 confirmed cases. Forecast relevance: Mabalako is a newly loaded zone on the Beni side of North Kivu, and the complaint is not that people are refusing the response but that the response has not reached them with information - a different acceptance failure mode from the denial and hostility recorded in Butembo and Bunia, and one that points to unsafe handling of bodies by default rather than by refusal. Qualifiers: a single community-radio interview with one civil-society leader, no count of community deaths or unsafe burials, and no response from the health authorities.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/05/butembo-pour-assta-les-personnes-du-3%e1%b5%89-age-sont-un-atout-pour-briser-la-resistance-contre-ebola/",
+        "date_published": "2026-10-05",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-10-05",
+    "topic": "elders proposed as a lever against youth denial and hostility to responders",
+    "acceptance_description": "Radio Moto (5 October 2026, French) reports the coordinator of ASSTA, a Butembo solidarity association of older people, arguing that elderly residents who lived through earlier epidemics should be mobilised to persuade young people to stop confronting health workers, because they carry first-hand knowledge of how to protect against the disease and can build trust. In making the case he describes the problem as he sees it in Butembo in the first week of October: young people saying the disease does not exist and attacking response teams. The value of the item is the independent naming of youth-led denial and hostility as the live obstacle in Butembo at this date, which is consistent with the earlier records of youth resistance and home self-medication in Lubero and of MSF briefing Butembo's Youth Parliament on 16 September, and with the late-September killing of a party official in Butembo after he urged Ebola awareness on the radio. Qualifiers: this is an advocacy framing by a community association rather than a measurement; a single item; no incident counts and no indication that the proposal has been taken up.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Balobaki Check (fact-check of social posts)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Balobaki Check (fact-check of social posts)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/ebola-rdc-ce-quil-faut-savoir-sur-lutilisation-du-vaccin-ervebo-dans-la-riposte-contre-la-souche-bundibugyo/",
+        "date_published": "2026-10-05",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Balobaki Check (fact-check of social posts)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/",
+        "date_published": null,
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-10-05",
+    "topic": "'why are they giving a Zaire-strain vaccine for Bundibugyo' claim circulating on Facebook",
+    "acceptance_description": "Balobaki Check, a Congolese fact-checking organisation that verifies claims circulating on social media, published an explainer on 5 October 2026 (French) prompted by a Facebook post questioning why Ervebo - a vaccine designed against the Zaire species of Ebola virus - continues to be given during an outbreak caused by the Bundibugyo virus. The fact-check does not contradict the factual premise: it confirms that no vaccine is currently approved specifically against Bundibugyo, explains that Ervebo is being deployed inside the BRAVO study to evaluate whether it offers cross-protection while variant-specific vaccines are developed, notes three Bundibugyo candidates in phase 1 (from Moderna, Oxford University and ProBioGen), and stresses that Ervebo use does not constitute a complete solution and must accompany infection-prevention measures. Forecast relevance for acceptance: the 'wrong vaccine' framing is a technically accurate but confidence-eroding argument now circulating publicly, and a Congolese fact-checker judged it common enough to merit a dedicated explainer; it sits alongside the previously recorded use of the absence of an approved treatment as an argument against isolation. Qualifiers: the explainer cites one post, gives no reach or engagement figures, and reports no measured change in vaccine uptake.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/22/butembo-ebola-prisca-kamala-encourage-une-meilleure-prise-en-compte-des-avis-communautaires-par-les-partenaires-engages-dans-la-riposte/",
+        "date_published": "2026-09-22",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Katwa",
+      "Matanda"
+    ],
+    "starting_date": "2026-09-22",
+    "end_date": "2026-09-22",
+    "topic": "provincial health coordinator asks partners to build community views into the response",
+    "acceptance_description": "Radio Moto (22 September 2026, French) reports the North Kivu provincial health coordinator, Prisca Luanda Kamala, speaking in Butembo at the reception of the Ugandan-run Ebola treatment centre at the ITAV site, urging the partners engaged in the response to take community views better into account. She is quoted saying the community must be considered not merely as a beneficiary of the response but as an essential actor in prevention, and calling for continuous dialogue to answer people's concerns and counter misinformation, because no health intervention succeeds without community buy-in; the article names resistance and misinformation as the obstacles. She separately asked the Ugandan team to transfer skills to Congolese staff rather than only provide immediate assistance. Signal type: a senior provincial health official publicly conceding, four months into the outbreak, that the response has not listened enough - an acceptance diagnosis from inside the system rather than a measured indicator. It is a distinct signal from the already recorded community demand for a locally sited treatment centre at Matanda and from the Ugandan donation of the facility itself. Qualifier: a single community-radio item reporting remarks at a ceremony; no mechanism, budget or community-feedback system is described.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=police",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani"
+    ],
+    "starting_date": null,
+    "end_date": "2026-10-02",
+    "topic": "police ordered to enforce Ebola measures in Tshopo",
+    "acceptance_description": "A public DR Congo news-aggregator Telegram channel relayed on 2 October 2026 (French) a Radio Okapi item headlined that the governor of Tshopo had ordered the police to enforce compliance with the Ebola health measures across the province. Only the headline-level relay was directly retrievable on the channel; the search rendering of the underlying Radio Okapi reporting places the instruction on 30 September, attributes it to Governor Paulin Lendongolia, and reports him deploring persistent non-compliance with the restrictions governing public demonstrations and mass gatherings despite more than four response decrees, thermal cameras for traveller temperature screening, disinfectants and awareness funding, with Tshopo's cumulative burden at 29 September given as 45 confirmed cases, 22 recoveries and 18 deaths. Forecast relevance: resorting to police enforcement is an administrative admission that voluntary adherence to gathering restrictions in Tshopo is inadequate, in a province where community opposition had already been recorded as blocking the opening of contact-tracing rings and where an opposition march was banned on Ebola grounds in mid-September. Qualifiers: low confidence - the primary social artefact is a headline relay, the details are second-hand through search rendering rather than direct reading of the Radio Okapi item, and no measure of compliance before or after the order is given.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=religieuses",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kinshasa"
+    ],
+    "starting_date": "2026-10-01",
+    "end_date": "2026-10-02",
+    "topic": "inter-faith mobilisation behind the response",
+    "acceptance_description": "A public DR Congo news-aggregator Telegram channel posted on 2 October 2026 (French) a relay of an RFI item headlined that, faced with Ebola, the response wants to lean more heavily on religious communities. Only the headline-level relay was directly retrievable on the channel; the search rendering of related Congolese reporting describes a round table held in Kinshasa on 1 October 2026, organised by Caritas Congo at the invitation of the Catholic Church, that brought together Catholic, Protestant, Kimbanguist and Muslim leaders who agreed a common roadmap setting out priority actions, responsibilities and timelines for using their community networks to spread prevention messages, promote adoption of prevention measures and counter misinformation. Forecast relevance: faith leaders are the lever most frequently proposed for improving acceptance in this outbreak - the Catholic bishops' conference appeal of early September is already recorded - and this is the first signal found of the main confessions acting jointly and nationally rather than individually. Qualifiers: low confidence - announced intent rather than delivery, no activity in affected zones described, and the primary social artefact is a headline relay rather than a readable post.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)",
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/04/ituri-inhumation-de-18-victimes-debola-en-lespace-dun-jour-a-biakato/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Biakato",
+        "date_published": "2026-10-05",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Biakato",
+      "Mandima",
+      "Babila-Babombi"
+    ],
+    "starting_date": "2026-10-03",
+    "end_date": "2026-10-05",
+    "topic": "appeal to report symptoms and shun rumours as Biakato buries 18 in a day",
+    "acceptance_description": "Radio Moto (4 October 2026, French) reports that 18 people who died of Ebola were buried within 24 hours on Sunday 4 October at Biakato, chief town of the Babila-Babombi chiefdom in Mambasa territory, Ituri, and that health authorities responded with an appeal to residents: keep up barrier measures including handwashing, report suspected symptoms promptly, cooperate with the response teams, and avoid rumours by relying only on official sources. The article itself reports no community reaction, no resistance and no acceptance measure - the acceptance content is the appeal. A public DR Congo news-aggregator Telegram channel relayed the event on 5 October 2026 (French) as 18 new deaths recorded in two days at Biakato. Forecast relevance: Biakato/Mandima is an emerging Ituri hotspot where, in late September, a pupil's Ebola death emptied a school and prompted a civil-society demand to suspend classes; the explicit instruction to rely on official sources rather than rumours indicates responders expect an information problem there. Qualifiers: the two sources date the deaths differently (18 burials in one day versus 18 deaths over two days) and neither reports whether families cooperated with the burials.",
+    "direction": "n/a",
     "confidence": "low"
   }
 ]

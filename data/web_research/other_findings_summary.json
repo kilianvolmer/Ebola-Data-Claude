@@ -3591,5 +3591,52 @@
     "finding_description": "Radio Moto (22 September 2026, French) reports that the UDPS/Tshisekedi and its allies staged marches on 22 September 2026 in support of the president, the law organising the referendum and the announced national dialogue, with mobilisations in Kinshasa (led by the party's secretary-general from Limete to the central cultural centre), Matadi, Lubumbashi and Kananga, where a memorandum was read and handed to local authorities; heavy security was deployed along the routes. In Kisangani, Tshopo province, the party's urban and rural federations announced in a communique published on Monday 21 September that their march was cancelled because of the health situation linked to the Ebola epidemic, and in Butembo the federation held a press conference rather than a march, with no reason given by the outlet. A public Telegram news-aggregator channel covering DR Congo relays the same cancellation. Recorded as a governance and political development - an epidemic in an affected province visibly shaping the geography of a national political mobilisation by the governing party - rather than as an epidemiological or response fact. Other Congolese outlets reported that Gemena was also affected; that was not verified in this run and is not asserted here.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Telegram",
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Kigonze",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/julienmh/status/2105245752544899131",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/africaintel?q=Ebola",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": "2026-09-20",
+    "end_date": "2026-10-02",
+    "topic": "incident and governance: the Kigonze displacement site is emptied and then relocated",
+    "finding_description": "Sequence of a distinct protection and governance development at the Ebola epicentre, as relayed on public Telegram channels and confirmed in part by the UN Senior Ebola Coordinator's X account. A public DR Congo news-aggregator channel posted (French): on 24 September, a fire ravaging shelters at the Kigonze displacement site in the Mudzi-Pela neighbourhood of Bunia; on 24 September, the living conditions of the displaced deteriorating after the fires; on 26 September, a national deputy demanding that the site be secured; and on 2 October, the Ituri authorities relocating the Kigonze and ISP/Bunia displacement sites. A public pan-African news channel posted on 1 October (English) that thousands of displaced people left the camp after soldiers arrived. The UN Senior Ebola Coordinator described the camp on 1 October as 'now emptied'. The search rendering of UN and Congolese reporting places a military weapons search at the site on 20 September, describes armed violence, threats and intimidation driving families out from that date, puts the site population at close to 19,000, and reports provincial authorities confirming a permanent relocation of the Kigonze and ISP sites to the periphery of Bunia around 1-2 October. Recorded here as a political and protection development - a government decision to dissolve and move the largest displacement site at the outbreak epicentre, following armed action by state forces - distinct from its public-health consequences, which are recorded under effectiveness. Qualifiers: the cause and sequencing of the fires are reported differently across sources (a 23/24 September shelter fire versus the 30 September/1 October destruction of the transit centre); no casualty figures and no account of where the displaced were moved to were found.",
+    "direction": null,
+    "confidence": "med"
   }
 ]

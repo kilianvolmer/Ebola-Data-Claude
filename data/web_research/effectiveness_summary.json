@@ -4872,5 +4872,157 @@
     "effectiveness_description": "Radio Moto (27 September 2026, French) reports that on 26 September the Mutwanga rural health zone in Beni territory, North Kivu, mapped its key population-movement points in order to anticipate movements, adapt surveillance mechanisms and intervene quickly when new cases or contacts are detected. The stated target of the exercise is people who have left the structures where suspected cases are managed and people who have been in contact with patients. The zone is reported at 12 confirmed cases, more than 500 identified contacts and four deaths. This is an intervention design responding directly to the absconding and contact-avoidance problem rather than a measured result: the outlet reports no baseline for contacts lost to follow-up, no target, and no outcome, and gives no detail on which specific sites were mapped (markets, crossing points, mining sites or funerals are not enumerated). Too early to judge; recorded so that any later change in Mutwanga's contact-tracing completion can be read against a dated intervention.",
     "direction": "too_early",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter",
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/julienmh/status/2105245752544899131",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Kigonze",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/africaintel?q=Ebola",
+        "date_published": "2026-10-01",
+        "date_accessed": "2026-10-06",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": "2026-09-20",
+    "end_date": "2026-10-02",
+    "topic": "Ebola transit centre destroyed and the 19,000-person Kigonze displacement site emptied",
+    "effectiveness_description": "The UN Senior Ebola Coordinator posted on X on 1 October 2026 (English) that the Ebola transit centre in 'the now emptied Kigonze IDP camp' had burnt down the previous night, described its staff as a committed team who provided important and excellent services, called it deeply disappointing and said he was following up with the authorities to ensure that all health facilities are protected. A public DR Congo news-aggregator Telegram channel carried the surrounding sequence (French): a fire destroying shelters at the Kigonze displacement site on 24 September; living conditions for the displaced deteriorating after the fires, also 24 September; a national deputy demanding the site be secured on 26 September; and the Ituri authorities relocating the Kigonze and ISP/Bunia displacement sites on 2 October. A public pan-African news Telegram channel posted on 1 October 2026 (English) that thousands of displaced residents had left an Ebola-affected camp after soldiers arrived, raising concern about onward transmission. The search rendering of UN and wire reporting describes the destroyed structure as an eight-bed International Medical Corps transit centre supported by more than 50 staff, many of them themselves displaced, used to identify and assess suspected cases before referral to treatment, and attributes the emptying of the site - which held close to 19,000 people - to soldiers searching for weapons and to armed violence, threats and intimidation since 20 September. Effect on the response: the loss of the isolation and assessment point serving the largest displacement site at the epicentre, combined with the dispersal of its population into host families and the open air, breaks surveillance and contact-tracing continuity precisely where Ebola cases had already been confirmed and where hand-hygiene provision was already recorded as minimal. Important qualifier distinguishing this from earlier incidents: the destruction is attributed to insecurity and a military operation, not to community resistance, unlike the arson attacks on Ituri treatment centres recorded earlier in the outbreak.",
+    "direction": "not_working",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/09/30/butembo-ebola-en-voie-detre-maitrisee-dans-la-ville/",
+        "date_published": "2026-09-30",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Katwa",
+      "Kihinga",
+      "Mizebere",
+      "Muyisa",
+      "Vulindi",
+      "Malende",
+      "Ngengere",
+      "Vuvatsi"
+    ],
+    "starting_date": null,
+    "end_date": "2026-09-30",
+    "topic": "Butembo city reported close to control while four peripheral health areas keep transmitting",
+    "effectiveness_description": "Radio Moto (30 September 2026, French) reports the chief medical officers of the Katwa and Butembo health zones telling a press conference at the UNICEF office in Butembo that the Bundibugyo epidemic is on the way to being brought under control in Butembo city. The supporting indicator given is three Katwa health areas past 40 days without a new confirmed case - Kihinga at 40 days, Mizebere at 40 days and Muyisa at 41 days - which exceeds the 42-day benchmark only marginally for Muyisa and not at all for the other two. Against this, four peripheral health areas are named as still recording confirmed cases: Vulindi, Malende, Ngengere and Vuvatsi, with resistance in some areas said to obstruct response activities; and all 16 health areas of the Butembo zone had reported cases since the start of the outbreak. This is an officials' own assessment of one city, reported the same week that MSF described the North Kivu outbreak as spreading like a megafire with new hotspots appearing weekly and Beni rising as Butembo eased, so the two readings are compatible only if progress is understood as local and reversible. Qualifiers: a single community-radio item; no case counts, incidence trend or coverage figures for Butembo city are given; and no independent verification of the days-without-case figures.",
+    "direction": "partially_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)",
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/04/ituri-inhumation-de-18-victimes-debola-en-lespace-dun-jour-a-biakato/",
+        "date_published": "2026-10-04",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/s/congonet24?q=Biakato",
+        "date_published": "2026-10-05",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Mandima",
+      "Biakato",
+      "Komanda"
+    ],
+    "starting_date": "2026-10-03",
+    "end_date": "2026-10-05",
+    "topic": "Biakato: 18 Ebola burials in 24 hours with one unfuelled ambulance and no local laboratory",
+    "effectiveness_description": "Radio Moto (4 October 2026, French) reports 18 people who died of Ebola buried within 24 hours at Biakato, chief town of the Babila-Babombi chiefdom in Mambasa territory, Ituri, and reports WHO deploying rapid-response teams to the Mambasa and Mandima health zones, with UNICEF and WFP logistics having already delivered essential medicines and personal protective equipment to Mandima to strengthen infection prevention and case management. A public DR Congo news-aggregator Telegram channel relayed the same event on 5 October 2026 (French) as 18 new deaths in two days at Biakato. The search rendering of Congolese reporting on the same event attributes the rise to weak public awareness of prevention measures compounded by logistics: the single ambulance of the Mandima health zone immobilised for lack of fuel, and no mobile laboratory at Biakato, so samples from suspected cases must be carried more than 100 kilometres to Komanda. Forecast relevance: the combination of a mortality spike, an immobilised ambulance and a 100-kilometre sample-transport distance describes a zone where neither isolation nor confirmation can operate at the speed of transmission, in a territory already flagged in late September after a pupil's Ebola death. Qualifiers: the sources disagree on whether the 18 deaths fell in one day or two; no case count, no laboratory turnaround time and no count of how many of the 18 died outside a treatment structure are given.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/10/02/beni-ebola-la-societe-civile-de-bapakombe-pendekali-preoccupee-par-la-situation-sanitaire-dans-plusieurs-villages/",
+        "date_published": "2026-10-02",
+        "date_accessed": "2026-10-06",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Mabalako",
+      "Bapakombe-Pendekali",
+      "Baswagha-Madiwe"
+    ],
+    "starting_date": null,
+    "end_date": "2026-10-02",
+    "topic": "body-bag shortage and week-long death-to-confirmation delay in Mabalako",
+    "effectiveness_description": "Radio Moto (2 October 2026, French) quotes the civil-society president of Bapakombe-Pendekali, in the Baswagha-Madiwe grouping of Beni territory, North Kivu, reporting three specific operational failures in villages of his locality: a shortage of body bags, insufficient awareness materials, and delays of about a week between a death and the return of the Ebola confirmation result, during which bodies are handled by families before their status is known. He asked the health ministry to intensify sensitisation and reinforce the teams carrying out dignified and secure burials; the Mabalako health zone was reported with more than 30 confirmed cases. If the week-long turnaround is accurate, unsafe handling of infectious bodies is effectively guaranteed in the interval regardless of community willingness, which makes this a supply-and-laboratory failure rather than an acceptance failure. It is consistent with, and geographically adjacent to, the recorded limits on safe-burial capacity in Ituri and the household-decontamination coverage gap in North Kivu. Qualifiers: a single community-radio interview with one civil-society leader; no laboratory turnaround data, no count of unsafe burials, and no response from the health authorities.",
+    "direction": "not_working",
+    "confidence": "low"
   }
 ]
