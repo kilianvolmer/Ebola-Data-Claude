@@ -930,6 +930,13 @@
       "report_date": "2026-10-05",
       "report_number": "144",
       "downloaded_at": "2026-10-08T00:19:24.770965+00:00"
+    },
+    "https://insp.cd/sitrep-n145-mve-bdbv-06-10-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_145_06_10_2026.pdf",
+      "filename": "2026-10-06_INSP_report.pdf",
+      "report_date": "2026-10-06",
+      "report_number": "145",
+      "downloaded_at": "2026-10-09T07:50:50.469598+00:00"
     }
   },
   "outdated_posts": {
