@@ -3918,5 +3918,205 @@
     "url": "https://www.qatar-tribune.com/article/238827/world/congo-ebola-outbreak-worsens-as-hundreds-of-patient-contacts-untraced",
     "date_published": null,
     "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/05/4.-Ebola-Edition_-Tracking-Aid-Narratives-on-Social-Media_-Emerging-Trends-in-the-DRC-.pdf",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/05/5EBOLA1.pdf",
+    "date_published": "2026-05-25",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/6EBOLA1.pdf",
+    "date_published": "2026-06-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/7EBOLA1.pdf",
+    "date_published": "2026-06-15",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+    "date_published": "2026-06-19",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/9EBOLA1.pdf",
+    "date_published": "2026-06-29",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/08/10TRAC1.pdf",
+    "date_published": "2026-07-03",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/07/11TRAC1.pdf",
+    "date_published": "2026-07-20",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/09/12TRAC1.pdf",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://insecurityinsight.org/projects/aid-in-danger/social-media-monitoring",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "BMJ Global Health (analysis of social media and mistrust)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629847/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WHO AFRO AIRA infodemic listening (public/social-media conversation analysis)",
+    "url": "https://afro.who.int/countries/democratic-republic-of-congo/publication/aira-infodemic-trends-report-16-31-may-2026",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "OSF preprint (desk synthesis of social-listening and community-feedback reporting)",
+    "url": "https://osf.io/preprints/socarxiv/bg2d5",
+    "date_published": "2026-08-13",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RSF / Congo Check (reporting on TikTok misinformation)",
+    "url": "https://rsf.org/fr/rdc-face-%C3%A0-ebola-rsf-et-son-partenaire-congo-check-renforcent-les-capacit%C3%A9s-de-plus-de-60",
+    "date_published": "2026-07-21",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WION (report on a viral X video)",
+    "url": "https://www.wionews.com/world/injection-gives-you-ebola-viral-video-shows-vaccine-distrust-in-drc-amid-outbreak-1781161843088",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "IFRC (DRC Red Cross community feedback)",
+    "url": "https://www.ifrc.org/article/three-months-ebola-outbreak-overcoming-local-resistance-red-cross-volunteers-stand-their",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "IFRC (DRC Red Cross community feedback)",
+    "url": "https://www.ifrc.org/press-release/building-trust-key-stopping-ebola-outbreak-democratic-republic-congo-ifrc-says",
+    "date_published": "2026-06-18",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8853",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8886",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8925",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8946",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/9036",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/9086",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/buniaactualite/status/2098708222852903315",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/CorruptionTue/status/2075233955201028215",
+    "date_published": "2026-07-09",
+    "date_accessed": "2026-10-13"
   }
 ]

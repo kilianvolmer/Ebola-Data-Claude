@@ -4453,7 +4453,8 @@
       "Al Jazeera",
       "Radio Okapi",
       "The World (PRX)",
-      "Radio Moto (community radio, Butembo)"
+      "Radio Moto (community radio, Butembo)",
+      "Telegram"
     ],
     "source_history": [
       {
@@ -4527,6 +4528,15 @@
         "date_published": "2026-10-10",
         "date_accessed": "2026-10-13",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/congonet24/9086",
+        "date_published": "2026-10-10",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -4539,7 +4549,7 @@
     "starting_date": "2026-09-19",
     "end_date": "2026-10-10",
     "topic": "BRAVO study: Ervebo effectiveness trial in frontline workers launched at the epicentre",
-    "effectiveness_description": "A study designed to answer whether Ervebo actually protects against Bundibugyo virus began on 19 September 2026, distinct from the compassionate-use frontline campaign it runs alongside. The Peninsula Qatar, carrying Xinhua copy (20 September 2026), reports the study, named BRAVO, conducted by MSF with the Congolese health authorities, Africa CDC and other scientific partners, launched at a WHO-run health-worker training centre in Bunia; it aims to vaccinate about 20,000 frontline workers in Ituri and North Kivu and to follow them over nine to twelve months, comprising three months of vaccination and at least six months of follow-up. Associated Press copy carried by PBS News (19 September 2026) and TimesLIVE (20 September 2026) describes a campaign targeting 20,000 frontline workers across Ituri and North Kivu over six to nine months and restates the 70,000-dose split of 50,000 for frontline and health workers and 20,000 for clinical trials of effectiveness against Bundibugyo. Radio Okapi (21 September 2026, French) describes the launch as a scientific study to establish the level of protection the vaccine could offer against the Bundibugyo strain, quotes MSF medical coordinator Dr Nana Mumbu saying efficacy against Bundibugyo remains uncertain and must still be demonstrated, and quotes the Ituri governor's representative Gaby Kasongo saying protecting frontline agents preserves those who monitor the disease, treat patients, investigate alerts and work in laboratories. The World (PRX, 21 September 2026) quotes MSF's John Johnson on the trial and repeats that this strain has no licensed vaccine or treatment. Assessment: no effectiveness result can exist for months, and a study following vaccinated frontline workers is an observational cohort rather than a randomised comparison, so it may not yield a clean efficacy estimate; outlets do not agree on the follow-up period (six to nine months versus nine to twelve) or on whether 20,000 is the trial arm or the whole frontline target. Community-radio account of the launch ceremony: Radio Moto (Butembo, 20 September 2026, French) reports it held the previous day at the Ituri provincial laboratory in Bunia, attended by provincial authorities, health partners, medical staff and Ebola survivors, with the Ituri military governor receiving the first dose. It renders the study acronym BRAVO as a Bundibugyo response with vaccines, reports the first phase covering frontline providers in the Bunia and Mongwalu health zones only, and gives the split of the 70,000 doses received as 50,000 for health professionals and 20,000 for clinical research. It states that Ervebo, designed against the Zaire strain, is being used because research indicates partial protection against Bundibugyo. No coverage, uptake or refusal figures are given, so this adds provenance and framing detail rather than any measure of effect. UPDATE - enrolment three weeks in. Radio Okapi (10 October 2026, French) reports about 857 frontline health workers vaccinated under BRAVO in the Bunia and Rwampara health zones of Ituri, the figure given by BRAVO investigator Dr Yousouf Kabore, while officials quoted in the same report cite about 900; the outlet does not reconcile the two numbers. It describes participation as voluntary with a vaccination phase followed by six months of medical monitoring, extended to delivery for pregnant participants with monthly check-ins on health events, restates the 20,000-person target across Ituri and North Kivu and the 19 September start, and says awareness activities are running in health facilities to encourage eligible staff to join; MSF stresses the study does not replace infection prevention, epidemiological surveillance and community awareness. On these figures roughly 4 percent of the target had been enrolled three weeks after launch, all of it in Ituri rather than North Kivu where the study is also meant to run, and no outlet gives an eligible-staff denominator or a completion date.",
+    "effectiveness_description": "A study designed to answer whether Ervebo actually protects against Bundibugyo virus began on 19 September 2026, distinct from the compassionate-use frontline campaign it runs alongside. The Peninsula Qatar, carrying Xinhua copy (20 September 2026), reports the study, named BRAVO, conducted by MSF with the Congolese health authorities, Africa CDC and other scientific partners, launched at a WHO-run health-worker training centre in Bunia; it aims to vaccinate about 20,000 frontline workers in Ituri and North Kivu and to follow them over nine to twelve months, comprising three months of vaccination and at least six months of follow-up. Associated Press copy carried by PBS News (19 September 2026) and TimesLIVE (20 September 2026) describes a campaign targeting 20,000 frontline workers across Ituri and North Kivu over six to nine months and restates the 70,000-dose split of 50,000 for frontline and health workers and 20,000 for clinical trials of effectiveness against Bundibugyo. Radio Okapi (21 September 2026, French) describes the launch as a scientific study to establish the level of protection the vaccine could offer against the Bundibugyo strain, quotes MSF medical coordinator Dr Nana Mumbu saying efficacy against Bundibugyo remains uncertain and must still be demonstrated, and quotes the Ituri governor's representative Gaby Kasongo saying protecting frontline agents preserves those who monitor the disease, treat patients, investigate alerts and work in laboratories. The World (PRX, 21 September 2026) quotes MSF's John Johnson on the trial and repeats that this strain has no licensed vaccine or treatment. Assessment: no effectiveness result can exist for months, and a study following vaccinated frontline workers is an observational cohort rather than a randomised comparison, so it may not yield a clean efficacy estimate; outlets do not agree on the follow-up period (six to nine months versus nine to twelve) or on whether 20,000 is the trial arm or the whole frontline target. Community-radio account of the launch ceremony: Radio Moto (Butembo, 20 September 2026, French) reports it held the previous day at the Ituri provincial laboratory in Bunia, attended by provincial authorities, health partners, medical staff and Ebola survivors, with the Ituri military governor receiving the first dose. It renders the study acronym BRAVO as a Bundibugyo response with vaccines, reports the first phase covering frontline providers in the Bunia and Mongwalu health zones only, and gives the split of the 70,000 doses received as 50,000 for health professionals and 20,000 for clinical research. It states that Ervebo, designed against the Zaire strain, is being used because research indicates partial protection against Bundibugyo. No coverage, uptake or refusal figures are given, so this adds provenance and framing detail rather than any measure of effect. UPDATE - enrolment three weeks in. Radio Okapi (10 October 2026, French) reports about 857 frontline health workers vaccinated under BRAVO in the Bunia and Rwampara health zones of Ituri, the figure given by BRAVO investigator Dr Yousouf Kabore, while officials quoted in the same report cite about 900; the outlet does not reconcile the two numbers. It describes participation as voluntary with a vaccination phase followed by six months of medical monitoring, extended to delivery for pregnant participants with monthly check-ins on health events, restates the 20,000-person target across Ituri and North Kivu and the 19 September start, and says awareness activities are running in health facilities to encourage eligible staff to join; MSF stresses the study does not replace infection prevention, epidemiological surveillance and community awareness. On these figures roughly 4 percent of the target had been enrolled three weeks after launch, all of it in Ituri rather than North Kivu where the study is also meant to run, and no outlet gives an eligible-staff denominator or a completion date. Continuation confirmed on social media: a public Telegram channel relaying Congolese health news posted on 10 October 2026 that vaccination of frontline personnel against Ebola in Ituri is continuing under the BRAVO study. The post is a headline relay and gives no coverage figures, refusals or adverse-event information.",
     "direction": "too_early",
     "confidence": "high"
   },
@@ -5292,5 +5302,74 @@
     "effectiveness_description": "Actualite.cd (9 October 2026, French) reports 13 patients declared cured leaving the Ebola treatment centre at Beni general reference hospital (North Kivu) within 24 hours: eight on Wednesday 7 October, including a one-month-old infant and a schoolboy, and five on Thursday 8 October, including a doctor who worked at the centre and was infected while treating patients, two nurses and a pastor. Hospital director Dr Jeremie Muhindo is reported saying the infected doctor had kept treating patients before being infected and recovered after medical care, and the medical team is reported saying the infant survived because she received rapid care; the outlet notes the infant was orphaned when her mother died of Ebola. The report gives no denominator of admissions over the same period and no case-fatality figure for the centre, so it is a favourable but unquantified signal; the infection of three facility staff is also a reported infection-prevention-and-control failure. Single outlet.",
     "direction": "partially_working",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Insecurity Insight (public social-media monitoring)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Insecurity Insight (public social-media monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+        "date_published": "2026-06-19",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-06-09",
+    "end_date": "2026-06-15",
+    "topic": "RCCE: broadcast radio output measured against the questions audiences were asking online",
+    "effectiveness_description": "Insecurity Insight's 19 June 2026 briefing pairs social-media monitoring with broadcast-radio monitoring supplied by Rootwise for 9-15 June 2026, sampling 120 clips from Radio Okapi, 105 from Radio CONAFOD, 73 from Radio Moto, 48 from Top Congo FM, 36 from UDPS Radio and 32 from Radio Maendeleo. About 85% of clips were news and commentary, factual and operational in tone, with no denial or conspiracy narratives aired; about 14% addressed rumour and disinformation directly - the National Institute of Public Health described countering misinformation as a priority, and Radio Moto carried a Beni health official rejecting a disinformation campaign - and about 18% discussed community trust, acceptance and community-led response, with Radio CONAFOD running a dedicated health programme and a series of scripted Ebola prevention spots. Aired Ebola content concentrated on funding, official visits and ceremonies, case and death figures, and statements that the epidemic is real and serious. Comparing that output against listener comments on the stations' own social pages, the monitor identified a specific mismatch: the recurring listener question of how recovery is possible when there is no cure was in fact answered on air - an MSF representative set out the supportive-care logic and coverage of nine discharged patients attributed recovery to symptomatic treatment despite the absence of appropriate drugs and vaccines - but only inside one or two news items rather than as a standalone explanation at the moment listeners were asking. The RCCE channel is in place, heavily used and free of harmful content; the weakness is the match between what is broadcast and what audiences are asking. The briefing reports no measure of behaviour change.",
+    "direction": "partially_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "RSF / Congo Check (reporting on TikTok misinformation)",
+      "Telegram"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "RSF / Congo Check (reporting on TikTok misinformation)",
+        "source_type": "social_media",
+        "url": "https://rsf.org/fr/rdc-face-%C3%A0-ebola-rsf-et-son-partenaire-congo-check-renforcent-les-capacit%C3%A9s-de-plus-de-60",
+        "date_published": "2026-07-21",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Telegram",
+        "source_type": "social_media",
+        "url": "https://t.me/congonet24/8925",
+        "date_published": "2026-10-08",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Mongbwalu",
+      "Nyakunde",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": "2026-07-03",
+    "end_date": "2026-10-08",
+    "topic": "training journalists against Ebola disinformation (Ituri in July, Beni in October)",
+    "effectiveness_description": "Two efforts aimed at the information environment are documented. Reporters Without Borders reported on 21 July 2026 that it and its Congolese partner Congo Check trained about 60 journalists in Bunia, Mongbwalu and Nyakunde from 3 to 9 July 2026 in field safety, equipment disinfection, fact-checking technique and stress management, after participants said the outbreak was new to many of them and that they lacked guidance on protection and on the terminology of health disinformation; follow-up awareness content (podcasts, infographics and short videos) was to be broadcast in local languages on partner radios. A public Telegram channel relaying Congolese health news posted on 8 October 2026 that more than 50 journalists had been equipped against disinformation on the 17th Ebola epidemic in Beni, extending the same approach to the province that had by then become the main driver of transmission. Neither source reports any evaluation of effect on rumour circulation, care-seeking or acceptance, so the measure is recorded as too early to assess.",
+    "direction": "too_early",
+    "confidence": "med"
   }
 ]

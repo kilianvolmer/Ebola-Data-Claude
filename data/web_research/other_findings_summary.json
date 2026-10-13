@@ -3959,5 +3959,65 @@
     "finding_description": "Associated Press copy carried by NBC News (8 October 2026) reports that it is unclear how the patient who died of Ebola in Nairobi crossed into Uganda, which has closed its border with DR Congo, and that Alan Kasujja, head of Uganda's government media centre, dismissed the question, telling reporters to ask Kenya how the man evaded airport surveillance while stating that Uganda has no Ebola cases. The same report says Kenya's health director-general Patrick Amoth announced a scheduled meeting with officials from Congo, Uganda and Africa CDC to examine the patient's journey, and quotes Africa CDC Director-General Jean Kaseya saying officials must ask how one case travelled through several places unnoticed and that the outbreak should not be called under control until contact lists cover all cases. Recorded as a reported diplomatic friction between neighbouring responses, from a single wire source.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Insecurity Insight (public social-media monitoring)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Insecurity Insight (public social-media monitoring)",
+        "source_type": "social_media",
+        "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/09/12TRAC1.pdf",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Insecurity Insight (public social-media monitoring)",
+        "source_type": "social_media",
+        "url": "https://insecurityinsight.org/projects/aid-in-danger/social-media-monitoring",
+        "date_published": null,
+        "date_accessed": "2026-10-13",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-08-21",
+    "end_date": "2026-10-13",
+    "topic": "social-listening coverage gap: dedicated Ebola social-media monitoring discontinued, nothing located after early August 2026",
+    "finding_description": "A data-availability finding that bears on how social signal for this outbreak should be read. The dedicated weekly Insecurity Insight brief series tracking Ebola narratives on DRC social media ran for editions covering 14 May to 22 June 2026 and was then discontinued; from the 21 August 2026 edition of the organisation's general aid-narratives briefing, Ebola findings are integrated into that report instead. As of this run, no edition covering September or October 2026 could be located, the most recent available covering 15 July to 7 August 2026. WHO AFRO's AIRA infodemic report series likewise shows no issue covering August, September or October 2026, the most recent located covering 1-31 July 2026. The monitor also notes that its social-media monitoring was affected by the US government stop-work order issued in January 2025, and that its analysis draws only on public posts, excluding private groups, closed networks and encrypted messaging - so WhatsApp, repeatedly named in field accounts as a main rumour channel, is invisible to it. Practical consequence: systematic, quantified social-listening evidence for this outbreak thins out sharply after early August 2026, and an apparent fall in measured narrative intensity after that date would reflect the end of monitoring rather than a change on the ground.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/CorruptionTue/status/2075233955201028215",
+        "date_published": "2026-07-09",
+        "date_accessed": "2026-10-13",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-09",
+    "topic": "civil-society accountability advocacy on the Ebola response published on social media (July 2026)",
+    "finding_description": "The X account of a Congolese anti-corruption coalition ('Le Congo N'est Pas a Vendre') posted on 9 July 2026 (French) that the CdC/RN - a natural-resources consultation framework active in Ituri - had published an advocacy note on the governance of the Bundibugyo Ebola response, framed as part of its transparency and accountability mandate. The post is a pointer to the note rather than a summary, and the note's contents were not retrieved in this run. It is recorded as evidence that organised Congolese accountability actors were publicly engaging the financial governance of the Ebola response as early as July 2026, several months before the early-October accountability disputes over response funds recorded separately in this file; it supplies context for why funding announcements reliably trigger diversion suspicion in comment threads.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
