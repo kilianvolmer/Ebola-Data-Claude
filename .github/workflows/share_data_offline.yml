@@ -23,6 +23,10 @@ jobs:
             folders: "processed context-summaries npi-summaries pharma-summaries spread-summaries web_research raw/bdbv2026_mobility_data"
             url_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_URL
             token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_TOKEN
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Base
+            folders: "processed"
+            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_BASE_URL
+            token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_BASE_TOKEN
     steps:
       - uses: actions/checkout@v4
 
