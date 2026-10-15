@@ -68,3 +68,36 @@ jobs:
           -H "Authorization: Bearer $TOKEN" \
           -H "Content-Type: application/json" \
           -d '{"delayMinutes": 300}'
+
+  sync_reminder:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false        # one failing target doesn't stop the others
+      matrix:
+        include:
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Base
+            folders: "processed"
+          - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Base-Full
+            folders: "processed"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Push subset to target repo
+        env:
+          TOKEN: ${{ secrets.DISTRIBUTE_SUMMARIES_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${{ matrix.target_repo }}.git" target
+
+          # clear target (keep .git), then copy each requested folder
+          mkdir -p "target/data"
+          mkdir -p "target/data/raw"
+          for f in ${{ matrix.folders }}; do
+            rm -rf "target/data/$f"
+            cp -r "data/$f" "target/data/$f"
+          done
+          cd target
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Sync ${{ matrix.folders }} from ${GITHUB_REPOSITORY} @ ${GITHUB_SHA::7}"
+          git push
