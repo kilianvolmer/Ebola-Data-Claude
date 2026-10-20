@@ -4059,7 +4059,8 @@
  },
  {
   "source": [
-   "Radio Moto (community radio, Butembo)"
+   "Radio Moto (community radio, Butembo)",
+   "Substack (Africa Uncensored 'The Signal' newsletter)"
   ],
   "source_history": [
    {
@@ -4070,6 +4071,15 @@
     "date_published": "2026-09-28",
     "date_accessed": "2026-09-29",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Substack (Africa Uncensored 'The Signal' newsletter)",
+    "source_type": "social_media",
+    "url": "https://thesignal815.substack.com/p/ebola-is-real-why-are-people-saying",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "language": "en"
    }
   ],
   "geography": [
@@ -4080,7 +4090,7 @@
   "starting_date": "2026-09-27",
   "end_date": "2026-09-28",
   "topic": "party official beaten to death and his house burned in Butembo hours after a radio broadcast in which he urged Ebola awareness",
-  "acceptance_description": "Radio Moto, the Butembo community radio, reported on 28 September 2026 (French) that Karondwa Mwanaweka Marie-Celestin Bytaty - an activist of the UDPS/Tshisekedi party and acting federal president of its permanent electoral commission in Butembo - was beaten by a group of unknown people on Sunday 27 September 2026 on returning home from a political broadcast on Radio Mwangaza, and died of his injuries; his house and belongings were set on fire during the assault. The outlet states that during that broadcast he had raised public awareness about the existence of Ebola virus disease and the fight against it. The party's Butembo federation described him as a committed activist, demanded that the exact circumstances be established and that those implicated answer before the courts, and called on its members to keep calm and respect the law. CRITICAL QUALIFIER: Radio Moto states no motive and does not assert that the attack was caused by his Ebola messaging; the proximity in time to the broadcast is the only link reported, the assailants are described as unknown, and no investigation finding is available. It is recorded here because, if the link is real, an attack on someone who had just publicly affirmed that Ebola exists would be a materially worse acceptance signal than the assaults on response teams already recorded - it would extend hostility from responders in protective equipment to ordinary local figures who carry the message - and because it occurred in Butembo, the North Kivu locality with the longest record of resistance in this outbreak. Single outlet, unestablished motive, low confidence; the incident itself is recorded separately in the other-findings file.",
+  "acceptance_description": "Radio Moto, the Butembo community radio, reported on 28 September 2026 (French) that Karondwa Mwanaweka Marie-Celestin Bytaty - an activist of the UDPS/Tshisekedi party and acting federal president of its permanent electoral commission in Butembo - was beaten by a group of unknown people on Sunday 27 September 2026 on returning home from a political broadcast on Radio Mwangaza, and died of his injuries; his house and belongings were set on fire during the assault. The outlet states that during that broadcast he had raised public awareness about the existence of Ebola virus disease and the fight against it. The party's Butembo federation described him as a committed activist, demanded that the exact circumstances be established and that those implicated answer before the courts, and called on its members to keep calm and respect the law. CRITICAL QUALIFIER: Radio Moto states no motive and does not assert that the attack was caused by his Ebola messaging; the proximity in time to the broadcast is the only link reported, the assailants are described as unknown, and no investigation finding is available. It is recorded here because, if the link is real, an attack on someone who had just publicly affirmed that Ebola exists would be a materially worse acceptance signal than the assaults on response teams already recorded - it would extend hostility from responders in protective equipment to ordinary local figures who carry the message - and because it occurred in Butembo, the North Kivu locality with the longest record of resistance in this outbreak. Single outlet, unestablished motive, low confidence; the incident itself is recorded separately in the other-findings file. CORROBORATION (16 October 2026): The Signal newsletter (Africa Uncensored, Substack, English) independently records the same 27 September 2026 Butembo killing, describing the victim as a senior Congolese politician who was beaten to death by a mob and whose home was burned after he appeared on radio promoting Ebola prevention, and presents it as an example of online Ebola denial translating into violence on the ground. The newsletter states the motive more directly than the original local report, which recorded no established motive; treat the attribution of motive as the newsletter's framing.",
   "direction": "falling_acceptance",
   "confidence": "low"
  },
@@ -5198,7 +5208,8 @@
    "Radio Okapi",
    "Radio Moto",
    "Actualite.cd",
-   "ACP"
+   "ACP",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -5245,6 +5256,15 @@
     "date_published": "2026-10-19",
     "date_accessed": "2026-10-20",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/s/congonet24?q=Stop%20Ebola",
+    "date_published": "2026-10-19",
+    "date_accessed": "2026-10-20",
+    "language": "fr"
    }
   ],
   "geography": [
@@ -5259,7 +5279,7 @@
   "starting_date": "2026-10-19",
   "end_date": "2026-10-19",
   "topic": "'Stop Ebola' shutdown day: wide observance alongside openly divided public reaction (19 October 2026)",
-  "acceptance_description": "Radio Okapi (19 October 2026, French) reports that economic and school activity stopped on Monday 19 October in Beni, Butembo, Oicha, Lubero-centre and Kasindi-Lubiriha after North Kivu's military governor Evariste Somo Kakule declared a 'Stop Ebola' day; markets, small shops, schools and filling stations closed, motorcycle taxis were scarce and police checkpoints were set up in some places to enforce the closures. The outlet says the day was decided in consultation with civil society and is meant to mobilise the population while community resistance persists in some health zones, and that authorities are simultaneously trying to overcome that resistance. Radio Moto (19 October 2026, French) reports the day was widely observed in Butembo but that residents were openly divided: some praised the governor for understanding residents' hardships and said the day could help eradicate the disease by raising awareness, while critics called it a distraction, argued Ebola should be fought by making medicines available and promoting handwashing rather than by halting activity, and said the heavy police and army presence did not show the trust the provincial government should have in its population; residents described the day as resembling a ghost-town or mourning day rather than a march, said it should also have mourned victims of massacres, and the outlet reports people were afraid to go to the city centre. Actualite.cd (19 October 2026, French) reports police in Beni turning back some vehicles in Mulekera commune and on Nyamwesi boulevard, several shops closed and schools not operating, but also notes a motorised caravan held on the main boulevard while residents had been asked to stay home, and questions whether the measures were applied consistently. ACP (19 October 2026, French) reports socio-economic activity largely halted in Lubero town as residents heeded the governor's call. Radio Moto (19 October 2026, French) separately reports Beni national deputy and former North Kivu governor Nzanzu Kasivita Carly, who led the province during the 2018 outbreak, welcoming the day and asking the province to go further by identifying epicentre zones and 'resistance' areas for intensified awareness work; he described attacks on response teams and arson against health facilities as shameful compared with other countries, called for a change in attitudes and warned anyone inciting the population against responders or against preventive measures. All four outlets describe compliance qualitatively; none reports an independent measure of adherence.",
+  "acceptance_description": "Radio Okapi (19 October 2026, French) reports that economic and school activity stopped on Monday 19 October in Beni, Butembo, Oicha, Lubero-centre and Kasindi-Lubiriha after North Kivu's military governor Evariste Somo Kakule declared a 'Stop Ebola' day; markets, small shops, schools and filling stations closed, motorcycle taxis were scarce and police checkpoints were set up in some places to enforce the closures. The outlet says the day was decided in consultation with civil society and is meant to mobilise the population while community resistance persists in some health zones, and that authorities are simultaneously trying to overcome that resistance. Radio Moto (19 October 2026, French) reports the day was widely observed in Butembo but that residents were openly divided: some praised the governor for understanding residents' hardships and said the day could help eradicate the disease by raising awareness, while critics called it a distraction, argued Ebola should be fought by making medicines available and promoting handwashing rather than by halting activity, and said the heavy police and army presence did not show the trust the provincial government should have in its population; residents described the day as resembling a ghost-town or mourning day rather than a march, said it should also have mourned victims of massacres, and the outlet reports people were afraid to go to the city centre. Actualite.cd (19 October 2026, French) reports police in Beni turning back some vehicles in Mulekera commune and on Nyamwesi boulevard, several shops closed and schools not operating, but also notes a motorised caravan held on the main boulevard while residents had been asked to stay home, and questions whether the measures were applied consistently. ACP (19 October 2026, French) reports socio-economic activity largely halted in Lubero town as residents heeded the governor's call. Radio Moto (19 October 2026, French) separately reports Beni national deputy and former North Kivu governor Nzanzu Kasivita Carly, who led the province during the 2018 outbreak, welcoming the day and asking the province to go further by identifying epicentre zones and 'resistance' areas for intensified awareness work; he described attacks on response teams and arson against health facilities as shameful compared with other countries, called for a change in attitudes and warned anyone inciting the population against responders or against preventive measures. All four outlets describe compliance qualitatively; none reports an independent measure of adherence. SOCIAL-MEDIA ANGLE (accessed 20 October 2026): a public Congolese news Telegram channel (about 630 subscribers) relayed the Radio Okapi headline about the shutdown on 19 October 2026 with roughly 10 views and no visible discussion. Across the publicly accessible social platforms searched for this run, no grassroots posts arguing for or against the shutdown were found; the divided opinion recorded here rests on local-media street interviews, not on observed social-media debate.",
   "direction": "mixed",
   "confidence": "high"
  },
@@ -5501,5 +5521,115 @@
   "acceptance_description": "Radio Okapi (19 October 2026, French), reporting the dispute over Ebola awareness envelopes paid to national MPs' caucuses in Ituri, North Kivu and Haut-Uele, says civil-society actors warned that if the embezzlement allegations are confirmed they could undermine community mobilisation, and that the beneficiaries must account for the funds; the outlet states no competent body has formally established the allegations. Reuters copy published by Internazionale (16 October 2026) reports that mistrust of health workers and agencies remains a major obstacle to containment and warns that the funding concerns could complicate the response by deepening mistrust, while quoting Africa CDC director-general Jean Kaseya saying it is too early to speak of embezzlement; it notes that earlier Ebola responses in Congo drew allegations of favouritism and corruption. Both are statements of anticipated risk to acceptance rather than observed changes in community behaviour; the governance substance of the disputes is recorded in the other-findings file.",
   "direction": "falling_acceptance",
   "confidence": "med"
+ },
+ {
+  "source": [
+   "ACP (Congolese news agency fact-check of social-media claims)"
+  ],
+  "source_history": [
+   {
+    "agent": "social",
+    "source": "ACP (Congolese news agency fact-check of social-media claims)",
+    "source_type": "social_media",
+    "url": "https://acp.cd/debunkage/faux-les-700-millions-de-dollars-destines-a-la-riposte-contre-ebola-nont-pas-ete-verses-au-gouvernement-congolais/",
+    "date_published": "2026-10-15",
+    "date_accessed": "2026-10-20",
+    "language": "fr"
+   }
+  ],
+  "geography": [
+   "Democratic Republic of the Congo",
+   "Kinshasa"
+  ],
+  "starting_date": null,
+  "end_date": "2026-10-15",
+  "topic": "'the Congolese government pocketed the US$700 million Ebola response money' claim (MISINFORMATION)",
+  "acceptance_description": "ACP's fact-checking section published on 15 October 2026 (French) a debunk of a social-media post claiming that the Congolese government had received US$700 million intended for the Ebola response. ACP rates the claim false and describes it as conspiracy-style fake news. It states that the claim started on a Facebook account posting under a personal name and was then shared across several digital platforms; no view, share or reach figures are given. The fact-check cites Africa CDC director-general Jean Kaseya's press conference in Kinshasa on 14 October, where he said the funds at issue are not in government accounts but with the partners implementing the response, and called on those organisations to account for what they received and how they used it; and government spokesperson Patrick Muyaya saying on RFI that the money was not paid into the general Treasury account and that all partners must report on funds received and activities carried out. ACP concludes that neither statement supports the claim that the money went directly to the government and advises readers to check official statements and financial reports before sharing. The article does not itself describe public anger or measure distrust. The forecast-relevant signal is that the Africa CDC funding-accountability story was being reframed online into a 'the government stole the Ebola money' claim within about a day of breaking, in a response whose own civil-society actors have warned that embezzlement allegations could undermine community mobilisation. Flagged as misinformation; the underlying unreconciled-funds story is separate and is recorded in the other-findings file.",
+  "direction": "falling_acceptance",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "Balobaki Check (fact-check of social posts)"
+  ],
+  "source_history": [
+   {
+    "agent": "social",
+    "source": "Balobaki Check (fact-check of social posts)",
+    "source_type": "social_media",
+    "url": "https://balobakicheck.com/ebola-rdc-cette-video-ne-montre-pas-des-essais-cliniques-des-medicaments-contre-ebola-mais-un-incident-dans-lest-de-la-rdc/",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-20",
+    "language": "fr"
+   }
+  ],
+  "geography": [
+   "Democratic Republic of the Congo",
+   "South Kivu",
+   "Bukavu"
+  ],
+  "starting_date": "2026-09-23",
+  "end_date": "2026-10-10",
+  "topic": "'children were used in Ebola drug trials' TikTok video (MISINFORMATION)",
+  "acceptance_description": "Congolese fact-checking outlet Balobaki Check published on 10 October 2026 (French) a verification of a TikTok video, posted on 23 September 2026 and shared more than 40 times, showing young people in school uniforms lying on the ground and presented as Ebola clinical trials in the DRC; Balobaki notes the accompanying claim varied between a vaccine and experimental treatments. The footage is in fact of the 10 September 2026 fire at two primary schools in Bukavu, South Kivu - an area then under AFC/M23 control - and shows fire victims rather than trial participants. Balobaki lists the harms it attributes to this kind of content: refusal of vaccines and treatment, rejection of prevention measures, attacks on health workers and treatment centres, and erosion of trust in science and responders; these are the fact-checker's stated risks, not measured effects. Reported reach is modest (more than 40 shares), so this is one documented item rather than evidence of a trend, and it is distinct from the separately recorded July TikTok claims about vaccines and inflated case counts. Flagged as misinformation.",
+  "direction": "falling_acceptance",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "Substack (Africa Uncensored 'The Signal' newsletter)"
+  ],
+  "source_history": [
+   {
+    "agent": "social",
+    "source": "Substack (Africa Uncensored 'The Signal' newsletter)",
+    "source_type": "social_media",
+    "url": "https://thesignal815.substack.com/p/ebola-is-real-why-are-people-saying",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Democratic Republic of the Congo",
+   "North Kivu",
+   "Butembo",
+   "Ituri",
+   "Bunia",
+   "Uganda"
+  ],
+  "starting_date": null,
+  "end_date": "2026-10-16",
+  "topic": "newsletter synthesis: online Ebola denial converting into refusal of screening and avoidance of hospitals",
+  "acceptance_description": "The Signal, a newsletter published by Africa Uncensored on Substack (16 October 2026, English, by Elsa N Kariuki), argues that Ebola denial documented on social media has moved from online spaces into the response itself. It names WhatsApp chain messages and Facebook posts as channels, and says a false 'mysterious illness' claim spread through TikTok, Facebook and local news outlets; it observes that a rumour often starts as a question and hardens into accepted fact when it confirms existing suspicions. Claims it records circulating include that the coffin carried at a Bunia burial in June was empty; that the outbreak is politically or financially motivated; that foreign or health organisations profit from declaring outbreaks; that traditional remedies can treat Ebola; that treatment centres and burial teams are dangerous; and that the disease is not real - citing a father in Butembo who reportedly believed his son was misdiagnosed because the relatives who accompanied him did not fall ill. On behaviour it reports that residents in Butembo refused temperature checks and handwashing, and that some patients avoided hospitals for fear of being sent to an Ebola treatment centre. It notes Reuters-documented videos of confrontations with burial teams circulating alongside the empty-coffin rumours, and that the Red Cross said by August 2026 that 12 of its volunteers had been injured and equipment damaged or destroyed in 11 violent incidents linked to the response. On the Uganda side it criticises President Museveni's May 2026 framing - 'no cause for alarm' on 16 May, and on 21 May that Ebola was easier to control than COVID-19 while criticising international media for creating panic - as risking minimisation. The piece describes a Western-plot narrative and explicitly labels it a conspiracy theory without credible evidence. CRITICAL QUALIFIER: this is a journalist's secondary synthesis, not primary social-listening data; it gives no reach, view or engagement figures.",
+  "direction": "falling_acceptance",
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "Telegram"
+  ],
+  "source_history": [
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/africaintel/15713",
+    "date_published": "2026-10-19",
+    "date_accessed": "2026-10-20",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Democratic Republic of the Congo",
+   "Ituri",
+   "Bunia"
+  ],
+  "starting_date": null,
+  "end_date": "2026-10-19",
+  "topic": "stigma toward patients, survivors and health workers reported alongside psychological trauma (mid-October)",
+  "acceptance_description": "A public Telegram channel aggregating African news posted on 19 October 2026 (English; 461 views and two reaction emojis when accessed on 20 October 2026) that health workers in eastern DR Congo say the ongoing outbreak is intensifying psychological trauma among patients, survivors and bereaved families, with stigma and isolation compounding the impact. It reports that at a mental-health treatment centre in Bunia a woman receiving support said she had lost two close relatives and three members of her extended family to the disease; that healthcare workers said stigma is affecting patients, survivors and medical staff alike; and that Medecins Sans Frontieres said the outbreak is unfolding amid armed conflict and displacement in eastern Congo, making already fragile communities more vulnerable. QUALIFIER: the channel is a news-aggregating account rather than a resident voice, and no measure of stigma prevalence is given. It is consistent with separately recorded anti-stigma work for recovered pupils in Ituri schools in October 2026.",
+  "direction": "falling_acceptance",
+  "confidence": "low"
  }
 ]

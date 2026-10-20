@@ -3592,7 +3592,8 @@
  },
  {
   "source": [
-   "Radio Moto (community radio, Butembo)"
+   "Radio Moto (community radio, Butembo)",
+   "Substack (Africa Uncensored 'The Signal' newsletter)"
   ],
   "source_history": [
    {
@@ -3603,6 +3604,15 @@
     "date_published": "2026-09-28",
     "date_accessed": "2026-09-29",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "Substack (Africa Uncensored 'The Signal' newsletter)",
+    "source_type": "social_media",
+    "url": "https://thesignal815.substack.com/p/ebola-is-real-why-are-people-saying",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "language": "en"
    }
   ],
   "geography": [
@@ -3613,7 +3623,7 @@
   "starting_date": "2026-09-27",
   "end_date": "2026-09-28",
   "topic": "incident: ruling-party federal official killed and his house burned in Butembo after a radio appearance",
-  "finding_description": "Radio Moto, the Butembo community radio, reported on 28 September 2026 (French) that Karondwa Mwanaweka Marie-Celestin Bytaty, an activist of the UDPS/Tshisekedi party and acting federal president of its permanent electoral commission in Butembo, died after being beaten by a group of unknown people on Sunday 27 September 2026 when he returned home from a political programme on Radio Mwangaza in which, among other things, he had raised awareness about the existence of Ebola and the fight against it; his house and all his belongings were burned during the attack. The party's Butembo federation announced his death, demanded that the exact circumstances be established and that those implicated answer before the courts, and urged members to keep calm, exercise restraint and respect the law. No motive is stated by the outlet and no arrest is reported. Recorded here as a distinct one-off security and political incident in the outbreak's most resistant North Kivu city, separately from its acceptance reading, which is recorded in the acceptance file. The causal link between the broadcast and the killing is not established by the source; only the sequence is reported.",
+  "finding_description": "Radio Moto, the Butembo community radio, reported on 28 September 2026 (French) that Karondwa Mwanaweka Marie-Celestin Bytaty, an activist of the UDPS/Tshisekedi party and acting federal president of its permanent electoral commission in Butembo, died after being beaten by a group of unknown people on Sunday 27 September 2026 when he returned home from a political programme on Radio Mwangaza in which, among other things, he had raised awareness about the existence of Ebola and the fight against it; his house and all his belongings were burned during the attack. The party's Butembo federation announced his death, demanded that the exact circumstances be established and that those implicated answer before the courts, and urged members to keep calm, exercise restraint and respect the law. No motive is stated by the outlet and no arrest is reported. Recorded here as a distinct one-off security and political incident in the outbreak's most resistant North Kivu city, separately from its acceptance reading, which is recorded in the acceptance file. The causal link between the broadcast and the killing is not established by the source; only the sequence is reported. CORROBORATION (16 October 2026): The Signal newsletter (Africa Uncensored, Substack, English) records the same 27 September 2026 Butembo incident, describing a senior Congolese politician beaten to death by a mob and his home burned after he appeared on radio promoting Ebola prevention. The newsletter asserts the Ebola-awareness motive more directly than the original local report, which established no motive.",
   "direction": null,
   "confidence": "low"
  },
@@ -4072,7 +4082,8 @@
   "source": [
    "Internazionale (Reuters)",
    "Africanews",
-   "Radio Okapi"
+   "Radio Okapi",
+   "X/Twitter"
   ],
   "source_history": [
    {
@@ -4110,6 +4121,24 @@
     "date_published": "2026-10-16",
     "date_accessed": "2026-10-20",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "X/Twitter",
+    "source_type": "social_media",
+    "url": "https://x.com/Dr_JeanKaseya/status/2111125950570156115",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "language": "en"
+   },
+   {
+    "agent": "social",
+    "source": "X/Twitter",
+    "source_type": "social_media",
+    "url": "https://x.com/africaupdates/status/2111162751955472717",
+    "date_published": "2026-10-16",
+    "date_accessed": "2026-10-20",
+    "language": "en"
    }
   ],
   "geography": [
@@ -4119,7 +4148,7 @@
   "starting_date": "2026-10-14",
   "end_date": "2026-10-16",
   "topic": "governance: joint Africa CDC-government verification leaves more than US$700 million of response funding unaccounted for (mid-October 2026)",
-  "finding_description": "Reuters copy published by Internazionale (16 October 2026, Dakar dateline, reporters Stanis Bujakera, Ange Kasongo and Fiston Mahamba) reports Africa CDC and Congolese health authorities saying that financial information supplied by aid organisations leaves more than US$700 million of donor money for the Ebola response without clear accounting. Per that report, international donors gave about US$962 million directly to organisations running the response rather than to the government; only about a third of implementing partners attended a recent health ministry meeting and shared financial data; those partners reported receiving US$228 million, of which US$127 million had been spent and about US$100 million remained available. Africa CDC director-general Jean Kaseya is quoted calling the gap a major transparency and financial reporting problem and saying it is too early to speak of embezzlement, and is reported warning that non-compliant organisations could be barred from working in Congo and blacklisted across Africa. Health Minister Samuel-Roger Kamba backed him in a post on X, saying aid groups must provide details of funding sources, objectives and implementation levels. Africanews (15 October 2026), covering the same Kinshasa press conference held on Wednesday 14 October, reports that a joint verification exercise with Congolese health authorities could trace only slightly more than US$200 million and that fewer than 30 percent of implementing partners appeared to account for the money. Radio Okapi (16 October 2026, French) relays EcoNews reporting the same US$962 million versus just over US$200 million gap and reports Communications Minister Patrick Muyaya saying on X that donor funds, whether promised or disbursed, do not pass through the public treasury. The direct consequence reported by Radio Okapi (16 October 2026) and by its press review of the ACP account is that 72 of 97 implementing structures are barred from operating until they justify their spending. The reporting establishes a documentation gap, not proven misuse, and Le Phare is reported making that caveat explicitly. This is a distinct and larger episode than the early-October provincial accountability disputes recorded separately in this file.",
+  "finding_description": "Reuters copy published by Internazionale (16 October 2026, Dakar dateline, reporters Stanis Bujakera, Ange Kasongo and Fiston Mahamba) reports Africa CDC and Congolese health authorities saying that financial information supplied by aid organisations leaves more than US$700 million of donor money for the Ebola response without clear accounting. Per that report, international donors gave about US$962 million directly to organisations running the response rather than to the government; only about a third of implementing partners attended a recent health ministry meeting and shared financial data; those partners reported receiving US$228 million, of which US$127 million had been spent and about US$100 million remained available. Africa CDC director-general Jean Kaseya is quoted calling the gap a major transparency and financial reporting problem and saying it is too early to speak of embezzlement, and is reported warning that non-compliant organisations could be barred from working in Congo and blacklisted across Africa. Health Minister Samuel-Roger Kamba backed him in a post on X, saying aid groups must provide details of funding sources, objectives and implementation levels. Africanews (15 October 2026), covering the same Kinshasa press conference held on Wednesday 14 October, reports that a joint verification exercise with Congolese health authorities could trace only slightly more than US$200 million and that fewer than 30 percent of implementing partners appeared to account for the money. Radio Okapi (16 October 2026, French) relays EcoNews reporting the same US$962 million versus just over US$200 million gap and reports Communications Minister Patrick Muyaya saying on X that donor funds, whether promised or disbursed, do not pass through the public treasury. The direct consequence reported by Radio Okapi (16 October 2026) and by its press review of the ACP account is that 72 of 97 implementing structures are barred from operating until they justify their spending. The reporting establishes a documentation gap, not proven misuse, and Le Phare is reported making that caveat explicitly. This is a distinct and larger episode than the early-October provincial accountability disputes recorded separately in this file. SOCIAL-MEDIA ANGLE (16 October 2026): Africa CDC director-general Jean Kaseya restated the figure on his own verified X account, saying that on TRT World he had spoken about Ebola funding for the DRC, that more than US$700 million given to implementing partners had not been declared to the government, that doctors still lack protective equipment and health centres lack medicines, that accountability has to be shared, and that donors and partners now have the chance to show the same transparency they ask of Africa; the post (English and French, with a video link) showed about 7,990 views, 71 likes, 37 reposts, 7 quotes and 2 replies when accessed on 20 October 2026. A separate verified news-aggregator account relayed the Reuters headline the same day with about 1,100 views, 9 likes, 11 reposts and 2 replies. Engagement on both posts was modest relative to the accounts' reach, and no partner, donor or NGO rebuttal was found on the public platforms searched; separately, an ACP fact-check dated 15 October records the story being reframed on Facebook into a false claim that the Congolese government received the money (logged in the acceptance file).",
   "direction": null,
   "confidence": "high"
  },
@@ -4322,5 +4351,32 @@
   "finding_description": "Radio Okapi (19 October 2026, French) quotes North Kivu governor Evariste Somo Kakule, justifying the 'Stop Ebola' day, saying that as of 17 October 2026 there were 1,252 deaths and that the case fatality rate is estimated at 60 percent. The article attaches no geographic scope to either figure and gives no case count, so the rate cannot be checked internally; the speaker is a provincial official, which would suggest a provincial figure, but the text does not say so. The same outlet, in a separate item published the same day (19 October 2026, French) and citing a health ministry epidemiological report with data as of the same date, 17 October, gives an overall case fatality rate of 48.2 percent. A 60 percent rate for the same as-of date is therefore either a North Kivu-specific rate - which would be consistent with earlier reporting of a markedly higher case-fatality rate in North Kivu than in other provinces - or an inconsistent national figure. No outlet states which, and the governor's figure was the basis for a province-wide shutdown. Flagged rather than resolved.",
   "direction": null,
   "confidence": "med"
+ },
+ {
+  "source": [
+   "Telegram"
+  ],
+  "source_history": [
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/africaintel/15713",
+    "date_published": "2026-10-19",
+    "date_accessed": "2026-10-20",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Democratic Republic of the Congo",
+   "Ituri",
+   "Bunia"
+  ],
+  "starting_date": null,
+  "end_date": "2026-10-19",
+  "topic": "psychosocial burden: mental-health caseload in Bunia and the conflict-plus-epidemic framing",
+  "finding_description": "A public Telegram channel aggregating African news posted on 19 October 2026 (English; 461 views when accessed on 20 October 2026) that the outbreak in eastern DR Congo is worsening a mental-health crisis: health workers say it is intensifying psychological trauma among patients, survivors and bereaved families, and a mental-health treatment centre in Bunia is supporting people including a woman who said she had lost two close relatives and three members of her extended family to the disease. Medecins Sans Frontieres is reported saying the outbreak is unfolding amid armed conflict and displacement in eastern Congo, making already fragile communities more vulnerable. Recorded here as a distinct service-and-population impact of the epidemic; the stigma component of the same post is logged separately in the acceptance file. No caseload figures, funding or service-coverage data are given.",
+  "direction": null,
+  "confidence": "low"
  }
 ]

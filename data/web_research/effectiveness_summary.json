@@ -5500,7 +5500,8 @@
  {
   "source": [
    "Capital FM",
-   "Radio Okapi"
+   "Radio Okapi",
+   "X/Twitter"
   ],
   "source_history": [
    {
@@ -5520,6 +5521,15 @@
     "date_published": "2026-10-16",
     "date_accessed": "2026-10-20",
     "language": "fr"
+   },
+   {
+    "agent": "social",
+    "source": "X/Twitter",
+    "source_type": "social_media",
+    "url": "https://x.com/MOH_Kenya/status/2111469127328051670",
+    "date_published": "2026-10-17",
+    "date_accessed": "2026-10-20",
+    "language": "en"
    }
   ],
   "geography": [
@@ -5529,7 +5539,7 @@
   "starting_date": null,
   "end_date": "2026-10-16",
   "topic": "Kenya's containment of its imported cluster: contact quarantine and entry screening as reported",
-  "effectiveness_description": "Capital FM (16 October 2026) reports Kenya's Ministry of Health director-general Patrick Amoth announcing a third confirmed Bundibugyo case, a 65-year-old woman who was a close relative and primary contact of the first two patients, had been in quarantine since 6 October and tested positive there after developing fever, sore throat and general weakness, with confirmation by the National Virology Reference Laboratory and KEMRI. On response performance the outlet reports 127 of 130 identified contacts traced and placed under quarantine (97.7 percent), which it says exceeds an 85 percent benchmark cited in the ministry's update, with three contacts still being traced; personal protective equipment, infection prevention and control supplies and screening equipment distributed to all 28 high-risk counties and points of entry; intensified international airport screening covering 685,027 people since the outbreak began in May 2026, with travellers from ten high-risk countries required to complete a digital surveillance form before boarding and show a QR code on arrival; five designated facilities with a combined 141 beds; and a toll-free reporting line. Officials describe the overall public-health risk as low with no evidence of community transmission, arguing that the third patient being already in quarantine when symptoms appeared should minimise community spread, and say Kenya remains open with no restrictions on travel, trade or public gatherings. Radio Okapi (16 October 2026, French) corroborates that the second Kenyan case, announced on Wednesday 14 October, was a 39-year-old family member of the first patient, who died in a Nairobi hospital on 5 October. These are the authorities' own performance claims as relayed by the outlets; no independent verification is reported, and outlets disagree on Kenya's case total, which is logged as a discrepancy in the other-findings file.",
+  "effectiveness_description": "Capital FM (16 October 2026) reports Kenya's Ministry of Health director-general Patrick Amoth announcing a third confirmed Bundibugyo case, a 65-year-old woman who was a close relative and primary contact of the first two patients, had been in quarantine since 6 October and tested positive there after developing fever, sore throat and general weakness, with confirmation by the National Virology Reference Laboratory and KEMRI. On response performance the outlet reports 127 of 130 identified contacts traced and placed under quarantine (97.7 percent), which it says exceeds an 85 percent benchmark cited in the ministry's update, with three contacts still being traced; personal protective equipment, infection prevention and control supplies and screening equipment distributed to all 28 high-risk counties and points of entry; intensified international airport screening covering 685,027 people since the outbreak began in May 2026, with travellers from ten high-risk countries required to complete a digital surveillance form before boarding and show a QR code on arrival; five designated facilities with a combined 141 beds; and a toll-free reporting line. Officials describe the overall public-health risk as low with no evidence of community transmission, arguing that the third patient being already in quarantine when symptoms appeared should minimise community spread, and say Kenya remains open with no restrictions on travel, trade or public gatherings. Radio Okapi (16 October 2026, French) corroborates that the second Kenyan case, announced on Wednesday 14 October, was a 39-year-old family member of the first patient, who died in a Nairobi hospital on 5 October. These are the authorities' own performance claims as relayed by the outlets; no independent verification is reported, and outlets disagree on Kenya's case total, which is logged as a discrepancy in the other-findings file. UPDATE (17 October 2026): Kenya's Ministry of Health posted on its verified X account (English; about 127,800 views, 276 likes, 184 reposts, 78 quotes and 145 replies when accessed on 20 October 2026) that it had confirmed four new Ebola cases, bringing Kenya's total to seven including one death; that all four were already in quarantine when they developed symptoms and were isolated quickly; that there is no evidence of community transmission; that contact tracing is ongoing; and that the public should call 719 for guidance. This extends the pattern the ministry reported on 16 October of cases being detected among already-quarantined contacts, and is again the authority's own account of its performance with no independent verification. The content of the replies and quote-posts is not publicly readable through the tools used, so public reaction to the announcement is not assessed here.",
   "direction": "partially_working",
   "confidence": "low"
  },
@@ -5594,7 +5604,8 @@
   "source": [
    "ACP",
    "Radio Okapi",
-   "NBC News"
+   "NBC News",
+   "Telegram"
   ],
   "source_history": [
    {
@@ -5623,6 +5634,15 @@
     "date_published": "2026-10-18",
     "date_accessed": "2026-10-20",
     "language": "en"
+   },
+   {
+    "agent": "social",
+    "source": "Telegram",
+    "source_type": "social_media",
+    "url": "https://t.me/africaintel/15702",
+    "date_published": "2026-10-18",
+    "date_accessed": "2026-10-20",
+    "language": "en"
    }
   ],
   "geography": [
@@ -5633,7 +5653,7 @@
   "starting_date": "2026-10-16",
   "end_date": "2026-10-19",
   "topic": "Ervebo frontline vaccination campaign launched in Beni (16 October 2026)",
-  "effectiveness_description": "ACP (16 October 2026, French) reports an Ebola vaccination campaign launched on Friday 16 October in Beni, North Kivu, using the Ervebo vaccine, at a ceremony overseen by national response coordinator Dr Steven Ahuka. The campaign starts with frontline personnel - health professionals, surveillance and case-management teams, safe-burial responders, laboratory experts and people who transport bodies - and the outlet says vaccination is voluntary and free. Ahuka is reported describing vaccination as an additional tool that supplements and does not replace vigilance and prevention, complementing surveillance, early detection, patient care, infection control and community engagement, and thanking WHO, Africa CDC, UNICEF and WFP for support. No dose quantity, coverage target or uptake figure is given, and the article does not address the Bundibugyo strain or the vaccine's trial status. Radio Okapi (19 October 2026, French) separately notes that a vaccination campaign against Ebola began in Beni on Friday 16 October as part of efforts to slow the outbreak. Associated Press copy carried by NBC News (18 October 2026) continues to describe the outbreak as caused by the Bundibugyo virus, for which there is no approved vaccine or treatment; neither outlet reconciles that statement with the Ervebo rollout. This record covers the Beni launch specifically; the earlier Butembo announcement and the Ituri-based Ervebo campaign and BRAVO study are recorded separately in this file.",
+  "effectiveness_description": "ACP (16 October 2026, French) reports an Ebola vaccination campaign launched on Friday 16 October in Beni, North Kivu, using the Ervebo vaccine, at a ceremony overseen by national response coordinator Dr Steven Ahuka. The campaign starts with frontline personnel - health professionals, surveillance and case-management teams, safe-burial responders, laboratory experts and people who transport bodies - and the outlet says vaccination is voluntary and free. Ahuka is reported describing vaccination as an additional tool that supplements and does not replace vigilance and prevention, complementing surveillance, early detection, patient care, infection control and community engagement, and thanking WHO, Africa CDC, UNICEF and WFP for support. No dose quantity, coverage target or uptake figure is given, and the article does not address the Bundibugyo strain or the vaccine's trial status. Radio Okapi (19 October 2026, French) separately notes that a vaccination campaign against Ebola began in Beni on Friday 16 October as part of efforts to slow the outbreak. Associated Press copy carried by NBC News (18 October 2026) continues to describe the outbreak as caused by the Bundibugyo virus, for which there is no approved vaccine or treatment; neither outlet reconciles that statement with the Ervebo rollout. This record covers the Beni launch specifically; the earlier Butembo announcement and the Ituri-based Ervebo campaign and BRAVO study are recorded separately in this file. A public Telegram news-aggregation channel relayed the launch on 18 October 2026 (English; 645 views and five positive plus one questioning reaction emoji when accessed on 20 October 2026), describing frontline health and other workers receiving Ervebo in Beni on the Friday, the vaccine being used under a compassionate-use programme against Bundibugyo virus for which there is no licensed vaccine or treatment, and WHO's August approval of 70,000 Ervebo doses for Congo (50,000 for frontline and health workers, 20,000 for a clinical trial). No community reaction is reported in the post.",
   "direction": "too_early",
   "confidence": "med"
  },
