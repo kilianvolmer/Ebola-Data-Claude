@@ -59,10 +59,11 @@ jobs:
           -H "Content-Type: application/json" \
           -d '{"text": "Create forecasts"}'
 
-  start_delay: 
+  start_delay:
     needs: sync
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
-    steps: 
+    steps:
       - name: start delay
         env:
           TOKEN: ${{ secrets.CF_TRIGGER_TOKEN }}
