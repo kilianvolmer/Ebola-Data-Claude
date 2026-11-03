@@ -25,7 +25,7 @@ jobs:
             token_secret: EBOLA_FORECAST_CLAUDE_ALL_DATA_FULL_TOKEN
           - target_repo: kilianvolmer/Ebola-Forecast-Claude-Numbers-Base-Full
             folders: "processed"
-            url_scret: EBOLA_FORECAST_CLAUDE_NUMBERS_BASE_FULL_URL
+            url_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_BASE_FULL_URL
             token_secret: EBOLA_FORECAST_CLAUDE_NUMBERS_BASE_FULL_TOKEN
     steps:
       - uses: actions/checkout@v4
