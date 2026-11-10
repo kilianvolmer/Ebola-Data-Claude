@@ -4478,5 +4478,381 @@
   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42933843&resultType=core&format=json",
   "date_published": "2026-10-26",
   "date_accessed": "2026-11-03"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "medRxiv/bioRxiv/Research Square (Europe PMC preprint discovery, 31 Oct - 12 Nov 2026)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(SRC:PPR)%20AND%20(ebola%20OR%20filovirus%20OR%20bundibugyo%20OR%20orthoebolavirus)%20AND%20(FIRST_PDATE:%5B2026-10-31%20TO%202026-11-12%5D)&format=json&pageSize=100&resultType=lite",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Europe PMC (literature discovery, Bundibugyo 1-12 November 2026)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Bundibugyo%20AND%20(FIRST_PDATE:%5B2026-11-01%20TO%202026-11-12%5D)&format=json&pageSize=100&resultType=lite",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Europe PMC (literature discovery, Ebola/filovirus 31 Oct - 12 Nov 2026)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(Ebola%20OR%20filovirus%20OR%20orthoebolavirus)%20AND%20(FIRST_PDATE:%5B2026-10-31%20TO%202026-11-12%5D)&format=json&pageSize=100&resultType=lite",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Europe PMC (literature discovery, Bundibugyo/BDBV 28 Oct - 12 Nov 2026)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22Bundibugyo%22%20OR%20%22BDBV%22)%20AND%20(FIRST_PDATE:%5B2026-10-28%20TO%202026-11-12%5D)&format=json&pageSize=100&resultType=lite",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "medRxiv API (preprint discovery 1-10 November 2026)",
+  "url": "https://api.biorxiv.org/details/medrxiv/2026-11-01/2026-11-10/0",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "bioRxiv API (preprint discovery 1-10 November 2026)",
+  "url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-10/0",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "WHO (Disease Outbreak News API index)",
+  "url": "https://www.who.int/api/news/diseaseoutbreaknews?sf_provider=dynamicProvider372&sf_culture=en&%24orderby=PublicationDateAndTime%20desc&%24top=20&%24select=Title,ItemDefaultUrl,PublicationDateAndTime&%24format=json&flexrun=20261110",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Virological.org (topic index)",
+  "url": "https://virological.org/latest.json?flexrun=20261110",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Epidemiological.org (topic index)",
+  "url": "https://www.epidemiological.org/latest.json?flexrun=20261110",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Virological.org (INRB Kinshasa, University of Edinburgh, University of Oxford and partners)",
+  "url": "https://virological.org/t/genomic-characterization-of-the-2026-bundibugyo-virus-disease-outbreak-in-the-democratic-republic-of-the-congo/1052",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "WHO Disease Outbreak News",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "ClinicalTrials.gov (API discovery query, last update since 1 November 2026)",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Bundibugyo+OR+Ebola&filter.advanced=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-11-01%2CMAX%5D&pageSize=100&countTotal=true&fields=NCTId,BriefTitle,OverallStatus,StudyFirstPostDate,LastUpdatePostDate,LeadSponsorName,EnrollmentCount,LocationCountry,StartDate",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "ClinicalTrials.gov (registry record NCT07919197)",
+  "url": "https://clinicaltrials.gov/api/v2/studies/NCT07919197?fields=protocolSection",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "other",
+  "source": "ReliefWeb (RSS discovery feed, Bundibugyo)",
+  "url": "https://reliefweb.int/updates/rss.xml?search=Bundibugyo&sort=date&flexrun=20261110",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "other",
+  "source": "ReliefWeb (RSS discovery feed, Djugu)",
+  "url": "https://reliefweb.int/updates/rss.xml?search=Djugu&sort=date&flexrun=x",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "other",
+  "source": "ReliefWeb (RSS discovery feed, Ebola Ituri)",
+  "url": "https://reliefweb.int/updates/rss.xml?search=Ebola%20Ituri&sort=date&flexrun=20261110b",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "other",
+  "source": "ReliefWeb (RSS discovery feed, Ebola displacement)",
+  "url": "https://reliefweb.int/updates/rss.xml?search=Ebola%20displacement&sort=date&flexrun=20261110b",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "OCHA (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-ituri-le-coordonnateur-humanitaire-preoccupe-par-les-violences-dans-le-territoire-de-djugu-et-leurs-consequences-sur-les-civils-et-la-riposte-lepidemie-debola-novembre-2026",
+  "date_published": "2026-11-09",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "Logistics and Telecommunications Cluster / ETC / WFP (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/drc-ebola-bvd-outbreak-ltc-situation-report-telecoms-13-reporting-period-october-2026",
+  "date_published": "2026-11-04",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "UNICEF (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-humanitarian-situation-report-no-3-bvd-outbreak-drc-regional-preparedness-and-readiness-neighboring-and-risk-countries-aug-sept-2026",
+  "date_published": "2026-11-09",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "WHO (news release via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/two-new-candidate-vaccines-join-ebola-trial-treatment-research-advances-enarruzh",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "WHO (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/protecting-health-care-during-bundibugyo-virus-disease-response-eastern-democratic-republic-congo-operational-guidance",
+  "date_published": "2026-11-09",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "WHO (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/public-health-advice-bundibugyo-virus-disease-internally-displaced-people-refugees-and-migrants-living-camps-or-camp-settings",
+  "date_published": "2026-11-09",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "IOM (via ReliefWeb)",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-25-26-october-1-november-2026",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "Pathoplexus (LAPIS API)",
+  "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=geoLocCountry&fields=geoLocAdmin1&fields=dataUseTerms&orderBy=geoLocCountry",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "Zenodo (API record search)",
+  "url": "https://zenodo.org/api/records?q=BVDOutbreakSize&sort=newest&size=10",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "Zenodo (BVDOutbreakSize release)",
+  "url": "https://zenodo.org/records/24026449",
+  "date_published": "2026-11-07",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "UK Health Security Agency (GOV.UK)",
+  "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-44-week-ending-1-november-2026",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "UK Health Security Agency (UKHSA blog)",
+  "url": "https://ukhsa.blog.gov.uk/2026/11/05/uk-providing-specialist-care-to-aid-worker-with-ebola/",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "ECDC (public health event page)",
+  "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026",
+  "date_published": "2026-11-09",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Infectious Diseases of Poverty (abstract via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42989324&resultType=core&format=json",
+  "date_published": "2026-11-05",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Research Square (abstract via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1360143%20OR%20(SRC:PPR%20AND%20EXT_ID:PPR1360143)&resultType=core&format=json",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Research Square (abstract via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1360236%20OR%20(SRC:PPR%20AND%20EXT_ID:PPR1360236)&resultType=core&format=json",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "medRxiv (abstract via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1358713%20OR%20(SRC:PPR%20AND%20EXT_ID:PPR1358713)&resultType=core&format=json",
+  "date_published": "2026-11-04",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "medRxiv (abstract via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:1357407%20OR%20(SRC:PPR%20AND%20EXT_ID:PPR1357407)&resultType=core&format=json",
+  "date_published": "2026-11-03",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Journal of Travel Medicine (metadata via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42992621&resultType=core&format=json",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Journal of Travel Medicine (Oxford Academic article landing page)",
+  "url": "https://academic.oup.com/jtm/advance-article/doi/10.1093/jtm/taag101/9016063",
+  "date_published": "2026-11-06",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Europe PMC (full text XML, Kenema healthcare-worker transmission preprint)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13734206/fullTextXML",
+  "date_published": "2026-10-28",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "literature",
+  "source": "Health Policy Open (metadata via Europe PMC)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC13742204&resultType=core&format=json",
+  "date_published": "2026-10-30",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "CMS and EUROBATS Secretariats",
+  "url": "https://www.cms.int/news/statement-secretariats-cms-and-eurobats-protecting-bats-during-2026-ebola-outbreak-democratic",
+  "date_published": "2026-06-19",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "Africa CDC",
+  "url": "https://africacdc.org/news-item/africa-cdc-solidaire-du-kenya-appelle-a-la-levee-des-restrictions-de-voyage-injustifiees-liees-a-ebola/",
+  "date_published": "2026-11-03",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "Africa CDC",
+  "url": "https://africacdc.org/news-item/declaration-dafrica-cdc-sur-lattaque-au-nord-kivu-en-rdc/",
+  "date_published": "2026-11-08",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "institutional",
+  "source": "US CDC (Division of Global Migration and Quarantine / Port Health)",
+  "url": "https://www.cdc.gov/port-health/media/pdfs/2026/10/CDC-Ebola-Attestation-Order-Signed.pdf?pubDate=20261023",
+  "date_published": "2026-10-28",
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "open.africa (CKAN API)",
+  "url": "https://open.africa/api/3/action/package_show?id=ebola-case-figures-2026",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "Ministere de la Sante Publique RDC (via open.africa)",
+  "url": "https://s3-eu-west-1.amazonaws.com/cfa-openafrica/resources/1f9c8fa3-7a9d-4323-aeda-30d22505a003/drc_national_timeseries-national-1.csv",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "Ministere de la Sante Publique RDC (via open.africa)",
+  "url": "https://s3-eu-west-1.amazonaws.com/cfa-openafrica/resources/69c97843-d5cd-4d08-b0ed-67fe2d115892/drc_zones_timeseries-zonal-1.csv",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
+ },
+ {
+  "agent": "flexible",
+  "source_type": "dataset",
+  "source": "OCHA Financial Tracking Service (plan measurements endpoint)",
+  "url": "https://api.hpc.tools/v1/public/plan/id/1509?content=measurements",
+  "date_published": null,
+  "date_accessed": "2026-11-10"
  }
 ]
