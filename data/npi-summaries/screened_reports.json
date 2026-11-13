@@ -1688,5 +1688,15 @@
     "source": "AfroWHO",
     "date_of_screening": "2026-11-11",
     "file_name": "2026-11-07_afro_who_reports.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-11-13",
+    "file_name": "2026-11-10_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-11-13",
+    "file_name": "2026-11-11_INSP_report.pdf"
   }
 ]
