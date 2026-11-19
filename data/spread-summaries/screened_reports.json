@@ -1723,5 +1723,10 @@
     "source": "INSP",
     "date_of_screening": "2026-11-18",
     "file_name": "2026-11-16_INSP_report.pdf"
+  },
+  {
+    "source": "AfroWHO",
+    "date_of_screening": "2026-11-19",
+    "file_name": "2026-11-15_afro_who_reports.pdf"
   }
 ]
