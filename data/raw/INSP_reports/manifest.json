@@ -1315,6 +1315,13 @@
       "report_date": "2026-11-30",
       "report_number": "200",
       "downloaded_at": "2026-12-03T00:24:14.420580+00:00"
+    },
+    "https://insp.cd/sitrep-n201-mve-bdbv-01-12-2026/": {
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N201_01-12-2026_PEC_corrigee_VF.pdf",
+      "filename": "2026-12-01_INSP_report.pdf",
+      "report_date": "2026-12-01",
+      "report_number": "201",
+      "downloaded_at": "2026-12-04T00:25:55.140037+00:00"
     }
   },
   "outdated_posts": {
