@@ -94,8 +94,13 @@
   "insp_fallback": {
     "needed": true,
     "nom": "DRC",
-    "date": "2026-12-05",
-    "values": {},
+    "date": "2026-12-06",
+    "values": {
+      "national_cumulative_confirmed_cases": "82",
+      "national_cumulative_confirmed_deaths": "52",
+      "national_cumulative_recovered_cases": "3612",
+      "national_suspected_cases_in_isolation": "970"
+    },
     "missing_columns": [
       "national_cumulative_suspected_cases",
       "national_cumulative_suspected_deaths",
@@ -107,10 +112,10 @@
       "national_cumulative_recovered_cases",
       "national_suspected_cases_in_isolation"
     ],
-    "post_url": "https://insp.cd/sitrep-n205-mve-bdbv-05-12-2026/",
-    "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N205_05-12-2026_corrige_VF.pdf",
-    "filename": "2026-12-05_INSP_report.pdf",
-    "report_number": "205",
+    "post_url": "https://insp.cd/sitrep-n206-mve-bdbv-06-12-2026/",
+    "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N206_06-12-2026_VF-1.pdf",
+    "filename": "2026-12-06_INSP_report.pdf",
+    "report_number": "206",
     "downloaded_report": false
   },
   "insp_gap_fallbacks": [
@@ -715,6 +720,33 @@
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/10/SITREP_MVEBDB_163_23_10_2026.pdf",
       "filename": "2026-10-23_INSP_report.pdf",
       "report_number": "162",
+      "downloaded_report": false
+    },
+    {
+      "needed": true,
+      "nom": "DRC",
+      "date": "2026-12-06",
+      "values": {
+        "national_cumulative_confirmed_cases": "82",
+        "national_cumulative_confirmed_deaths": "52",
+        "national_suspected_cases_in_isolation": "970",
+        "national_cumulative_recovered_cases": "3612"
+      },
+      "missing_columns": [
+        "national_cumulative_suspected_cases",
+        "national_cumulative_suspected_deaths",
+        "national_suspected_cases_under_investigation"
+      ],
+      "grid_indicators_found": [
+        "national_cumulative_confirmed_cases",
+        "national_cumulative_confirmed_deaths",
+        "national_cumulative_recovered_cases",
+        "national_suspected_cases_in_isolation"
+      ],
+      "post_url": "https://insp.cd/sitrep-n206-mve-bdbv-06-12-2026/",
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N206_06-12-2026_VF-1.pdf",
+      "filename": "2026-12-06_INSP_report.pdf",
+      "report_number": "206",
       "downloaded_report": false
     }
   ],
