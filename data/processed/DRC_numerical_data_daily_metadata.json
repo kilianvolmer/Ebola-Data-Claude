@@ -5,34 +5,34 @@
     "local_dir": "data/raw/DRC_numerical_data_github_csvs",
     "files": {
       "insp_sitrep__national_cumulative_confirmed_cases__daily.csv": {
-        "sha": "02bd5e431343fb56cfa88427d862544f829265e9",
+        "sha": "9da742c88d5c3072a436da59ab933d668a8d1a62",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
         "column": "national_cumulative_confirmed_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-12-11",
-        "latest_value": 13158
+        "latest_date": "2026-12-12",
+        "latest_value": 13210
       },
       "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv": {
-        "sha": "9fc6be398ddc991918d0129317d69b55b5f7215c",
+        "sha": "59ed445478161891daa5f9ce3df88d6bd183d76e",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_confirmed_deaths__daily.csv",
         "column": "national_cumulative_confirmed_deaths",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-12-11",
-        "latest_value": 6575
+        "latest_date": "2026-12-12",
+        "latest_value": 6598
       },
       "insp_sitrep__national_cumulative_recovered_cases__daily.csv": {
-        "sha": "351a5e30b6586eddb21a874dc04c6212eac6931e",
+        "sha": "be15baf5794a367b78d12508eee79d24a79850bf",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_cumulative_recovered_cases__daily.csv",
         "column": "national_cumulative_recovered_cases",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-12-11",
-        "latest_value": 3715
+        "latest_date": "2026-12-12",
+        "latest_value": 3721
       },
       "insp_sitrep__national_cumulative_suspected_cases__daily.csv": {
         "sha": "79ff379febdf2e0d2928bce06f9befbaed4e81b6",
@@ -55,14 +55,14 @@
         "latest_value": 91
       },
       "insp_sitrep__national_suspected_cases_in_isolation__daily.csv": {
-        "sha": "b645463e1669d3a6534414d1579a19de77493ee7",
+        "sha": "f9bcea9c59c7e839c0606e725d496b360b29209c",
         "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "local_path": "data/raw/DRC_numerical_data_github_csvs/insp_sitrep__national_suspected_cases_in_isolation__daily.csv",
         "column": "national_suspected_cases_in_isolation",
         "downloaded_this_run": true,
         "used_local_cache": false,
-        "latest_date": "2026-12-11",
-        "latest_value": 1083
+        "latest_date": "2026-12-12",
+        "latest_value": 1082
       },
       "insp_sitrep__national_suspected_cases_under_investigation__daily.csv": {
         "sha": "fdd79476434c245a5adfd78e659f170e309c08c7",
@@ -95,12 +95,7 @@
     "needed": true,
     "nom": "DRC",
     "date": "2026-12-12",
-    "values": {
-      "national_cumulative_confirmed_cases": "52",
-      "national_cumulative_confirmed_deaths": "23",
-      "national_cumulative_recovered_cases": "3721",
-      "national_suspected_cases_in_isolation": "1082"
-    },
+    "values": {},
     "missing_columns": [
       "national_cumulative_suspected_cases",
       "national_cumulative_suspected_deaths",
@@ -721,33 +716,6 @@
       "filename": "2026-10-23_INSP_report.pdf",
       "report_number": "162",
       "downloaded_report": false
-    },
-    {
-      "needed": true,
-      "nom": "DRC",
-      "date": "2026-12-12",
-      "values": {
-        "national_cumulative_confirmed_cases": "52",
-        "national_cumulative_confirmed_deaths": "23",
-        "national_suspected_cases_in_isolation": "1082",
-        "national_cumulative_recovered_cases": "3721"
-      },
-      "missing_columns": [
-        "national_cumulative_suspected_cases",
-        "national_cumulative_suspected_deaths",
-        "national_suspected_cases_under_investigation"
-      ],
-      "grid_indicators_found": [
-        "national_cumulative_confirmed_cases",
-        "national_cumulative_confirmed_deaths",
-        "national_cumulative_recovered_cases",
-        "national_suspected_cases_in_isolation"
-      ],
-      "post_url": "https://insp.cd/sitrep-n212-mve-bdbv-12-12-2026/",
-      "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N212_12-12-2026_VF.pdf",
-      "filename": "2026-12-12_INSP_report.pdf",
-      "report_number": "212",
-      "downloaded_report": false
     }
   ],
   "parser_preferred_dates": [
@@ -1180,6 +1148,28 @@
       "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf",
       "filename": "2026-12-11_INSP_report.pdf",
       "report_number": "211"
+    },
+    {
+      "date": "2026-12-12",
+      "preferred_source": "github",
+      "differences": [
+        {
+          "column": "national_cumulative_confirmed_cases",
+          "github_value": "13210",
+          "parser_value": "52",
+          "resolution": "github_retained"
+        },
+        {
+          "column": "national_cumulative_confirmed_deaths",
+          "github_value": "6598",
+          "parser_value": "23",
+          "resolution": "github_retained"
+        }
+      ],
+      "post_url": "https://insp.cd/sitrep-n212-mve-bdbv-12-12-2026/",
+      "pdf_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N212_12-12-2026_VF.pdf",
+      "filename": "2026-12-12_INSP_report.pdf",
+      "report_number": "212"
     }
   ]
 }
